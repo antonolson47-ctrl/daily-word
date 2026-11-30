@@ -29,6 +29,7 @@ Sudan, South Sudan in popular devotion, and victims of slavery and trafficking. 
 - The photograph from about 1910 shows her in the Canossian habit, hands on a table, a crucifix beside her. It is the face Schio knew.
 - Her body rests in the convent church at Schio, in a glass shrine.
 - "Fortunate" was the kidnappers' name. She kept it. The baptism added Josephine, for the foster father of Jesus, which fitted a woman whose own name had been taken.
+- See also two other Italian women of the twentieth century on this site: [St Gianna Beretta Molla](/saints/gianna-molla/), the doctor and mother of Magenta, and [Blessed Chiara Luce Badano](/saints/chiara-luce-badano/), the young woman of Sassello who, like Bakhita, loved Africa.
 
 ## Sources
 - [Vatican News: St Josephine Bakhita](https://www.vaticannews.va/en/saints/02/08/st--josephine-bakhita--virgin.html)

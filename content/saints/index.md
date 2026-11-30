@@ -7,7 +7,7 @@ group_notes: {"Saints of Italy": "[St Mark the Evangelist](/saints/mark/), patro
 ---
 Short, sourced portraits of the saints: when they lived, their story, how the Church came to recognise them, and some trivia. Saints from the first thousand years were recognised by popular devotion and local bishops long before the formal process existed (they're called **pre-Congregation** saints). Modern saints go through the Dicastery for the Causes of Saints: *Servant of God* → *Venerable* → *Blessed* (usually after one approved miracle) → *Saint* (usually after a second).
 
-There are now 159 entries here, and more are added in batches. The Holy Innocents are one feast, not a list of named children. Where a saint's story is mostly legend rather than history (St Christopher, St George's dragon, St Valentine), the page says so.
+There are now 161 entries here, and more are added in batches. The Holy Innocents are one feast, not a list of named children. Where a saint's story is mostly legend rather than history (St Christopher, St George's dragon, St Valentine), the page says so.
 
 **[St Michael the Archangel](/saints/michael-the-archangel/)**, prince of the heavenly host, is told at length: what Scripture names, what the Church has loved to add, the art made for him, and every sanctuary on [St Michael's Line](/pilgrimage/st-michael/).
 <!--list-->
@@ -87,6 +87,8 @@ Where the saints lived, died and are honoured, and where to go to visit them. Pi
 | [St Longinus](/saints/longinus/) | Rome | Bernini's statue of Longinus under the dome of St Peter's; a lance claimed as his is kept in the basilica |
 | [St Pantaleon](/saints/pantaleon/) | Ravello | Ravello Cathedral, where an ampoule of his blood is said to liquefy on 27 July; Nicomedia (İzmit, Turkey), where he was martyred |
 | [St Josephine Bakhita](/saints/josephine-bakhita/) | Schio | The Canossian convent church in Schio (Vicenza), where her body rests |
+| [St Gianna Beretta Molla](/saints/gianna-molla/) | Magenta / Mesero | Basilica of San Martino, Magenta (her baptism and wedding); Santuario della Famiglia and her tomb, Mesero |
+| [Bl. Chiara Luce Badano](/saints/chiara-luce-badano/) | Sassello | Parish church of the Santissima Trinità, her home and her tomb in the cemetery, Sassello (Liguria) |
 
 ### Mexico
 

@@ -362,6 +362,7 @@ Spain (proclaimed its patron beside St James by the Cortes in 1617, and again in
 - **[St Edith Stein](/saints/edith-stein/)**, a Jewish philosopher, read Teresa's *Life* in one night in 1921 and closed the book saying, "This is the truth." She became a Catholic, and later a Discalced Carmelite.
 - **"Christ has no body now but yours"**, often quoted as hers, is not found in her writings. Her own words are better known in Spanish: *sólo Dios basta*, God alone suffices.
 - Her works were first printed in **1588** at Salamanca, edited by the poet and theologian **Fray Luis de León**.
+- See also two women of our own time who lived her *sólo Dios basta* to the end: [Blessed Chiara Luce Badano](/saints/chiara-luce-badano/) and [St Gianna Beretta Molla](/saints/gianna-molla/).
 
 ## Sources
 - [St Teresa of Jesus, *The Life of St Teresa of Jesus* (tr. David Lewis), Christian Classics Ethereal Library](https://www.ccel.org/ccel/teresa/life.html)
