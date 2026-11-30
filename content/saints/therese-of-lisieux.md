@@ -120,6 +120,12 @@ Pope Francis canonises Louis and Zélie Martin, the first married couple to be c
 
 </div>
 
+<div class=warn markdown=1 id=young-women style="background:#eef4fb;border-left-color:#5a7fb0">
+
+**For young women growing in faith.** Thérèse gave her whole heart to Jesus as a girl, and the Church holds her up especially to young women who want to follow him. Read her story beside that of [Blessed Chiara Luce Badano](/saints/chiara-luce-badano/) (1971–1990), a teenager of our own time from the hills of Liguria who loved tennis and the sea, met Jesus in suffering with joy, and died at eighteen saying, "Be happy, because I am." See also [St Gianna Beretta Molla](/saints/gianna-molla/), the young doctor, wife and mother.
+
+</div>
+
 <h2 id=why>Why the Church honours her</h2>
 
 - **A heart given wholly to God.** From the age of three, she said, she refused God nothing. She entered Carmel at fifteen and offered her whole life in prayer for souls, especially for priests.
