@@ -71,6 +71,7 @@ Italy (with Francis of Assisi), Europe, nurses.
 - Her **head** is venerated in the Basilica of San Domenico in Siena; most of her body lies in Santa Maria sopra Minerva in Rome.
 - She reported receiving the **stigmata**, invisible to others during her life.
 - She wrote to the pope with remarkable frankness, telling him to "be a man" and return to Rome.
+- See also two Italian women of our own time who, like Catherine, gave everything to Christ young: [Blessed Chiara Luce Badano](/saints/chiara-luce-badano/) and [St Gianna Beretta Molla](/saints/gianna-molla/).
 
 ## Sources
 - [Paul VI, Homily proclaiming St Catherine of Siena Doctor of the Church (October 1970), vatican.va (Italian)](https://www.vatican.va/content/paul-vi/it/homilies/1970/documents/hf_p-vi_hom_19701003.html)
