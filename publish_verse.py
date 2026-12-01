@@ -29,9 +29,10 @@ def parse(note):
         low=l.lower()
         hk=heading(l)
         if hk: sec=hk; continue
-        mm=re.match(r'(Greek|Latin|KJV|ESV|Transliteration)[^:]*:\s*(.+)',l)
-        if mm and sec not in ('keys',) or (mm and mm.group(1) in('Greek','Latin','KJV','ESV') and sec!='keys'):
-            k={'Greek':'greek','Latin':'latin','KJV':'kjv','ESV':'esv','Transliteration':'translit'}[mm.group(1)]; d[k]=mm.group(2); sec=None
+        mm=re.match(r'(Greek|Hebrew|Latin|KJV|ESV|Transliteration)[^:]*:\s*(.+)',l)
+        if mm and sec not in ('keys',) or (mm and mm.group(1) in('Greek','Hebrew','Latin','KJV','ESV') and sec!='keys'):
+            k={'Greek':'greek','Hebrew':'greek','Latin':'latin','KJV':'kjv','ESV':'esv','Transliteration':'translit'}[mm.group(1)]; d[k]=mm.group(2); sec=None
+            if mm.group(1)=='Hebrew': d['orig_label']='Hebrew · Westminster Leningrad Codex'; d['lang']='he'
             if k=='greek' and i+1<len(L) and L[i+1].strip().startswith('*') and not L[i+1].strip().startswith('**'): d['translit']=clean(L[i+1])
             continue
         if raw.strip().startswith('*') and not raw.strip().startswith('**') and 'translit' in d and clean(raw)==d['translit']: continue
@@ -44,6 +45,7 @@ def parse(note):
 def to_md(d,S,al,date,image,title):
     book=re.match(r'((?:\d )?[A-Za-z ]+?) \d',d['ref']).group(1)
     fm={'date':date,'number':d['number'],'ref':d['ref'],'book':book,'title':title,'greek':d['greek'],'translit':d.get('translit',''),'latin':d['latin'],'kjv':d['kjv'],'esv':d['esv'],'alignment':d['alignment'],'image':image,'verse_count':'1'}
+    if d.get('lang'): fm['orig_label']=d['orig_label']; fm['lang']=d['lang']
     out='---\n'+''.join(f'{k}: {v}\n' for k,v in fm.items())+'---\n'
     if S['scene']: out+='## Setting the scene\n\n'+'\n\n'.join(S['scene'])+'\n\n'
     out+='<!--texts-->\n## Key words\n\n'+'\n'.join('- '+re.sub(r'^(.+?\.)\s',r'**\1** ',re.sub(r'^[•\-]\s*','',k),count=1) for k in S['keys'])+'\n\n'

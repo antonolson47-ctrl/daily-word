@@ -110,7 +110,9 @@ def build():
             if f.endswith('.md'): esv+=int(load(os.path.join(dp,f))[0].get('esv_verses',0))
     if os.path.exists(os.path.join(C,'intelligent-design.md')): esv+=int(load(os.path.join(C,'intelligent-design.md'))[0].get('esv_verses',0))
     for i,m in enumerate(vs):
-        rows=f'''<div class=card><div class=row><div class=k>Greek · SBLGNT</div><div class=gr>{html.escape(m['greek'])}</div><div class=it>{html.escape(m.get('translit',''))}</div></div>
+        heb=m.get('lang')=='he'
+        grattr=' dir=rtl lang=he style="font-family:\'SBL Hebrew\',\'Ezra SIL\',Cardo,\'Times New Roman\',serif;font-size:28px;line-height:1.6;text-align:right"' if heb else ''
+        rows=f'''<div class=card><div class=row><div class=k>{html.escape(m.get('orig_label','Greek · SBLGNT'))}</div><div class=gr{grattr}>{html.escape(m['greek'])}</div><div class=it>{html.escape(m.get('translit',''))}</div></div>
 <div class=row><div class=k>Latin · Vulgate</div>{html.escape(m['latin'])}</div><div class=row><div class=k>KJV</div>{html.escape(m['kjv'])}</div><div class=row><div class=k>ESV</div>{html.escape(m['esv'])}</div></div>'''
         nav=[]
         if i>0: nav.append(f'<a href="{BASE}/verses/{vs[i-1]["slug"]}/">← {vs[i-1]["ref"]}</a>')
@@ -118,7 +120,7 @@ def build():
         if i<len(vs)-1: nav.append(f'<a href="{BASE}/verses/{vs[i+1]["slug"]}/">{vs[i+1]["ref"]} →</a>')
         d=datetime.date.fromisoformat(m['date'])
         body=(hero(m,m['ref'],m.get('title','')) if m.get('hero') else '')+f'''<div class=k>Verse a Day #{m['number']} · {d:%B} {d.day}, {d.year}</div><h1>{m['ref']}</h1><span class=badge>Alignment: {html.escape(m.get('alignment','—'))}</span>
-<img class=v style="margin-top:12px" src="{BASE}/static/img/verses/{m['image']}" alt="{m['ref']} in Greek, Latin and English">
+<img class=v style="margin-top:12px" src="{BASE}/static/img/verses/{m['image']}" alt="{m['ref']} in {'Hebrew' if m.get('lang')=='he' else 'Greek'}, Latin and English">
 {md(m['body'].split('<!--texts-->')[0])}{band('calling-fishermen','The Calling of the Fishermen')}<h2>Four witnesses</h2>{rows}{md(m['body'].split('<!--texts-->')[1]) if '<!--texts-->' in m['body'] else ''}{band('pieta','Pietà, after Michelangelo')}<p class=src>{' &nbsp;·&nbsp; '.join(nav)}</p>'''+SUB
         write(f'verses/{m["slug"]}',page(m['ref'],body,m.get('title','')))
     def vcard(m): return f'<a class=card href="{BASE}/verses/{m["slug"]}/" data-s="{html.escape((m["ref"]+" "+m.get("title","")+" "+m["book"]).lower())}">{m["date"][5:].replace("-","/")} · <b>{m["ref"]}</b> — {html.escape(m.get("title",""))} <span class=badge>{html.escape(m.get("alignment","").split(".")[0].split(",")[0][:18])}</span>{more("Read the verse")}</a>'
