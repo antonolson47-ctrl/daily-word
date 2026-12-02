@@ -27,6 +27,7 @@ France (with others), the Third Order of St Francis, which claims him as a terti
 - El Greco's portrait puts him in gold armour with a boy page holding a fleur-de-lis. It was painted in Toledo, three centuries after Louis died. It is a king's face, not a death mask.
 - The Sainte-Chapelle was the palace chapel, upstairs for the king and the relics, downstairs for the household. The upper chapel is the one visitors mean.
 - Joinville refused to go on the second crusade. He told the king, in effect, that his duty was now at home. Louis went anyway.
+- Louis and [St Elizabeth of Hungary](/saints/elizabeth-of-hungary/), two royal followers of St Francis, are honoured together as patrons of the Franciscan Third Order.
 
 ## Sources
 - [Vatican News: St Louis, King of France](https://www.vaticannews.va/en/saints/08/25/st--louis---king-of-france-.html)

@@ -143,7 +143,7 @@ Where the saints lived, died and are honoured, and where to go to visit them. Pi
 | [St Hildegard of Bingen](/saints/hildegard/) | Bingen / Eibingen (Germany) | Abbey of St Hildegard, Eibingen; parish church of Eibingen (her relics); the Hildegard museum and trail, Bingen |
 | [St Olav](/saints/olav/) | Trondheim / Stiklestad (Norway) | Nidaros Cathedral, Trondheim; Stiklestad church and battlefield; see [St Olav's Way](/pilgrimage/st-olav/) |
 | [St Blaise](/saints/blaise/) | Dubrovnik (Croatia) / Sivas (Turkey) | Church of St Blaise, Dubrovnik (his relics); the Festa of St Blaise, 3 February |
-| [St Elizabeth of Hungary](/saints/elizabeth-of-hungary/) | Marburg / Eisenach (Germany) | St Elizabeth's Church, Marburg; the Wartburg, Eisenach; Košice Cathedral (Slovakia), dedicated to her |
+| [St Elizabeth of Hungary](/saints/elizabeth-of-hungary/) | Marburg / Eisenach (Germany); Bratislava, Košice (Slovakia); Sárospatak (Hungary) | St Elizabeth's Church and her golden shrine, Marburg; the Wartburg, Eisenach; the Elisabethpfad pilgrim trails; Košice Cathedral; the Blue Church, Bratislava |
 | [St Hedwig of Silesia](/saints/hedwig/) | Trzebnica (Poland) | Sanctuary and tomb of St Hedwig, Trzebnica |
 | [St Vitus](/saints/vitus/) | Prague (Czech Republic) | St Vitus Cathedral, Prague Castle |
 | [St Notburga](/saints/notburga/) | Eben am Achensee (Austria) | Pilgrimage church of St Notburga (her shrine) |
