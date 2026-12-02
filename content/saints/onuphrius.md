@@ -28,6 +28,7 @@ Hermits, weavers (in some lists), Palermo devotion as Sant'Onofrio; invoked for 
 ## Trivia
 - In icons the two grave-digging lions are his signature — nature serving the man who served God alone.
 - His name travelled: Humphrey is the English form of Onuphrius.
+- A lion also dug the grave of [St Mary of Egypt](/saints/mary-of-egypt/), the penitent who lived forty-seven years alone in the desert beyond the Jordan; painters often show the two desert saints clothed only in their hair or beards.
 
 ## Sources
 - [Wikipedia: Onuphrius (overview with scholarly references)](https://en.wikipedia.org/wiki/Onuphrius)

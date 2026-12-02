@@ -161,6 +161,7 @@ New discoveries, converts, archaeologists, difficult marriages. Invoked by peopl
 - The town of Drepanum in Bithynia, a likely birthplace, was renamed Helenopolis in her honour.
 - Medieval England also gave her a British father, "Old King Cole" of Colchester, a story of its own.
 - Painters almost always put a large cross in her arms, as Cima da Conegliano does. The cross is the attribute; the crown is the Augusta.
+- It was the relic of the True Cross that Helena found which drew [St Mary of Egypt](/saints/mary-of-egypt/) to Jerusalem for the feast of the Exaltation of the Cross, where she was converted at the door of the church.
 
 ## Sources
 - [Vatican News: saints of 18 August (St Helena)](https://www.vaticannews.va/en/saints/08/18.html)
