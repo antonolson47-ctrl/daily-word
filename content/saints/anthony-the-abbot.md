@@ -363,6 +363,7 @@ Monks and hermits; the sick, especially those with skin diseases, burns and "St 
 - **St Augustine** heard the story of Anthony from his friend Ponticianus shortly before his conversion in a garden in Milan. When he heard a child's voice say, "Take up and read," he remembered that Anthony had been converted by a single verse of the Gospel, opened St Paul, and read the words that changed his life (*Confessions* VIII).
 - Anthony never learned to read, yet seven letters to monks are traditionally attributed to him, and the *Sayings of the Desert Fathers* preserve many of his words. One of the best known is this: he saw all the snares of the enemy spread over the world and asked, groaning, "What can get through such snares?" And he heard a voice saying, "**Humility**."
 - **Gustave Flaubert** spent nearly thirty years writing *The Temptation of Saint Anthony*, and Cézanne, Max Ernst and many others painted the subject.
+- [St Mary of Egypt](/saints/mary-of-egypt/) went out into the desert beyond the Jordan in the same fourth-century flowering of desert holiness that Anthony began, and her Life, like his, has been read by monks ever since.
 
 ## Sources
 - [St Athanasius, *Life of Antony*, tr. H. Ellershaw (Nicene and Post-Nicene Fathers), New Advent](https://www.newadvent.org/fathers/2811.htm)

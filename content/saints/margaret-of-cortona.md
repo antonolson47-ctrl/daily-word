@@ -33,6 +33,7 @@ Penitents, single mothers, the falsely accused, Cortona.
 ## Trivia
 - She is called the 'Magdalene of the Seraphic Order' — Francis's order claiming its own great penitent.
 - Her hospital foundation predates many civic hospitals in Tuscany.
+- Her life is often compared with the desert penitents, above all [St Mary of Egypt](/saints/mary-of-egypt/), who turned from a life of sin to forty-seven years of prayer beyond the Jordan.
 
 ## Sources
 - [Catholic Encyclopedia: St Margaret of Cortona, New Advent](https://www.newadvent.org/cathen/09653b.htm)
