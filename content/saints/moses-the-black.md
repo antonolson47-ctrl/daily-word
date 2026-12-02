@@ -33,6 +33,7 @@ Africans, non-violence, prisoners (popular).
 ## Trivia
 - The Coptic monastery of **Paromeos** in Wadi Natrun keeps his relics.
 - He is a patron of programmes for overcoming addiction.
+- Like [St Mary of Egypt](/saints/mary-of-egypt/), whom the Church honours in the fifth week of Lent, he is a model of how far the grace of repentance can carry a sinner.
 
 ## Sources
 - *Apophthegmata Patrum* (Sayings of the Desert Fathers), "Moses"; Palladius, *Lausiac History*, ch. 19.
