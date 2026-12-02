@@ -669,6 +669,7 @@ The **Franciscan Third Order** (Secular Franciscans and the Third Order Regular)
 - She is one of the ancestors of the House of Hesse, and through it of many royal families of Europe.
 - Gardeners can grow her flower: a rose variety, 'St Elisabeth of Hungary', is named after her.
 - Her family gave the Church a constellation of saints: her aunt [St Hedwig of Silesia](/saints/hedwig/), her niece St Margaret of Hungary, her great-niece [St Elizabeth of Portugal](/saints/elizabeth-of-portugal/), and her daughter, Blessed Gertrude of Altenberg.
+- Six centuries later, [St Damien of Molokai](/saints/damien/) also nursed the sick with his own hands, and gave his life among the lepers of Kalawao.
 
 <h2 id=sources>Sources</h2>
 
