@@ -9,7 +9,7 @@ facts: {"Lived": "1174\u20131243, Andechs (Bavaria) \u2013 Trzebnica (Silesia)",
 last_verified: October 19, 2026
 ---
 ## The story
-Born at Andechs to Bavarian counts (and aunt of St Elizabeth of Hungary), Jadwiga — Hedwig — was married at about twelve to Henry the Bearded, duke of Silesia. In a frontier duchy being rebuilt with towns, mines and monasteries, she became its conscience: founding hospitals, feeding the poor from the ducal kitchen, and ransoming captives.
+Born at Andechs to Bavarian counts (and aunt of [St Elizabeth of Hungary](/saints/elizabeth-of-hungary/)), Jadwiga — Hedwig — was married at about twelve to Henry the Bearded, duke of Silesia. In a frontier duchy being rebuilt with towns, mines and monasteries, she became its conscience: founding hospitals, feeding the poor from the ducal kitchen, and ransoming captives.
 
 ## The full story
 
@@ -32,7 +32,7 @@ Silesia, Poland and Germany, brides, widows, and those who have lost children.
 
 ## Trivia
 - She is depicted with a church in one hand (her foundations) and her shoes in the other — the famous compromise with her confessor.
-- Aunt of St Elizabeth of Hungary and great-aunt of St Elizabeth of Portugal: sanctity ran in this family network.
+- Aunt of [St Elizabeth of Hungary](/saints/elizabeth-of-hungary/) and great-aunt of [St Elizabeth of Portugal](/saints/elizabeth-of-portugal/): sanctity ran in this family network.
 
 ## Sources
 - [Catholic Encyclopedia: St Hedwig, New Advent](https://www.newadvent.org/cathen/07189a.htm)

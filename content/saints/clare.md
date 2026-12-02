@@ -21,6 +21,7 @@ Television, eye disease, embroiderers.
 - Two days before she died, **Pope Innocent IV** approved her Rule, the first rule known to have been written by a woman.
 - **Pope Pius XII** named her patron of **television** in 1958, because when she was too ill to attend Mass she reportedly saw and heard it on the wall of her room.
 - Tradition says she turned back Saracen soldiers attacking San Damiano by holding up the Blessed Sacrament.
+- In the Lower Basilica at Assisi, Simone Martini painted Clare side by side with [St Elizabeth of Hungary](/saints/elizabeth-of-hungary/), the princess who followed Francis in Germany.
 
 ## Sources
 - [Benedict XVI, General Audience on St Clare of Assisi (15 Sep 2010), vatican.va](https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100915.html)

@@ -14,7 +14,7 @@ Zita went into domestic service at twelve in the Fatinelli household in Lucca an
 ## The full story
 
 ### Bread in the apron
-The best-loved story: Zita was carrying bread to the poor hidden in her apron when her mistress, suspecting theft, demanded she open it. Out fell — in the telling — flowers, or roses out of season. Variants attach the same miracle to Elizabeth of Hungary and others; for Zita it crystallises a real pattern of almsgiving from the household stores, eventually with her employers' blessing.
+The best-loved story: Zita was carrying bread to the poor hidden in her apron when her mistress, suspecting theft, demanded she open it. Out fell — in the telling — flowers, or roses out of season. Variants attach the same miracle to [St Elizabeth of Hungary](/saints/elizabeth-of-hungary/) and others; for Zita it crystallises a real pattern of almsgiving from the household stores, eventually with her employers' blessing.
 
 ### Incorrupt in Lucca
 She died in 1272 and was buried in San Frediano, Lucca. Her body, found incorrupt at exhumations, is displayed in a glass reliquary there. Dante already mentions 'Santa Zita' in the *Inferno* as shorthand for Lucca itself: the city was calling her a saint within a generation.
