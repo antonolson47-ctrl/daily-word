@@ -21,6 +21,7 @@ Co-patron of the Archdiocese of Calcutta (declared 6 September 2017, alongside S
 - She asked the Nobel Committee to **cancel the celebratory banquet** and give the money to the poor.
 - Her private letters, published in 2007 as *Come Be My Light*, revealed that she felt **spiritual darkness for nearly 50 years** while she kept smiling and serving.
 - Her white sari with its blue border was registered in India as a trademark of the Missionaries of Charity on 4 September 2016, the day she was canonised.
+- Her sisters care for people with leprosy, as [St Damien of Molokai](/saints/damien/) did on Molokaʻi a century before.
 
 ## Sources
 - [Vatican News: St Teresa of Calcutta](https://www.vaticannews.va/en/saints/09/05/s--mother-theresa-of-calcutta.html)
