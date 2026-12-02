@@ -21,6 +21,7 @@ Converts, penitents, perfumers, hairdressers, and contemplatives.
 - In his Homily 33 of 591, **Pope Gregory the Great** merged her with the unnamed "sinful woman" of Luke 7, creating the long-lived but unbiblical image of her as a repentant prostitute. The 1969 calendar reform separated them.
 - A legend says she showed the Emperor Tiberius an egg that turned red, a story linked to the custom of red Easter eggs ⚠ (legend).
 - French tradition places her last years in a cave at **La Sainte-Baume** in Provence.
+- Medieval painters often gave her the long, cloak-like hair of another great penitent, [St Mary of Egypt](/saints/mary-of-egypt/), and Giotto's workshop painted Mary of Egypt's story beside hers in the Magdalene Chapel at Assisi.
 
 ## Sources
 - [Vatican News: St Mary Magdalene](https://www.vaticannews.va/en/saints/07/22/st--mary-magdalene--disciple-of-the-lord-.html)
