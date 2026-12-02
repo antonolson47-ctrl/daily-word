@@ -192,7 +192,7 @@ Where the saints lived, died and are honoured, and where to go to visit them. Pi
 |---|---|---|
 | [St Martin de Porres](/saints/martin-de-porres/) | Lima (Peru) | Basilica and Convent of Santo Domingo, Lima (his tomb, beside St Rose) |
 | [St Rose of Lima](/saints/rose-of-lima/) | Lima (Peru) | Sanctuary of Santa Rosa (her house, garden and well), Lima; Basilica of Santo Domingo (her tomb) |
-| [St Damien of Molokai](/saints/damien/) | Kalaupapa, Molokai (Hawaii) | St Philomena Church and his grave, Kalaupapa National Historical Park; Cathedral Basilica of Our Lady of Peace, Honolulu; St Anthony's Church, Leuven (tomb) |
+| [St Damien of Molokai](/saints/damien/) | Kalaupapa, Molokai (Hawaii) | St Philomena Church and his grave, Kalaupapa National Historical Park; Cathedral Basilica of Our Lady of Peace, Honolulu; St Anthony's Chapel, Leuven (tomb); Damiaanmuseum, his birthplace, Tremelo |
 | [St Óscar Romero](/saints/oscar-romero/) | San Salvador (El Salvador) | Metropolitan Cathedral crypt (his tomb); the chapel of the Hospital Divina Providencia, where he was shot |
 | [St Elizabeth Ann Seton](/saints/elizabeth-ann-seton/) | Emmitsburg, Maryland (USA) | National Shrine of St Elizabeth Ann Seton (her tomb); St Peter's, Barclay Street, New York, where she was received |
 | [St Elzéar of Sabran](/saints/elzear/) | San Elizario, Texas (USA) | Presidio Chapel of San Elizario, named for him, on the El Paso Mission Trail, with the Socorro and Ysleta missions |
