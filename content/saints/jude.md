@@ -409,6 +409,7 @@ An apostle, venerated from the earliest days of the Church, long before formal c
 - St. Jude Children's Research Hospital took in its first patients in 1962, when the most common childhood leukaemia had a survival rate of about 4 per cent; today it is above 90 per cent.
 - The two La Tour apostles still in Albi are St Jude Thaddaeus and St [James the Less](/saints/james-the-less/).
 - St Jude and St Simon share a feast, a tomb and an altar, and are almost never painted apart in the West.
+- **Another helper in need.** [St Expeditus](/saints/expeditus/), patron of urgent causes, has his statue of "St. Expedite" in Our Lady of Guadalupe Church in New Orleans, the International Shrine of St Jude.
 
 ## Sources
 - Matthew 10:3; 13:55; Mark 3:18; Luke 6:16; John 14:19–23; Acts 1:13–14; 2:3; Galatians 1:19; the Epistle of Jude (King James Version)

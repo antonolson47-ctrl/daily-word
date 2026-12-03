@@ -38,6 +38,7 @@ Soldiers, beggars, tailors, and France. Tours claims him. So does Szombathely, h
 - A spell of warm weather in November is still called St Martin's summer in several languages.
 - Sulpicius says Martin would not let his visitors sit him in a bishop's chair if he could help it. He sat on a stool.
 - In Lucca, whose cathedral is dedicated to him, the servant [St Zita](/saints/zita/) gave her master's fur cloak to a freezing beggar at the door of San Frediano one Christmas Eve, and an angel brought it back.
+- **Another soldier saint.** Like Martin, [St Expeditus](/saints/expeditus/) was a Roman soldier who chose Christ; the martyr of Melitene crushed the crow of "tomorrow" and cried "Today!"
 
 ## Sources
 - Sulpicius Severus, *Life of St Martin* and the *Dialogues* (c. 396–404)
