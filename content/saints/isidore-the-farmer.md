@@ -30,6 +30,7 @@ Real Colegiata de San Isidro, Madrid (his tomb); the Ermita de San Isidro and it
 - Madrid's **Fiestas de San Isidro** on 15 May bring picnics on the meadow, *chulapos* in traditional dress and *rosquillas* (doughnuts) called *tontas y listas*.
 - The US Catholic Rural Life organisation and many farmers' cooperatives in Latin America take him as patron.
 - He is one of the few lay married men canonised in the Middle Ages.
+- In the Alpine lands he is painted again and again beside the Tyrolean farm maid [St Notburga](/saints/notburga/), with her sickle; since 1753 the two have been joint patrons of Munich's Brotherhood of Day Labourers.
 
 ## Sources
 - [Vatican News (Italian): Sant'Isidoro agricoltore](https://www.vaticannews.va/it/santo-del-giorno/05/15/sant-isidoro--agricoltore.html)
