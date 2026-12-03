@@ -364,6 +364,7 @@ Monks and hermits; the sick, especially those with skin diseases, burns and "St 
 - Anthony never learned to read, yet seven letters to monks are traditionally attributed to him, and the *Sayings of the Desert Fathers* preserve many of his words. One of the best known is this: he saw all the snares of the enemy spread over the world and asked, groaning, "What can get through such snares?" And he heard a voice saying, "**Humility**."
 - **Gustave Flaubert** spent nearly thirty years writing *The Temptation of Saint Anthony*, and Cézanne, Max Ernst and many others painted the subject.
 - [St Mary of Egypt](/saints/mary-of-egypt/) went out into the desert beyond the Jordan in the same fourth-century flowering of desert holiness that Anthony began, and her Life, like his, has been read by monks ever since.
+- In about 357, the year after Anthony died, the young [St Basil the Great](/saints/basil-the-great/) travelled to see the monks of Egypt, Syria and Palestine; what he learned became his Rules, the foundation of Eastern monastic life.
 
 ## Sources
 - [St Athanasius, *Life of Antony*, tr. H. Ellershaw (Nicene and Post-Nicene Fathers), New Advent](https://www.newadvent.org/fathers/2811.htm)
