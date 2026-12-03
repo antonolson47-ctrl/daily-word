@@ -28,6 +28,7 @@ Parish priests, confessors, and the village of Ars. Invoked by priests who feel 
 - He failed Latin and became the patron of the priests who have to preach. The diocese of Lyon has never been embarrassed by the order of those facts.
 - "I'll tell you my recipe," he said. "I give sinners a small penance, and the rest I do in their place."
 - He died in August 1859, the year after Our Lady appeared at Lourdes to [St Bernadette Soubirous](/saints/bernadette/), another poor child of rural France who became a saint.
+- In the twentieth century [St Padre Pio](/saints/padre-pio/) of San Giovanni Rotondo became, like the Curé of Ars, a confessor to whom crowds came from all over the world, and who seemed to read their hearts.
 
 ## Sources
 - [Vatican News: St John Vianney](https://www.vaticannews.va/en/saints/08/04/st--john--m--vianney-the-cur-of-ars--patron-of--parish-priests.html)
