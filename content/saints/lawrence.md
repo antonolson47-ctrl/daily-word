@@ -35,6 +35,7 @@ Cooks, the poor, firefighters, librarians, comedians (popular), Rome.
 - Philip II of Spain built the **Escorial** on a gridiron plan to honour him, after the victory of St Quentin on his feast in 1557.
 - The Basilica of San Lorenzo fuori le Mura in Rome stands over his tomb.
 - Like [St Polycarp](/saints/polycarp/) of Smyrna a century before him, he died by fire with his faith unbroken.
+- Relics of [St Apollonia](/saints/apollonia/), the virgin martyr of Alexandria who also went through fire for Christ, are honoured by tradition in his basilica of San Lorenzo fuori le Mura.
 
 ## Sources
 - [Vatican News: St Lawrence, deacon and martyr](https://www.vaticannews.va/en/saints/08/10/st--lawrence-deacon--and-martyr.html)
