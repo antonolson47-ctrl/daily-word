@@ -76,7 +76,7 @@ Where the saints lived, died and are honoured, and where to go to visit them. Pi
 | [St Maria Goretti](/saints/maria-goretti/) | Nettuno / Corinaldo | Sanctuary of Santa Maria Goretti, Nettuno (her tomb); her birthplace, Corinaldo; the house at Le Ferriere where she was attacked |
 | [St John Bosco](/saints/john-bosco/) | Turin | Basilica of Mary Help of Christians, Valdocco (his tomb); his birthplace at Colle Don Bosco, Castelnuovo |
 | [St Philip Neri](/saints/philip-neri/) | Rome | Chiesa Nuova (Santa Maria in Vallicella), his tomb and rooms; San Girolamo della Carità; the Seven Churches walk |
-| [St Zita](/saints/zita/) | Lucca | Basilica of San Frediano, Lucca (her body) |
+| [St Zita](/saints/zita/) | Monsagrati and Lucca | Basilica of San Frediano, Lucca (her incorrupt body); her birthplace oratory at Monsagrati |
 | [St Margaret of Cortona](/saints/margaret-of-cortona/) | Cortona | Basilica of Santa Margherita, Cortona (her tomb) |
 | [St Erasmus (St Elmo)](/saints/erasmus/) | Formia / Gaeta | Gaeta Cathedral (relics); Formia |
 | [St Ignatius of Antioch](/saints/ignatius-of-antioch/) | Rome / Antioch | Basilica of San Clemente, Rome (relics claimed) |

@@ -33,6 +33,7 @@ Cooks, housekeepers, waiters, travellers and innkeepers; Tarascon.
 ## Trivia
 - Tarascon still processes a huge Tarasque effigy — the dragon she tamed is now a party.
 - She is patron of everyone who has ever been told to stop fussing in the kitchen — Luke 10:41 quoted at cooks for 2,000 years.
+- The kitchen maid [St Zita](/saints/zita/) of Lucca, patroness of domestic workers, is a Martha and a Mary in one: busy all day in the house, and always at prayer.
 
 ## Sources
 - [Catholic Encyclopedia: St Martha, New Advent](https://www.newadvent.org/cathen/09721b.htm)
