@@ -9,7 +9,7 @@ facts: {"Lived": "c. 480–543, Nursia–Monte Cassino", "Feast day": "10 Februa
 last_verified: November 2, 2026
 ---
 ## Her story
-We know Scholastica from one chapter. **Gregory the Great**, in the *Dialogues*, says she was the twin sister of [Benedict](/saints/benedict/), born at Nursia, and that she dedicated herself to God as a child. He says nothing else about her childhood. Near Monte Cassino she lived in a community of women. Once a year she and Benedict met. The place, Gregory says, was a house on the mountainside, because Benedict would not spend a night outside his monastery, and she would not enter it.
+We know Scholastica from one chapter. **[Gregory the Great](/saints/gregory-the-great/)**, in the *Dialogues*, says she was the twin sister of [Benedict](/saints/benedict/), born at Nursia, and that she dedicated herself to God as a child. He says nothing else about her childhood. Near Monte Cassino she lived in a community of women. Once a year she and Benedict met. The place, Gregory says, was a house on the mountainside, because Benedict would not spend a night outside his monastery, and she would not enter it.
 
 The meeting Gregory tells is the last one. They ate, and they talked of the life of the soul until it was late. She asked him to stay until morning. He refused. He would not break his rule for her. She folded her hands on the table and laid her head on them and prayed. The sky, which had been clear, broke open. Rain came down so hard that Benedict and the monks with him could not step outside. He said, "God forgive you. What have you done?" She answered, Gregory says, "I asked you, and you would not listen. I asked my Lord, and he did. Go now, if you can, back to your monastery."
 
