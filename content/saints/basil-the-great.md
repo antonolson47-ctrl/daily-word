@@ -705,6 +705,7 @@ Basil was venerated as a saint from the day of his death, by the acclamation of 
 - Basil is one of the few saints whose own Eucharistic prayer is still prayed: the Orthodox and Eastern Catholic Churches pray his liturgy ten times a year, and the Coptic Church most Sundays.
 - The Roman Missal's Eucharistic Prayer IV, introduced after the Second Vatican Council, drew deeply on the Eastern anaphoras, above all the anaphora of St Basil.
 - **Related saints on the Daily Word:** his friend [St Gregory Nazianzen](/saints/gregory-nazianzen/); the third of the Three Hierarchs, [St John Chrysostom](/saints/john-chrysostom/); [St Athanasius](/saints/athanasius/), whom he called a father; [St Ambrose](/saints/ambrose/), his correspondent in Milan; [St Anthony the Abbot](/saints/anthony-the-abbot/), father of the desert monks Basil went to see; [St Benedict](/saints/benedict/), who sent his monks to Basil's Rule; and [St Nicholas](/saints/nicholas/), his companion in so many icons.
+- **The Forty Martyrs' legion.** The Forty Martyrs of Sebaste whom Basil praised belonged by tradition to the Twelfth Legion of Melitene, the legion of [St Expeditus](/saints/expeditus/).
 
 <h2 id=sources>Sources</h2>
 

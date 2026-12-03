@@ -94,6 +94,8 @@ One more place belongs with his feast, though it is not one of the seven. At [La
 
 [Joan of Arc](/saints/joan-of-arc/) named Michael among the voices that sent her to Orléans. Mont-Saint-Michel, in her years, did not fall to the English.
 
+Michael's soldiers keep him company in his churches. In the Baroque church of St Michael in Brno, a statue of [St Expeditus](/saints/expeditus/), the Roman soldier martyr who tramples the crow of "tomorrow" as Michael tramples the dragon, stands on the altar of St Barbara.
+
 <h2 id=art>How artists have seen him</h2>
 
 The picture at the head of this page is **Guido Reni**. He painted *The Archangel Michael Defeating Satan* for the Capuchin church of **Santa Maria della Concezione** in Rome, and it is still there. Stephen Pepper dates the painting to 1635; the Roman press of the de' Rossi engraved it in 1636, so the work is kept as about 1635–36. Michael stands in rose and blue, one foot on the enemy, the sword lifted. Rome has looked at that calm face for nearly four centuries.
