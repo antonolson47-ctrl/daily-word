@@ -262,6 +262,7 @@ For opening hours, Mass times and pilgrim groups, see the official [Sanctuary of
 - She is one of Italy's most popular saints; Cascia receives over a million pilgrims a year.
 - The procession on the Sunday before her feast was founded by the town in 1731, in thanks for her protection in the earthquake of 1730.
 - King John V of Portugal, who believed he had been healed through her prayers, paid for the enlargement of her monastery in the 1700s.
+- **Friends in urgent need.** [St Expeditus](/saints/expeditus/), patron of urgent causes, is often honoured beside Rita; in Paris his statue stands in the church of Sainte-Rita.
 
 ## Sources
 - [Vatican News: St Rita of Cascia](https://www.vaticannews.va/en/saints/05/22/st--rita-of-cascia--agostinian.html)
