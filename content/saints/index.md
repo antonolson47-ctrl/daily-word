@@ -117,6 +117,7 @@ Where the saints lived, died and are honoured, and where to go to visit them. Pi
 | [St John Vianney](/saints/john-vianney/) | Ars-sur-Formans | Basilica of Ars (his body); the presbytery and the old parish church |
 | [St Martin of Tours](/saints/martin-of-tours/) | Tours / Szombathely | Basilica of St Martin, Tours; Ligugé and Marmoutier; his birthplace at Szombathely, Hungary |
 | [St Elzéar of Sabran](/saints/elzear/) | Ansouis / Apt | Church of Saint-Martin, Ansouis (reliquary busts of Elzéar and Delphine) and the castle of the Sabrans; Cathedral of Sainte-Anne, Apt, where he was buried |
+| [St Kateri Tekakwitha](/saints/kateri-tekakwitha/) | Kahnawake, Quebec (Canada) / Auriesville, New York (USA) | St Francis Xavier Mission, Kahnawake (her tomb); Our Lady of Martyrs Shrine, Auriesville (her birthplace); National Kateri Shrine and Caughnawaga dig, Fonda; Sainte-Catherine, Quebec |
 
 ### Ireland & Britain
 

@@ -21,6 +21,7 @@ Soldiers, retreats, the Basque Country.
 - The Jesuit motto *Ad maiorem Dei gloriam* ("for the greater glory of God") is often abbreviated **AMDG**.
 - He laid down his sword before the Black Madonna at **Montserrat** in 1522, a scene inspired by the chivalric romances he loved.
 - Pope Francis was the first Jesuit pope.
+- Jesuit missionaries, sons of St Ignatius, baptised and guided [St Kateri Tekakwitha](/saints/kateri-tekakwitha/), the Lily of the Mohawks, the first Native American saint.
 
 ## Sources
 - [Vatican News: St Ignatius of Loyola](https://www.vaticannews.va/en/saints/07/31/st--ignatius-of-loyola--priest--founder-of-the-jesuits.html)

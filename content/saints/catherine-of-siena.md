@@ -515,6 +515,7 @@ Italy (with St Francis of Assisi); Europe (with Sts Benedict, Cyril, Methodius, 
 - The **Italian language** honours her as one of its first great prose writers; her letters are read in Italian schools.
 - Related saints on this site: [St Dominic](/saints/dominic/), whose habit she wore; [St Thomas Aquinas](/saints/thomas-aquinas/), her Dominican brother and fellow Doctor; [St Teresa of Ávila](/saints/teresa-of-avila/), the other first woman Doctor; [St Francis of Assisi](/saints/francis-of-assisi/), her fellow patron of Italy; [St Teresa Benedicta of the Cross (Edith Stein)](/saints/edith-stein/), her fellow patroness of Europe; [St Rose of Lima](/saints/rose-of-lima/), who took Catherine as her model; [St Catherine of Alexandria](/saints/catherine-of-alexandria/); and [St Thérèse of Lisieux](/saints/therese-of-lisieux/), the third woman Doctor.
 - See also two Italian women of our own time who, like Catherine, gave everything to Christ young: [Blessed Chiara Luce Badano](/saints/chiara-luce-badano/) and [St Gianna Beretta Molla](/saints/gianna-molla/).
+- [St Kateri Tekakwitha](/saints/kateri-tekakwitha/), the Lily of the Mohawks, was baptised Catherine in 1676 in honour of St Catherine of Siena, and like her gave herself to Christ by a vow of virginity.
 
 ## Sources
 
