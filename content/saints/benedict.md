@@ -21,6 +21,7 @@ Europe, monks, farmers, against poison.
 - Gregory tells how monks tried to **poison** his wine and the cup shattered when he blessed it, which is why the St Benedict medal is used against evil.
 - Monte Cassino was destroyed and rebuilt several times, last after the Allied bombing of 1944.
 - The Rule of St Benedict is still followed by thousands of Benedictine, Cistercian and Trappist monks and nuns.
+- In the last chapter of his Rule, Benedict sends his monks on to "the Rule of our holy father Basil": [St Basil the Great](/saints/basil-the-great/), the father of Eastern monks.
 
 ## Sources
 - [Benedict XVI, General Audience on St Benedict of Norcia (9 Apr 2008), vatican.va](https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080409.html)
