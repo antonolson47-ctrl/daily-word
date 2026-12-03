@@ -80,6 +80,7 @@ Soldiers, athletes, archers, against plague.
 - He became a major **plague saint** in the Middle Ages, perhaps because arrows were a symbol of sudden disease.
 - The arrow-pierced Sebastian was one of Renaissance painters' favourite subjects (Mantegna painted him three times).
 - He is one of the patrons of athletes and of the city of Rome.
+- **Another soldier of Diocletian's persecution.** [St Expeditus](/saints/expeditus/), the soldier martyr of Melitene and patron of urgent causes, has his statue in the church of San Sebastiano in Cuneo, keeping company with Sebastian.
 
 ## Sources
 - [Vatican News: St Sebastian, martyr](https://www.vaticannews.va/en/saints/01/20/st--sebastian--martyr.html)

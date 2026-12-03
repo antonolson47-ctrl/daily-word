@@ -32,6 +32,7 @@ Soldiers, and people who come to faith late. Mantua long claimed his body and ke
 - His name is probably a Latin back-formation from the Greek *lonche*, a lance.
 - The Vienna lance, the one of the Habsburg treasury, was later called the Spear of Destiny. That modern tale is not John's account.
 - Fyodor Zubov's icon shows him as the East remembers him: a martyr-saint in armour, holding a cross, not only a Roman extra in a Crucifixion.
+- **Another Roman soldier.** [St Expeditus](/saints/expeditus/), the soldier martyr of Melitene, stands in the line of the Gospel centurions; he crushed the crow of "tomorrow" and cried "Today!"
 
 ## Sources
 - John 19:31–37; Mark 15:39

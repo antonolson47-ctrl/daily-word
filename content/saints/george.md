@@ -21,6 +21,7 @@ England, Georgia, Catalonia, soldiers, scouts.
 - The red cross on a white field of **England's flag** is St George's cross.
 - In Catalonia, 23 April (Sant Jordi) is a day for giving roses and books.
 - The dragon legend is medieval; the historical George, if we knew more, would have been a Roman soldier, not a knight.
+- **A brother in arms.** [St Expeditus](/saints/expeditus/), the Roman soldier martyr of Melitene who crushed the crow of "tomorrow" and cried "Today!", is another of the Church's beloved soldier saints, martyred like George in the persecution of Diocletian.
 
 ## Sources
 - [Vatican News: St George](https://www.vaticannews.va/en/saints/04/23/st--george--martyr.html)
