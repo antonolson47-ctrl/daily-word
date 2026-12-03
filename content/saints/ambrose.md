@@ -30,6 +30,7 @@ Milan, beekeepers, candlemakers, learners.
 - The Milanese still use the **Ambrosian Rite**, their own form of the Latin liturgy.
 - Milan's Christmas fair, **Oh bej! Oh bej!**, is held around his feast on 7 December, which also opens the La Scala opera season.
 - The saying "When in Rome, do as the Romans do" traces back to his advice (passed on by Augustine) about following local fasting customs.
+- Soon after Ambrose became bishop, [St Basil the Great](/saints/basil-the-great/) wrote to him from Caesarea (Letter 197), rejoicing that God had given Milan such a shepherd.
 
 ## Sources
 - [Benedict XVI, General Audience on St Ambrose of Milan (24 Oct 2007), vatican.va](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20071024.html)
