@@ -726,6 +726,7 @@ Gregory was honoured as a saint by the Church of Rome from the moment of his dea
 - The *Regina Caeli*, which, the legend says, the angels sang during his procession, is still sung in place of the Angelus throughout the Easter season.
 - He defended the singing of **Alleluia** in the Mass outside Eastertide. The man who heard "Alleluia" in the name of an English king loved the word.
 - An angel has stood on the summit of Castel Sant'Angelo for most of the centuries since 590, renewed again and again; the bronze there today was cast in 1753.
+- The Church honours two great Gregorys as Doctors: this Gregory of Rome, and [St Gregory Nazianzen](/saints/gregory-nazianzen/) of Constantinople. When Gregory the Great called the care of souls "the art of arts", he was using a phrase Nazianzen had used two centuries earlier.
 
 <h2 id=sources>Sources</h2>
 
