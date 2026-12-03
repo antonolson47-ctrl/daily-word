@@ -30,6 +30,7 @@ Catania Cathedral (Badia di Sant'Agata and her relics); the Festa di Sant'Agata,
 - Catania's **Festa di Sant'Agata** (3–5 February) is one of the largest religious festivals in the world; devotees in white robes pull her silver reliquary bust through the streets for nearly two days.
 - Sicilian pastry shops make small domed cakes called ***minne di Sant'Agata*** ("St Agatha's breasts") for her feast.
 - Painters, like **Zurbarán** above, show her carrying her breasts on a dish; they were sometimes mistaken for bells or loaves, which is why bell-founders and bakers took her as patron.
+- Agatha is very often painted beside [St Apollonia](/saints/apollonia/) of Alexandria, the virgin martyr with the pincers and tooth, and [St Lucy](/saints/lucy/).
 
 ## Sources
 - [Vatican News: St Agatha](https://www.vaticannews.va/en/saints/02/05/st--agata--virgin-and-martyr.html)

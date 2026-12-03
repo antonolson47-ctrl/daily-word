@@ -73,6 +73,7 @@ The blind, eye disease, Syracuse.
 - Her name comes from *lux*, "light", and her feast once fell near the winter solstice in the old calendar.
 - In **Sweden** and across Scandinavia, girls in white with crowns of candles celebrate **Santa Lucia** on 13 December.
 - Paintings show her holding her **eyes** on a dish, from a late medieval legend that her eyes were put out.
+- Lucy is very often painted beside [St Apollonia](/saints/apollonia/) of Alexandria, the virgin martyr with the pincers and tooth, and [St Agatha](/saints/agatha/).
 
 ## Sources
 - [Vatican News (Italian): Santa Lucia, vergine e martire di Siracusa](https://www.vaticannews.va/it/santo-del-giorno/12/13/santa-lucia--vergine-e-martire-di-siracusa.html)
