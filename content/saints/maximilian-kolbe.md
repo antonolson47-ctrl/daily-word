@@ -22,6 +22,7 @@ Drug addicts, prisoners, journalists, families, the pro-life movement.
 - Kolbe had a lively interest in science and sketched ideas for a spacecraft as a young man.
 - His starvation cell (Block 11) at Auschwitz is a place of pilgrimage.
 - The name Our Lady gave at Lourdes in 1858, "I am the Immaculate Conception", was at the heart of his life and of his Militia of the Immaculata. Read the story of the girl who heard it: [St Bernadette Soubirous](/saints/bernadette/).
+- Kolbe and [St Padre Pio](/saints/padre-pio/) were sons of St Francis in the same generation, born seven years apart, and both were raised to the altars by St John Paul II.
 
 ## Sources
 - [John Paul II, Homily at the canonization of Maximilian Kolbe (10 Oct 1982), vatican.va (Italian)](https://www.vatican.va/content/john-paul-ii/it/homilies/1982/documents/hf_jp-ii_hom_19821010_canonizzazione-kolbe.html)

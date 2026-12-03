@@ -101,7 +101,7 @@ Under the Angevin staircase are the **Cripte Longobarde**, the Lombard crypts. T
 **Nearby sights.**
 - **The Gargano National Park** and the **Foresta Umbra**, an ancient beech forest (part of a UNESCO beech forest site).
 - The coastal towns of **Vieste**, **Peschici** and **Mattinata**.
-- **San Giovanni Rotondo**, the shrine of St Padre Pio, about 25 km away.
+- **San Giovanni Rotondo**, the shrine of [St Padre Pio](/saints/padre-pio/), about 25 km away. Padre Pio loved the archangel and would ask the pilgrims who came to him, "Have you been to St Michael's?"
 - **Siponto**, the place of Bishop Lawrence's cathedral, with a wire-mesh sculpture of the lost early Christian basilica.
 
 <figure><picture><source srcset="/static/art/sm-msa-castle.webp" type="image/webp"><img src="/static/art/sm-msa-castle.jpg" alt="The castle of Monte Sant&#x27;Angelo" loading="lazy" width="800" height="533" style="width:100%;height:auto;border-radius:10px"></picture><figcaption class=src>The castle of Monte Sant&#x27;Angelo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fronte_Castello_di_Monte_Sant%27Angelo.jpg">Ilaria Giuliodori</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</figcaption></figure>
