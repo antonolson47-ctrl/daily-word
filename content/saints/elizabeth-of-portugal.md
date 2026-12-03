@@ -32,6 +32,7 @@ Mosteiro de Santa Clara-a-Nova, Coimbra (her silver tomb); Estremoz castle, wher
 - Her body was found incorrupt when her tomb was opened in 1612; it now lies in a silver and crystal shrine at Santa Clara-a-Nova.
 - Coimbra celebrates the **Festas da Rainha Santa** in July of even-numbered years, with a great procession of her statue.
 - Her pilgrim's staff and the shell-patterned cloak she wore to Santiago are kept at Coimbra.
+- The same miracle of bread turned to roses is told of the humble servant [St Zita](/saints/zita/) of Lucca, who carried her master's bread to the poor in her apron.
 
 ## Sources
 - [Vatican News (Italian): Santa Elisabetta (Isabella) di Portogallo](https://www.vaticannews.va/it/santo-del-giorno/07/04/santa-elisabetta--isabella--di-portogallo.html)

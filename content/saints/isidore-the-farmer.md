@@ -31,6 +31,7 @@ Real Colegiata de San Isidro, Madrid (his tomb); the Ermita de San Isidro and it
 - The US Catholic Rural Life organisation and many farmers' cooperatives in Latin America take him as patron.
 - He is one of the few lay married men canonised in the Middle Ages.
 - In the Alpine lands he is painted again and again beside the Tyrolean farm maid [St Notburga](/saints/notburga/), with her sickle; since 1753 the two have been joint patrons of Munich's Brotherhood of Day Labourers.
+- His sister in holy work is [St Zita](/saints/zita/), the maid of Lucca: angels ploughed Isidore's fields while he prayed, and angels kneaded Zita's bread while she lingered at Mass.
 
 ## Sources
 - [Vatican News (Italian): Sant'Isidoro agricoltore](https://www.vaticannews.va/it/santo-del-giorno/05/15/sant-isidoro--agricoltore.html)

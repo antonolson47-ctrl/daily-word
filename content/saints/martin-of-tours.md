@@ -37,6 +37,7 @@ Soldiers, beggars, tailors, and France. Tours claims him. So does Szombathely, h
 - Martinmas, 11 November, was a day for slaughtering the goose and tasting the new wine, long before it was Armistice Day. The 1918 armistice fell on his feast. He did not cause the date. The coincidence is why some war memorials sit under his name.
 - A spell of warm weather in November is still called St Martin's summer in several languages.
 - Sulpicius says Martin would not let his visitors sit him in a bishop's chair if he could help it. He sat on a stool.
+- In Lucca, whose cathedral is dedicated to him, the servant [St Zita](/saints/zita/) gave her master's fur cloak to a freezing beggar at the door of San Frediano one Christmas Eve, and an angel brought it back.
 
 ## Sources
 - Sulpicius Severus, *Life of St Martin* and the *Dialogues* (c. 396–404)
