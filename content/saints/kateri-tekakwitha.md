@@ -684,7 +684,7 @@ Native Americans and the First Nations; Canada, as its "Protectress"; ecology an
 - She was beatified on the same day in 1980 as two founders of the Church in Canada, Bishop François de Laval and Mother Marie de l'Incarnation.
 - The **Tekakwitha Conference**, founded in 1939, gathers Native Catholics of the United States and Canada every year, and local prayer groups called **Kateri Circles** meet in her name.
 - **Île Tekakwitha**, an island in the St Lawrence belonging to Kahnawake, is named after her.
-- Related saints on this site: [St Rose of Lima](/saints/rose-of-lima/), the first saint of the Americas; [St Elizabeth Ann Seton](/saints/elizabeth-ann-seton/), the first saint born in the United States; [St Juan Diego](/saints/juan-diego/); [St Damien](/saints/damien/); [St Catherine of Siena](/saints/catherine-of-siena/); [St Genevieve](/saints/genevieve/); [St Francis Xavier](/saints/francis-xavier/); [St Ignatius of Loyola](/saints/ignatius-of-loyola/); and [St John Paul II](/saints/john-paul-ii/).
+- Related saints on this site: [St Rose of Lima](/saints/rose-of-lima/), the first saint of the Americas; [St Elizabeth Ann Seton](/saints/elizabeth-ann-seton/), the first saint born in the United States; [St Juan Diego](/saints/juan-diego/); [St Damien](/saints/damien/); [St Catherine of Siena](/saints/catherine-of-siena/); [St Genevieve](/saints/genevieve/); [St Francis Xavier](/saints/francis-xavier/); [St Ignatius of Loyola](/saints/ignatius-of-loyola/); [St John Paul II](/saints/john-paul-ii/); and [St Carlo Acutis](/saints/carlo-acutis/), the young saint of the Eucharist canonised in 2025.
 
 ## Sources
 

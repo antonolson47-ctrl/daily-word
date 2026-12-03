@@ -22,6 +22,7 @@ Television, eye disease, embroiderers.
 - **Pope Pius XII** named her patron of **television** in 1958, because when she was too ill to attend Mass she reportedly saw and heard it on the wall of her room.
 - Tradition says she turned back Saracen soldiers attacking San Damiano by holding up the Blessed Sacrament.
 - In the Lower Basilica at Assisi, Simone Martini painted Clare side by side with [St Elizabeth of Hungary](/saints/elizabeth-of-hungary/), the princess who followed Francis in Germany.
+- Her rescue of San Damiano by holding up the Blessed Sacrament in 1240 is one of the Eucharistic miracles in the exhibition created by [St Carlo Acutis](/saints/carlo-acutis/), who now rests a few streets from her basilica in Assisi.
 
 ## Sources
 - [Benedict XVI, General Audience on St Clare of Assisi (15 Sep 2010), vatican.va](https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100915.html)
