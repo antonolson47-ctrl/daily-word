@@ -168,7 +168,7 @@ Where the saints lived, died and are honoured, and where to go to visit them. Pi
 | [St Anthony the Abbot](/saints/anthony-the-abbot/) | Red Sea mountains (Egypt) | Monastery of St Anthony, near Zafarana, Egypt; Saint-Antoine-l'Abbaye, France (relics) |
 | [St Margaret of Antioch](/saints/margaret-of-antioch/) | Antioch in Pisidia (Turkey) | Montefiascone Cathedral, Italy (relics claimed); St Margaret's, Westminster |
 | [St Barbara](/saints/barbara/) | Nicomedia (Turkey) / Heliopolis (Lebanon or Egypt) | St Barbara's Church, Old Cairo; St Vladimir's Cathedral, Kyiv (relics claimed) |
-| [St Polycarp](/saints/polycarp/) | Smyrna (İzmir, Turkey) | Church of St Polycarp, İzmir |
+| [St Polycarp](/saints/polycarp/) | Smyrna (İzmir, Turkey); Ephesus; Rome; Lyon (France) | Church of St Polycarp and Mount Pagus, İzmir; Basilica of St John, Ephesus; Sant'Ambrogio della Massima, Rome; Église Saint-Polycarpe, Lyon |
 | [Sts Perpetua and Felicity](/saints/perpetua-and-felicity/) | Carthage (Tunisia) | The Roman amphitheatre of Carthage; ruins of the Basilica Maiorum |
 | [St Apollonia](/saints/apollonia/) | Alexandria (Egypt) | Honoured across Europe; relics claimed in many churches |
 | [St Athanasius](/saints/athanasius/) | Alexandria (Egypt) | St Mark's Coptic Cathedral, Cairo (relic returned in 1973); San Zaccaria, Venice; Sant'Atanasio dei Greci and the Cathedra Petri, Rome |

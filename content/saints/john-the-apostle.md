@@ -211,6 +211,7 @@ In Parma the abbey church of **San Giovanni Evangelista** holds Correggio's dome
 - By tradition he is the only one of the Twelve who **was not martyred**, dying of old age.
 - A legend says he was handed a **poisoned cup** and blessed it, and the poison left as a serpent; that's why he is often painted holding a chalice with a snake.
 - His symbol among the four evangelists is the **eagle**, because his Gospel soars into theology from its first line, "In the beginning was the Word".
+- His disciple [St Polycarp](/saints/polycarp/), bishop of Smyrna, carried John's teaching into the middle of the second century and handed it on to St Irenaeus; burned at eighty-six, he died on 23 February 155.
 
 ## Sources
 - [Benedict XVI, General Audience on John, son of Zebedee (5 Jul 2006), vatican.va](https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060705.html)
