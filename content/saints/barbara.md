@@ -29,6 +29,7 @@ Artillery, miners, firefighters, mathematicians, architects, sudden death.
 - She is one of the Fourteen Holy Helpers.
 - Paintings show her with a three-windowed tower.
 - Santa Barbara, California, is named after her.
+- Her sister Helpers include [St Margaret of Antioch](/saints/margaret-of-antioch/), with whom she stands on English rood screens and in the altarpieces of the *virgines capitales*, the tower beside the dragon.
 
 <figure class=photo>
 <picture><source srcset="/static/art/barbara-van-eyck-600.webp 600w,/static/art/barbara-van-eyck.webp 1280w" sizes="(max-width:760px) 100vw,760px" type="image/webp"><img src="/static/art/barbara-van-eyck.jpg" alt="Jan van Eyck's 1437 drawing of Saint Barbara seated with a book and a palm, a tall Gothic tower under construction behind her." width="960" height="1395" loading="lazy"></picture>
