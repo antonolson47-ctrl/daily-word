@@ -22,6 +22,7 @@ World Youth Day, young people, and families.
 - As a young man he was a **soccer goalkeeper**, as well as a skier, hiker and kayaker.
 - He wrote poetry and plays, and spoke many languages.
 - On 22 June 1980 he beatified [St Kateri Tekakwitha](/saints/kateri-tekakwitha/), the Lily of the Mohawks, the first Native American to be beatified.
+- His last journey outside Italy, in August 2004, was a pilgrimage to Lourdes, where he knelt as a sick man among the sick at the grotto where Our Lady appeared to [St Bernadette Soubirous](/saints/bernadette/).
 
 ## Sources
 - [Vatican News: St John Paul II](https://www.vaticannews.va/en/saints/10/22/st--john-paul--ii--pope.html)
