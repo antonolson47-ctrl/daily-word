@@ -28,6 +28,7 @@ People of mixed race, barbers, hairdressers, public health workers, social justi
 ## Trivia
 - He was the first Black saint of the Americas.
 - He is shown with a broom, and often with a dog, cat and mouse at his feet.
+- He served the sick of Lima in the same years as [St Rose of Lima](/saints/rose-of-lima/), Lima's other great Dominican saint; their relics rest together, with St John Macías, in the Altar of the Peruvian Saints at Santo Domingo.
 
 ## Sources
 - [Vatican News: St Martin de Porres](https://www.vaticannews.va/en/saints/11/03/st--martin-de-porres--dominican.html)
