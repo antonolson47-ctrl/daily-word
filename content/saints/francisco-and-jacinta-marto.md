@@ -32,6 +32,7 @@ Sanctuary of Fátima: Chapel of the Apparitions and the Basilica of Our Lady of 
 - The miracle approved for their canonisation was the healing of a Brazilian boy who had fallen from a window in 2013.
 - Their cousin **Lúcia** became a Carmelite nun and died in 2005, aged 97; her own cause for sainthood is under way.
 - Fátima draws several million pilgrims a year; the big pilgrimages are on 12–13 May and 12–13 October.
+- Like [St Bernadette Soubirous](/saints/bernadette/) at Lourdes in 1858, the Fátima children were poor young shepherds, and Our Lady asked them, as she asked Bernadette, for prayer and penance for sinners.
 
 ## Sources
 - [Pope Francis, Homily at the canonization of Francisco and Jacinta Marto, Fátima (13 May 2017), vatican.va](https://www.vatican.va/content/francesco/en/homilies/2017/documents/papa-francesco_20170513_omelia-pellegrinaggio-fatima.html)

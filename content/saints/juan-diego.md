@@ -22,6 +22,7 @@ Indigenous peoples (popularly).
 - Our Lady of Guadalupe's feast is 12 December, three days after his.
 - The image shows Mary with dark skin and Indigenous features, a powerful symbol for Mexico.
 - [St Kateri Tekakwitha](/saints/kateri-tekakwitha/), the Lily of the Mohawks, canonised in 2012, is the first Native American saint from what are now the United States and Canada.
+- Like [St Bernadette Soubirous](/saints/bernadette/) at Lourdes three centuries later, he was a poor, humble visionary sent by Our Lady to ask the Church for a chapel at the place where she appeared.
 
 ## Sources
 - [John Paul II, Canonization Mass of Juan Diego, Mexico City (31 Jul 2002), vatican.va](https://www.vatican.va/content/john-paul-ii/en/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html)
