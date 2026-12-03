@@ -33,6 +33,7 @@ Ireland, dairy workers, midwives, newborns, poets.
 ## Trivia
 - Since 2023 Ireland has a public holiday on or near 1 February in her honour, the first named after a woman.
 - Her head is said to be kept in a church in Lumiar, Lisbon.
+- [St Brendan the Navigator](/saints/brendan/) came to Kildare to ask how she loved God. He told her he never crossed seven furrows without his mind on God; she answered that from the hour she set her mind on God, she never took it from Him for a moment.
 
 ## Sources
 - [Catholic Encyclopedia: St Brigid of Ireland](https://www.newadvent.org/cathen/02784b.htm)

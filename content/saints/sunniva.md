@@ -33,6 +33,7 @@ Diocese of Bergen and the western Norwegian coast, sailors (regional).
 ## Trivia
 - Selja is considered the cradle of the Norwegian Church alongside Stiklestad and Nidaros.
 - Pilgrim boats still land visitors under the cave-church on Selja each summer.
+- Another Irish saint who trusted God on the open sea: [St Brendan the Navigator](/saints/brendan/), who sailed the Atlantic in a hide-covered currach.
 
 ## Sources
 - [Store norske leksikon: Sunniva (Norwegian national encyclopedia)](https://snl.no/Sunniva)
