@@ -32,6 +32,7 @@ Catholic schools, widows, people whose faith has cost them a social world, and t
 - The 1835 Penniman print, above, is a devotional likeness made fourteen years after her death, not a photograph. It already dresses her in the cap and cape of the community.
 - She translated and adapted European spiritual books for her sisters while running a school and nursing the sick.
 - Two of her daughters, Anna Maria and Rebecca, died of tuberculosis before she did. The community she founded also became her children's household.
+- Another of the first saints of North America is [St Kateri Tekakwitha](/saints/kateri-tekakwitha/), the Lily of the Mohawks, born in New York's Mohawk valley in 1656 and canonised in 2012.
 
 ## Sources
 - [Vatican News: St Elizabeth Ann Seton](https://www.vaticannews.va/en/saints/01/04/st-elizabeth-ann-seton.html)

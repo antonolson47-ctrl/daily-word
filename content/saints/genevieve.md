@@ -29,6 +29,7 @@ Paris, fever, drought, and women in public danger. Also, in the old lists, disas
 - Vigée Le Brun's late painting makes her a shepherdess with a distaff, a halo and a rainbow over a village. The candle is her older attribute: the devils of her Life kept blowing it out, and she relit it without a flint.
 - Her church became the burial place of French kings' rivals: the Panthéon holds Voltaire, Rousseau and Victor Hugo, on the site of her abbey.
 - The early Life is the source to read. Later medieval lives add dragons and candle-miracles. The Attila episode and the grain boats are already in the sixth-century text.
+- [St Kateri Tekakwitha](/saints/kateri-tekakwitha/), the Mohawk virgin who died near Montreal in 1680, came to be called "the Geneviève of New France."
 
 ## Sources
 - [Vatican News: saints of 3 January (St Geneviève)](https://www.vaticannews.va/en/saints/01/03.html)
