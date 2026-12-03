@@ -33,6 +33,7 @@ Girls, chastity, engaged couples, victims of sexual abuse.
 ## Trivia
 - Keats's poem *The Eve of St Agnes* comes from the folk belief that girls would dream of their future husband on the night of 20 January.
 - Her skull is kept in Sant'Agnese in Agone on Piazza Navona.
+- Agnes and [St Margaret of Antioch](/saints/margaret-of-antioch/) are both girl martyrs who refused marriage to a powerful pagan suitor for love of Christ, and they are often painted together among the holy virgins.
 
 ## Sources
 - [Vatican News: St Agnes](https://www.vaticannews.va/en/saints/01/21/st--agnes--virgin-and-martyr.html)

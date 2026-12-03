@@ -22,6 +22,7 @@ England, Georgia, Catalonia, soldiers, scouts.
 - In Catalonia, 23 April (Sant Jordi) is a day for giving roses and books.
 - The dragon legend is medieval; the historical George, if we knew more, would have been a Roman soldier, not a knight.
 - **A brother in arms.** [St Expeditus](/saints/expeditus/), the Roman soldier martyr of Melitene who crushed the crow of "tomorrow" and cried "Today!", is another of the Church's beloved soldier saints, martyred like George in the persecution of Diocletian.
+- George is not the only dragon-slayer of the old calendars: [St Margaret of Antioch](/saints/margaret-of-antioch/), the shepherdess of Pisidia, was swallowed by a dragon and burst out of it by the sign of the cross. The two are often painted side by side, she with her dragon on a leash and he with his on a lance.
 
 ## Sources
 - [Vatican News: St George](https://www.vaticannews.va/en/saints/04/23/st--george--martyr.html)
