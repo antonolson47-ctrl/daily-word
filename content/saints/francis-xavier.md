@@ -22,6 +22,7 @@ Missions, missionaries, India, Japan, Navarre.
 - His letters to Europe, describing Asia, were widely printed and inspired many missionaries.
 - A legend says a crab returned his lost crucifix from the sea on the way to the Moluccas.
 - As a young Sacred Hearts student in 1863, [St Damien of Molokai](/saints/damien/) had his photograph taken in the pose of St Francis Xavier, his hero, before sailing for Hawaii.
+- The mission church at Kahnawake, near Montreal, is dedicated to St Francis Xavier, and keeps the tomb of [St Kateri Tekakwitha](/saints/kateri-tekakwitha/), the first Native American saint.
 
 ## Sources
 - [Vatican News: St Francis Xavier](https://www.vaticannews.va/en/saints/12/03/st--francis--saverio--jesuit---apostle-of-the-indies--patron-of-.html)
