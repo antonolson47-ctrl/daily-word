@@ -434,6 +434,7 @@ Scotland, Greece, Russia, Ukraine, Romania and Barbados; the Ecumenical Patriarc
 - The first Sunday of Advent is always the Sunday nearest to St Andrew's Day.
 - The **St Andrew Christmas Novena** is said fifteen times a day from his feast until Christmas.
 - Andrew is named in every list of the Twelve, always among the first four.
+- The Church of Constantinople honours Andrew as its founder. In 2004 Pope John Paul II returned the relics of [St Gregory Nazianzen](/saints/gregory-nazianzen/), the Theologian who won that city back to the faith of Nicaea, to the Ecumenical Patriarch, Andrew's successor in the eyes of the Orthodox Church.
 
 ## Sources
 - [Benedict XVI, General Audience on Andrew, the "Protoclete" (14 Jun 2006), vatican.va](https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060614.html)
