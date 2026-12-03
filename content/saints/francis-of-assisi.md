@@ -432,6 +432,7 @@ Italy; animals; ecology and those who care for creation; and merchants. He is al
 - Francis was never ordained a priest. He was a deacon, and out of reverence he would not go further.
 - The **Tau**, the T-shaped cross, was his favourite sign. He signed his letters with it, including the blessing he wrote for Brother Leo.
 - Pilgrims to Assisi greet one another with his words: *Pace e bene*, "peace and good."
+- [St Kateri Tekakwitha](/saints/kateri-tekakwitha/), the first Native American saint, is honoured with St Francis as a patron of ecology and the environment.
 
 ## Sources
 - [Thomas of Celano, *The Life of St Francis*, chapter 30: the crib at Greccio (Brothers of Peace)](https://brothersofpeace.org/news-events/blog/284-greccio-text)

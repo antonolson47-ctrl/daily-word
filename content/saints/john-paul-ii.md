@@ -21,6 +21,7 @@ World Youth Day, young people, and families.
 - He survived being **shot in St Peter's Square on 13 May 1981**, the feast of Our Lady of Fátima, and later visited his attacker in prison to forgive him.
 - As a young man he was a **soccer goalkeeper**, as well as a skier, hiker and kayaker.
 - He wrote poetry and plays, and spoke many languages.
+- On 22 June 1980 he beatified [St Kateri Tekakwitha](/saints/kateri-tekakwitha/), the Lily of the Mohawks, the first Native American to be beatified.
 
 ## Sources
 - [Vatican News: St John Paul II](https://www.vaticannews.va/en/saints/10/22/st--john-paul--ii--pope.html)
