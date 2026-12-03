@@ -319,6 +319,7 @@ Lost things, the poor, Portugal, Padua, travellers, and people in need of grace.
 - In Portugal no one calls him "of Padua." He is *Santo António de Lisboa*, and 13 June is Lisbon's great popular feast.
 - The little English rhyme "Tony, Tony, look around, something's lost and must be found" is a folk prayer, not a text of the Church. The older words are the ones in *Si quaeris*.
 - He is usually shown with a **lily** for purity, a **book** for his preaching, or the **Child Jesus** in his arms.
+- The miracle of the mule of Rimini (1227) is one of the Eucharistic miracles in the exhibition created by [St Carlo Acutis](/saints/carlo-acutis/), who counted St Anthony among his favourite saints.
 
 ## Sources
 - [Benedict XVI, General Audience on St Anthony of Padua (10 Feb 2010), vatican.va](https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20110210.html)

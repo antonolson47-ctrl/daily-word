@@ -33,6 +33,7 @@ Young people, students, schoolchildren, editors, magicians and stage illusionist
 ## Trivia
 - The Salesians are now one of the largest religious orders in the world, with schools in over 130 countries.
 - His body lies in the Basilica of Mary Help of Christians, Turin.
+- [St Carlo Acutis](/saints/carlo-acutis/) counted Don Bosco's pupil St Dominic Savio among his favourite saints.
 
 ## Sources
 - [Catholic Encyclopedia: St John Bosco](https://www.newadvent.org/cathen/02689d.htm)

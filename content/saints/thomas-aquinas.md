@@ -558,6 +558,7 @@ Pope **John XXII** canonised Thomas at Avignon on **18 July 1323**, less than fi
 - The theological school that follows his teaching is called **Thomism**, and Rome's Dominican university, the Angelicum, is named after his title, the Angelic Doctor.
 - In 2024 his skull, kept by the Dominicans in Toulouse, was carried on a pilgrimage across the United States for the 750th anniversary of his death.
 - Other Doctors of the Church on this site: [St Augustine](/saints/augustine/), whom he quoted more than any other Father, [St Jerome](/saints/jerome/), [St Ambrose](/saints/ambrose/), [St Gregory the Great](/saints/gregory-the-great/), [St Catherine of Siena](/saints/catherine-of-siena/) and [St Teresa of Ávila](/saints/teresa-of-avila/). Read also of [St Dominic](/saints/dominic/), whose order he joined, [St Benedict](/saints/benedict/), whose monks raised him, and [St Louis IX](/saints/louis-ix/), the king who admired him.
+- [St Carlo Acutis](/saints/carlo-acutis/), the young saint of the Eucharist canonised in 2025, included the miracle of Bolsena, which led to the feast of Corpus Christi and to St Thomas's hymns, in his exhibition of Eucharistic miracles.
 
 ## Sources
 - [Pope Benedict XVI, General Audience of 2 June 2010: St Thomas Aquinas (1)](https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100602.html)

@@ -725,6 +725,7 @@ Missions and missionaries (with St Francis Xavier); France (with St Joan of Arc)
 - She loved the writings of [St John of the Cross](/saints/john-of-the-cross/), and his words are woven through her own.
 - Her heroine was [St Joan of Arc](/saints/joan-of-arc/), with whom she shares the title of patroness of France. She is one of four women Doctors of the Church with [St Teresa of Ávila](/saints/teresa-of-avila/), [St Catherine of Siena](/saints/catherine-of-siena/) and [St Hildegard](/saints/hildegard/), and patroness of the missions with [St Francis Xavier](/saints/francis-xavier/).
 - When she was six, in 1879, another young French nun died: [St Bernadette Soubirous](/saints/bernadette/), the visionary of Lourdes, who also loved to be little and hidden, and said Our Lady had used her "like a broom".
+- [St Carlo Acutis](/saints/carlo-acutis/), the Milan teenager canonised in 2025, shared her love of the "little way" of holiness in ordinary things, and like her offered his short life and his sufferings for the Church.
 
 ## Sources
 
