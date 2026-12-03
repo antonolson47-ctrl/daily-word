@@ -649,7 +649,7 @@ The **Americas** and the New World; **Peru**, **Lima**, and the **Philippines** 
 - The city of Santa Rosa in California is said to take its name from her, and dozens of towns called Santa Rosa from Mexico to Argentina and the Philippines bear her name.
 - She was baptised Isabel, and her confirmation name, Rose, is the name the Church gave her; she herself added "of St Mary".
 - Three saints of Lima, Rose, Martin de Porres and John Macías, rest together in one altar in the Basilica of Santo Domingo.
-- Related saints on this site: [St Catherine of Siena](/saints/catherine-of-siena/), [St Martin de Porres](/saints/martin-de-porres/), [St Dominic](/saints/dominic/), [St Thomas Aquinas](/saints/thomas-aquinas/), [St Bartholomew](/saints/bartholomew/), [St Juan Diego](/saints/juan-diego/), [St Peter Claver](/saints/peter-claver/), [St Felipe de Jesús](/saints/felipe-de-jesus/), [St Kateri Tekakwitha](/saints/kateri-tekakwitha/), [St Gianna Beretta Molla](/saints/gianna-molla/), [St Patrick](/saints/patrick/).
+- Related saints on this site: [St Catherine of Siena](/saints/catherine-of-siena/), [St Martin de Porres](/saints/martin-de-porres/), [St Dominic](/saints/dominic/), [St Thomas Aquinas](/saints/thomas-aquinas/), [St Bartholomew](/saints/bartholomew/), [St Juan Diego](/saints/juan-diego/), [St Peter Claver](/saints/peter-claver/), [St Felipe de Jesús](/saints/felipe-de-jesus/), [St Kateri Tekakwitha](/saints/kateri-tekakwitha/), [St Gianna Beretta Molla](/saints/gianna-molla/), [St Patrick](/saints/patrick/), [St Zita](/saints/zita/).
 
 <h2 id=sources>Sources</h2>
 
