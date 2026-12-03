@@ -23,6 +23,7 @@ World Youth Day, young people, and families.
 - He wrote poetry and plays, and spoke many languages.
 - On 22 June 1980 he beatified [St Kateri Tekakwitha](/saints/kateri-tekakwitha/), the Lily of the Mohawks, the first Native American to be beatified.
 - His last journey outside Italy, in August 2004, was a pilgrimage to Lourdes, where he knelt as a sick man among the sick at the grotto where Our Lady appeared to [St Bernadette Soubirous](/saints/bernadette/).
+- As a young priest studying in Rome in 1948 he travelled to San Giovanni Rotondo to make his confession to [St Padre Pio](/saints/padre-pio/); in 1962, as a bishop, he asked the friar's prayers for his friend Wanda Półtawska, who was healed of cancer, and in 2002 he canonised him.
 
 ## Sources
 - [Vatican News: St John Paul II](https://www.vaticannews.va/en/saints/10/22/st--john-paul--ii--pope.html)

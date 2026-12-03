@@ -32,6 +32,7 @@ Santuario di Santa Gemma (Passionist monastery), Lucca, where her body rests; Ca
 - Only a handful of photographs of her survive, all taken in the last years of her life.
 - She is often called the "**Daughter of the Passion**".
 - Her body rests in the Passionist monastery in Lucca, which she longed to enter but could not.
+- Another great Italian mystic of the Passion, [St Padre Pio](/saints/padre-pio/), received the visible stigmata in 1918, fifteen years after Gemma's death, and bore them for fifty years.
 
 ## Sources
 - [Vatican News (Italian): Santa Gemma Galgani](https://www.vaticannews.va/it/santo-del-giorno/04/11/santa-gemma-galgani--vergine-lucchese--terziaria-passionista.html)
