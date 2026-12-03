@@ -202,7 +202,7 @@ Artists have loved to paint Augustine as a bishop and a scholar: in his study, w
 </figure>
 
 ## Path to sainthood
-Venerated immediately after his death (pre-Congregation). Named one of the four original **Doctors of the Church** (with Ambrose, Jerome and Gregory) by **Pope Boniface VIII in 1298**.
+Venerated immediately after his death (pre-Congregation). Named one of the four original **Doctors of the Church** (with [Ambrose](/saints/ambrose/), [Jerome](/saints/jerome/) and [Gregory the Great](/saints/gregory-the-great/)) by **Pope Boniface VIII in 1298**.
 
 ## Patronages
 Theologians, printers, brewers, and those struggling with sin.
