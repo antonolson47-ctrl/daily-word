@@ -548,6 +548,7 @@ Penitents and all who are turning back to God; chastity, and those struggling wi
 - In the last scene of Goethe's *Faust*, set to music in Mahler's Eighth Symphony, *Maria Aegyptiaca* is one of the three penitent women who pray to the Mother of God for Faust's soul.
 - She is **not** St Mary Magdalene, though Western painters sometimes painted the two desert Marys alike, and Giotto's workshop put her meeting with Zosimas among the Magdalene's stories at Assisi.
 - Related saints on this site: [St Mary Magdalene](/saints/mary-magdalene/), the first great penitent of the Gospel; [St Anthony the Abbot](/saints/anthony-the-abbot/), father of the Egyptian desert; [St Onuphrius](/saints/onuphrius/), the hermit whose grave was also dug by lions; [St Moses the Black](/saints/moses-the-black/), the robber who became a desert saint; [St Margaret of Cortona](/saints/margaret-of-cortona/), the penitent of Tuscany; and [St Helena](/saints/helena/), whose finding of the True Cross gave the feast on which Mary was converted.
+- Another great woman saint of Alexandria: [St Apollonia](/saints/apollonia/), the aged virgin who went through the fire for Christ in the city's riots of 248–249.
 
 ## Sources
 

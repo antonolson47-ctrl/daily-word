@@ -172,6 +172,7 @@ Theologians, and people who have to hold a true thing when the room disagrees. R
 - The *Life of Antony* was a bestseller of the ancient world. Augustine, in the *Confessions*, tells how the story of men who had read it helped to bring about his own conversion.
 - A few years after his death, [St Gregory Nazianzen](/saints/gregory-nazianzen/) preached a great sermon in his honour in Constantinople, holding him up to the whole Church as the model of a bishop and a champion of the Holy Trinity.
 - [St Basil the Great](/saints/basil-the-great/) wrote to Athanasius from Caesarea in the 370s, calling on the old champion of Nicaea to help heal the divisions of the Eastern Churches; Basil carried the defence of the Creed on to the next generation.
+- A century before Athanasius, his Church of Alexandria gave the world [St Apollonia](/saints/apollonia/), the aged virgin martyred in the riots of 248–249, whose story his predecessor St Dionysius wrote down.
 
 ## Sources
 - [Benedict XVI, General Audience on St Athanasius (20 June 2007), vatican.va](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070620.html)
