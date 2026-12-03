@@ -33,6 +33,7 @@ Mothers, expectant mothers, ranchers, Carthage.
 ## Trivia
 - A 4th-century inscription naming them was found in the Basilica Maiorum in Carthage in 1907.
 - St Augustine preached on their feast several times.
+- Their *Passion* belongs to the same family as the *Martyrdom of [St Polycarp](/saints/polycarp/)* (c. 155), the oldest account of a Christian martyr after the New Testament.
 
 ## Sources
 - [Catholic Encyclopedia: Sts Felicitas and Perpetua](https://www.newadvent.org/cathen/06029a.htm)

@@ -91,6 +91,7 @@ Deacons, stonemasons, headaches.
 - His feast falls on **26 December**, the day after Christmas; the carol *Good King Wenceslas* is set "on the Feast of Stephen".
 - According to a 5th-century account, a priest named Lucian reported finding Stephen's relics in 415 after a dream; much of this story is tradition.
 - His name in Greek, *Stephanos*, means "crown", a play on words early writers loved: the first martyr received the first crown.
+- The *Martyrdom of [St Polycarp](/saints/polycarp/)* (c. 155), the oldest martyr's account after the Acts of the Apostles, tells his death as a copy of the Passion, just as Luke tells Stephen's.
 
 ## Songs & music
 Stephen's feast is **26 December**, the second day of Christmas, and in Britain and Ireland it is also **Boxing Day**. Sitting inside the Christmas season, the day gathered carols and folk customs of its own. See the [Feast of Saint Stephen](https://en.wikipedia.org/wiki/Feast_of_Saint_Stephen).
