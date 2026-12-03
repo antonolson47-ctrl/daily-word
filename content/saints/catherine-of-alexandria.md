@@ -35,6 +35,7 @@ Students, philosophers, librarians, preachers, young women, wheelwrights, and an
 - The Sinai monastery was never captured in the Arab conquests. Its library still holds the *Codex Sinaiticus* leaves that did not go to London, Leipzig and St Petersburg, and icons older than almost any in Europe.
 - She is not [Catherine of Siena](/saints/catherine-of-siena/). The two share a name, a book and a habit of being painted with a lily or a wheel, and otherwise nothing.
 - Alexandria's other virgin martyr: [St Apollonia](/saints/apollonia/), the aged consecrated virgin who chose the fire rather than deny Christ in 248–249, and who is painted beside Catherine on many altarpieces.
+- Her companion among the virgin martyrs is [St Margaret of Antioch](/saints/margaret-of-antioch/): the two were Joan of Arc's saints, they are counted together among the Fourteen Holy Helpers, and Catherine's wheel and Margaret's dragon stand side by side in countless altarpieces.
 
 ## Sources
 - [Vatican News: saints of 25 November (St Catherine of Alexandria)](https://www.vaticannews.va/en/saints/11/25.html)

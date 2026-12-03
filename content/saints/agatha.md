@@ -31,6 +31,7 @@ Catania Cathedral (Badia di Sant'Agata and her relics); the Festa di Sant'Agata,
 - Sicilian pastry shops make small domed cakes called ***minne di Sant'Agata*** ("St Agatha's breasts") for her feast.
 - Painters, like **Zurbarán** above, show her carrying her breasts on a dish; they were sometimes mistaken for bells or loaves, which is why bell-founders and bakers took her as patron.
 - Agatha is very often painted beside [St Apollonia](/saints/apollonia/) of Alexandria, the virgin martyr with the pincers and tooth, and [St Lucy](/saints/lucy/).
+- She is painted, too, in the company of [St Margaret of Antioch](/saints/margaret-of-antioch/), the shepherdess with the dragon, among the holy virgins who stand around the Madonna in old altarpieces.
 
 ## Sources
 - [Vatican News: St Agatha](https://www.vaticannews.va/en/saints/02/05/st--agata--virgin-and-martyr.html)

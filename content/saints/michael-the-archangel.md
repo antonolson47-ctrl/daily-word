@@ -128,6 +128,8 @@ Michael is not a canonised human but one of the three archangels named in the Ca
 ## Patronages
 Soldiers, police officers, paramedics, the sick, grocers in some old lists, and a good death. France took him as patron in the Order of St Michael (1469). Sailors of Symi still claim the Taxiarch.
 
+With [St Catherine of Alexandria](/saints/catherine-of-alexandria/) and [St Margaret of Antioch](/saints/margaret-of-antioch/), Michael was one of the three heavenly voices who spoke to [St Joan of Arc](/saints/joan-of-arc/) at Domrémy. On the painted screens of England he often stands beside Margaret, each with a dragon beneath his feet and hers.
+
 ## Sources
 - Daniel 10:13, 10:21, 12:1; Jude 9; Revelation 12:7–9; Deuteronomy 34:5–6; Tobit 12:15; Luke 1:19, 26; Quran 2:98
 - [Vatican News: St Michael the Archangel](https://www.vaticannews.va/en/saints/09/29/st--michael--archangel.html)
