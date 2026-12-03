@@ -179,7 +179,7 @@ Where the saints lived, died and are honoured, and where to go to visit them. Pi
 | [St John Chrysostom](/saints/john-chrysostom/) | Istanbul / Rome | Church of St George in the Phanar, Istanbul (relics returned in 2004); also St Peter's, Rome |
 | [St Charbel](/saints/charbel/) | Annaya (Lebanon) | Monastery of St Maron and the hermitage of Sts Peter and Paul, Annaya |
 | [St Basil the Great](/saints/basil-the-great/) | Caesarea (Kayseri, Turkey) | The city of his see; the monastic life he shaped is still kept across the East |
-| [St Gregory Nazianzen](/saints/gregory-nazianzen/) | Nazianzus / Istanbul | His own country in Cappadocia; the church of St George at the Phanar, where relics returned in 2004 are kept |
+| [St Gregory Nazianzen](/saints/gregory-nazianzen/) | Güzelyurt / Istanbul / Rome | His home at Güzelyurt (Arianzus) in Cappadocia, with the Church of St Gregory; the Patriarchal Church of St George at the Phanar, where his relics returned from Rome in 2004 |
 | [St Philip the Apostle](/saints/philip-apostle/) | Bethsaida / Hierapolis | Bethsaida on the lake; Hierapolis in Phrygia, the old tomb tradition |
 | [St James the Less](/saints/james-the-less/) | Jerusalem | The Jerusalem church, if he is James the Lord's brother; not the Camino's James |
 | [St Barnabas](/saints/barnabas/) | Salamis (Cyprus) | The Monastery of St Barnabas near Salamis (check travel advice); Antioch, where he taught with Paul |
