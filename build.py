@@ -8,11 +8,11 @@ BASE=''
 def _analytics():
     try: return json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'analytics.json')))
     except Exception: return {}
-_A=_analytics(); GA_ID=_A.get('ga4_measurement_id','').strip(); GSC_TOKEN=_A.get('google_site_verification','').strip()
+_A=_analytics(); GA_ID=_A.get('ga4_measurement_id','').strip(); GTM_ID=_A.get('gtm_container_id','').strip(); GSC_TOKEN=_A.get('google_site_verification','').strip()
 def analytics_head():
     out=''
     if GSC_TOKEN: out+=f'<meta name="google-site-verification" content="{html.escape(GSC_TOKEN)}">'
-    if GA_ID: out+=f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","{GA_ID}");</script>'
+    if GTM_ID: out+=f'<script async src="https://www.googletagmanager.com/gtm.js?id={GTM_ID}"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){{dataLayer.push(arguments);}}\n  gtag(\'js\', new Date());\n</script>'
     return out
 def md(t): return markdown.markdown(t,extensions=['tables','md_in_html'])
 def more(label):
