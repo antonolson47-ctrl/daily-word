@@ -4,6 +4,16 @@ import os, re, json, shutil, html, sys, datetime
 import markdown
 ROOT=os.path.dirname(os.path.abspath(__file__)); C=os.path.join(ROOT,'content'); OUT=os.path.join(ROOT,'docs')
 BASE=''
+# ---- analytics / Search Console config (analytics.json). Empty values emit nothing.
+def _analytics():
+    try: return json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'analytics.json')))
+    except Exception: return {}
+_A=_analytics(); GA_ID=_A.get('ga4_measurement_id','').strip(); GSC_TOKEN=_A.get('google_site_verification','').strip()
+def analytics_head():
+    out=''
+    if GSC_TOKEN: out+=f'<meta name="google-site-verification" content="{html.escape(GSC_TOKEN)}">'
+    if GA_ID: out+=f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","{GA_ID}");</script>'
+    return out
 def md(t): return markdown.markdown(t,extensions=['tables','md_in_html'])
 def more(label):
     return f'<span class=more>{html.escape(label)} <span aria-hidden=true>→</span></span>'
@@ -19,7 +29,7 @@ def load(p):
     return meta,s.strip()
 SUB='<div class=sub><h2 style="border:0;margin-top:0">✉ Get the Daily Word by email (free)</h2><p class=src>One New Testament verse each morning, with the scene, the Greek, Latin and English, and a story.</p><iframe src="https://dailywordptl.substack.com/embed" title="Subscribe to The Daily Word on Substack" loading=lazy frameborder=0 scrolling=no></iframe><p style="text-align:center;margin:6px 0 10px"><a class=subbtn href="https://dailywordptl.substack.com/subscribe">Subscribe on Substack →</a></p></div>'
 def page(title,body,desc='',hero=None):
-    return f'''<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+    return f'''<!doctype html><html lang=en><head><meta charset=utf-8>{analytics_head()}<meta name=viewport content="width=device-width,initial-scale=1">
 <title>{html.escape(title)} · The Daily Word</title><meta name=description content="{html.escape(desc)}">
 <link rel=preconnect href=https://fonts.googleapis.com><link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel=stylesheet>
 <link rel=stylesheet href="{BASE}/static/style.css"></head><body>
@@ -94,6 +104,34 @@ def verified(meta,rel):
     if 'last_verified' not in meta: sys.exit(f'ERROR: {rel} missing last_verified')
     return f'<p class=src><b>Last verified:</b> {meta["last_verified"]}. Prices, hours and rules change: confirm with the official source before you go.</p>'
 
+def write_sitemap():
+    """Write docs/sitemap.xml (every public page, with lastmod) and docs/robots.txt. Runs at the end of every build,
+    so publish_verse.py and the saint-page flow keep the sitemap current with no extra step.
+    lastmod = date of the last commit that touched the page, or today if the page is new/changed in the working tree."""
+    import subprocess, urllib.parse
+    today=datetime.date.today().isoformat(); last={}
+    try:
+        cur=None
+        for l in subprocess.run(['git','-C',ROOT,'log','--name-only','--format=@@%cs','--','docs'],capture_output=True,text=True,check=True).stdout.splitlines():
+            if l.startswith('@@'): cur=l[2:]
+            elif l and l not in last: last[l]=cur
+        dirty=set()
+        for l in subprocess.run(['git','-C',ROOT,'status','--porcelain','--','docs'],capture_output=True,text=True,check=True).stdout.splitlines():
+            dirty.add(l[3:].strip().strip('"'))
+    except Exception: dirty=set()
+    top=os.path.basename(OUT); urls=[]
+    for dp,dn,fn in os.walk(OUT):
+        if 'index.html' not in fn: continue
+        rel=os.path.relpath(dp,OUT).replace(os.sep,'/'); rel='' if rel=='.' else rel
+        if rel=='search' or rel.startswith('static'): continue
+        f=f'{top}/{rel}/index.html' if rel else f'{top}/index.html'
+        lm=today if (f in dirty or f not in last) else last[f]
+        urls.append((SITE+'/'+(urllib.parse.quote(rel)+'/' if rel else ''),lm))
+    urls.sort()
+    x='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{html.escape(u)}</loc><lastmod>{m}</lastmod></url>\n' for u,m in urls)+'</urlset>\n'
+    open(os.path.join(OUT,'sitemap.xml'),'w',encoding='utf-8').write(x)
+    open(os.path.join(OUT,'robots.txt'),'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
+    print(f'sitemap: {len(urls)} urls')
 def build():
     if os.path.exists(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT); shutil.copytree(os.path.join(ROOT,'static'),os.path.join(OUT,'static'))
@@ -188,6 +226,7 @@ def build():
     json.dump(INDEX,open(os.path.join(OUT,'search-index.json'),'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
     open(os.path.join(OUT,'CNAME'),'w').write('dailywordptl.com\n')
     open(os.path.join(OUT,'404.html'),'w').write(homecrumb('404',re.sub(r'<a (?![^>]*target=)([^>]*href="https?://(?!dailywordptl\.com)[^"]*"[^>]*)>',r'<a \1 target="_blank" rel="noopener noreferrer">',page('Not found','<h1>Page not found</h1><p><a href="/">Home</a></p>'))))
+    write_sitemap()
     import cy.gen as G; print('listen: specific',len(G.STATS['specific']),'search',len(G.STATS['search']),sorted(G.STATS['search']))
     print(f'built {len(vs)} verses; ESV verses quoted: {esv}/500')
     if esv>=450: print('WARNING: approaching Crossway 500-verse limit; plan the switch to NRSV/BSB/WEB')
