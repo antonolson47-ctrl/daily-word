@@ -56,6 +56,82 @@ def homecrumb(r,h):
     for k in range(len(segs)):
         parts.append(f'<a href="/{"/".join(segs[:k+1])}/">{LBL.get(segs[k],segs[k].replace("-"," ").title())}</a>')
     return h[:m.end()]+'<div class=crumb>'+' › '.join(parts)+'</div>'+h[m.end():]
+# ---- social previews (SEO step 2): better meta descriptions, page-specific og:image, og:type.
+GENERIC_DESC='A New Testament verse each day in Greek, Latin and English, plus pilgrimage guides and the lives of the saints.'
+PAGE_DESC={
+ 'about':'About The Daily Word: one New Testament verse a day in Greek, Latin and English, with the setting, the key words and the story behind it.',
+ 'verses':'Verse Archive: every daily Verse of the Day from The Daily Word, in Greek (or Hebrew), Latin and English, with the scene, key words and a story.',
+ 'pilgrimage':'Pilgrimage guides from The Daily Word: the Camino de Santiago, St Michael\'s Line, Rome, the Holy Land, Assisi and more, compiled from trusted pilgrim sources.',
+ 'gallery':'Gallery: original paintings made for The Daily Word, new adaptations inspired by the Old Masters, from the Last Supper to Mont-Saint-Michel.',
+ 'church-year/feasts':'Feast days of the Church year, 2026–27: movable feasts and fixed feasts and saints, following the General Roman Calendar with Lutheran commemorations noted.',
+ 'church-year/meditations':'Meditations through the year: Advent, Christmas, Epiphany, Lent, Holy Week, Easter, Pentecost and Ordinary Time meditations with readings.',
+ 'church-year/sundays':'Sunday readings for 2026–27 (Year B) from the Revised Common Lectionary, with Catholic differences noted, linked to the daily meditations.',
+ 'church-year/through-the-year':'Every daily verse from The Daily Word, sorted by the season of the Church year in which it was published, from October 2026 through Advent.',
+}
+def social_desc(r,title,desc):
+    """Meta/OG description: keep good ones; replace the generic fallback and bare verse references with something specific."""
+    if desc==GENERIC_DESC or not desc:
+        if r in PAGE_DESC: return PAGE_DESC[r]
+        mm=re.match(r'church-year/meditations/([^/]+)$',r)
+        if mm:
+            name=title.replace(' · The Daily Word','').replace(' Meditations','')
+            return f'{name} meditations: Sunday and daily readings with reflections for this season of the Church year, from The Daily Word.'
+    return desc
+def plain_text(t):
+    t=re.sub(r'\[([^\]]*)\]\([^)]*\)',r'\1',t); t=re.sub(r'<[^>]+>','',t); return re.sub(r'\s+',' ',t.replace('*','')).strip()
+def clip_text(t,n):
+    if len(t)<=n: return t
+    cut=t[:n-1]; i=cut.rfind(' ')
+    return cut[:i].rstrip(' ,;:—-"“\'')+'…'
+def verse_desc(m):
+    """Verse page description (<160 chars): 'Ref: subtitle. scene…' or 'Ref — "KJV text" scene…'."""
+    ref=m['ref']; t=(m.get('title') or '').strip()
+    scene=plain_text(re.sub(r'^#+\s.*$','',m.get('body','').split('<!--texts-->')[0],flags=re.M))
+    sents=[x for x in re.split(r'(?<=[.!?])\s+(?=[A-Z"“])',scene) if x]
+    if t and t!=ref: out=f'{ref}: {t}'+('' if t[-1] in '.!?' else '.')
+    else: out=f'{ref} — "'+clip_text(plain_text(m.get('kjv','')),100)+'"'
+    for x in sents:
+        cand=out+' '+x
+        if len(cand)<=157: out=cand
+        elif len(out)<90 and 157-len(out)-1>=50: out=clip_text(cand,157); break
+        else: break
+    return clip_text(out,157)
+def img_size(path):
+    """(width,height) of a PNG/JPEG/GIF/WebP file, or None."""
+    import struct
+    try:
+        with open(path,'rb') as f: d=f.read(1<<20)
+        if d[:8]==b'\x89PNG\r\n\x1a\n': return struct.unpack('>II',d[16:24])
+        if d[:6] in (b'GIF87a',b'GIF89a'): return struct.unpack('<HH',d[6:10])
+        if d[:4]==b'RIFF' and d[8:12]==b'WEBP':
+            c=d[12:16]
+            if c==b'VP8X': return (1+int.from_bytes(d[24:27],'little'),1+int.from_bytes(d[27:30],'little'))
+            if c==b'VP8 ': return (struct.unpack('<H',d[26:28])[0]&0x3fff,struct.unpack('<H',d[28:30])[0]&0x3fff)
+            if c==b'VP8L':
+                b=int.from_bytes(d[21:25],'little'); return ((b&0x3fff)+1,((b>>14)&0x3fff)+1)
+        if d[:2]==b'\xff\xd8':
+            i=2
+            while i<len(d)-9:
+                if d[i]!=0xff: i+=1; continue
+                mk=d[i+1]
+                if mk in (0xd8,0x01) or 0xd0<=mk<=0xd7: i+=2; continue
+                ln=struct.unpack('>H',d[i+2:i+4])[0]
+                if mk in (0xc0,0xc1,0xc2,0xc3,0xc5,0xc6,0xc7,0xc9,0xca,0xcb,0xcd,0xce,0xcf):
+                    h,w=struct.unpack('>HH',d[i+5:i+9]); return (w,h)
+                i+=2+ln
+    except Exception: pass
+    return None
+def social_image(r,h,default):
+    """og:image / twitter:image: verse card on verse pages, hero art on saint pages (if landscape and large enough), else the section default."""
+    cand=None
+    if re.match(r'verses/\d{4}-\d{2}-\d{2}-',r):
+        m=re.search(r'<img class=v[^>]*\ssrc="(/static/img/verses/[^"]+)"',h); cand=m.group(1) if m else None
+    elif re.match(r'saints/[^/]+$',r):
+        m=re.search(r"background-image:[^;]*?url\((/static/art/[^)'\"]+\.jpg)\)",h); cand=m.group(1) if m else None
+    if not cand: return default,None
+    p=os.path.join(ROOT,cand.lstrip('/')); size=img_size(p)
+    if not size or size[0]<600 or size[1]>size[0]*1.05 or os.path.getsize(p)>5*1024*1024: return default,None
+    return SITE+cand,size
 # ---- schema.org JSON-LD structured data (SEO step 1): Article on verse and saint pages, WebSite + Organization on the home page.
 ORG={'@type':'Organization','name':'The Daily Word','url':SITE+'/'}
 _FIRST=None
@@ -94,11 +170,17 @@ def write(rel,h):
     url=SITE+'/'+(r+'/' if r else '')
     t=re.search(r'<title>(.*?)</title>',h,re.S); title=html.unescape(t.group(1)) if t else 'The Daily Word'
     d=re.search(r'<meta name=description content="(.*?)">',h); desc=html.unescape(d.group(1)) if d and d.group(1) else 'A New Testament verse each day in Greek, Latin and English, plus pilgrimage guides and the lives of the saints.'
+    desc=social_desc(r,title,desc)
     img=f"{SITE}/static/og/{ogimg(rel)}.jpg"; e=html.escape
-    og=(f'<meta property=og:type content=website><meta property=og:site_name content="The Daily Word"><meta property=og:title content="{e(title)}"><meta property=og:description content="{e(desc)}">'
-        f'<meta property=og:url content="{url}"><meta property=og:image content="{img}"><meta property=og:image:width content=1200><meta property=og:image:height content=630>'
-        f'<meta name=twitter:card content=summary_large_image><meta name=twitter:title content="{e(title)}"><meta name=twitter:description content="{e(desc)}"><meta name=twitter:image content="{img}"><link rel=canonical href="{url}">')
-    if not d or not d.group(1): h=h.replace('<meta name=description content="">',f'<meta name=description content="{e(desc)}">',1)
+    simg,ssize=social_image(r,h,img)
+    dims=f'<meta property=og:image:width content={ssize[0]}><meta property=og:image:height content={ssize[1]}>' if ssize else ('' if simg!=img else '<meta property=og:image:width content=1200><meta property=og:image:height content=630>')
+    otype='article' if re.match(r'(verses/\d{4}-\d{2}-\d{2}-|saints/[^/]+$)',r) else 'website'
+    og=(f'<meta property=og:type content={otype}><meta property=og:site_name content="The Daily Word"><meta property=og:title content="{e(title)}"><meta property=og:description content="{e(desc)}">'
+        f'<meta property=og:url content="{url}"><meta property=og:image content="{simg}">{dims}'
+        f'<meta name=twitter:card content=summary_large_image><meta name=twitter:title content="{e(title)}"><meta name=twitter:description content="{e(desc)}"><meta name=twitter:image content="{simg}"><link rel=canonical href="{url}">')
+    dm=re.search(r'<meta name=description content="(.*?)">',h)
+    if dm: h=h[:dm.start()]+f'<meta name=description content="{e(desc)}">'+h[dm.end():]
+    else: h=h.replace('</title>','</title><meta name=description content="'+e(desc)+'">',1)
     h=h.replace('</head>',og+'</head>',1)
     h=ldjson(r,h,url,title,desc)
     if r and r!='search':
@@ -193,7 +275,7 @@ def build():
         body=(hero(m,m['ref'],m.get('title','')) if m.get('hero') else '')+f'''<div class=k>Verse a Day #{m['number']} · {d:%B} {d.day}, {d.year}</div><h1>{m['ref']}</h1><span class=badge>Alignment: {html.escape(m.get('alignment','—'))}</span>
 <img class=v style="margin-top:12px" src="{BASE}/static/img/verses/{m['image']}" alt="{m['ref']} in {'Hebrew' if m.get('lang')=='he' else 'Greek'}, Latin and English">
 {md(m['body'].split('<!--texts-->')[0])}{band('calling-fishermen','The Calling of the Fishermen')}<h2>Four witnesses</h2>{rows}{md(m['body'].split('<!--texts-->')[1]) if '<!--texts-->' in m['body'] else ''}{band('pieta','Pietà, after Michelangelo')}<p class=src>{' &nbsp;·&nbsp; '.join(nav)}</p>'''+SUB
-        write(f'verses/{m["slug"]}',page(m['ref'],body,m.get('title','')))
+        write(f'verses/{m["slug"]}',page(m['ref'],body,verse_desc(m)))
     def vcard(m): return f'<a class=card href="{BASE}/verses/{m["slug"]}/" data-s="{html.escape((m["ref"]+" "+m.get("title","")+" "+m["book"]).lower())}">{m["date"][5:].replace("-","/")} · <b>{m["ref"]}</b> — {html.escape(m.get("title",""))} <span class=badge>{html.escape(m.get("alignment","").split(".")[0].split(",")[0][:18])}</span>{more("Read the verse")}</a>'
     books=sorted({m['book'] for m in vs})
     arch=f'''{hero({'hero':'sermon-on-the-mount'},'Verse Archive','One New Testament verse a day, in Greek, Latin and English')}<input id=q placeholder="Search verses (e.g. kingdom, John)" oninput="for(const c of document.querySelectorAll('.cards .card'))c.style.display=c.dataset.s.includes(this.value.toLowerCase())?'':'none'">
@@ -258,6 +340,10 @@ def build():
     json.dump(MISSING,open(os.path.join(ROOT,'cy','missing_saints.json'),'w'),indent=1)
     json.dump(INDEX,open(os.path.join(OUT,'search-index.json'),'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
     open(os.path.join(OUT,'CNAME'),'w').write('dailywordptl.com\n')
+    try:  # IndexNow key file (SEO step 3): docs/<key>.txt holds just the key
+        k=json.load(open(os.path.join(ROOT,'indexnow.json'),encoding='utf-8'))['key'].strip()
+        if re.fullmatch(r'[A-Za-z0-9-]{8,128}',k): open(os.path.join(OUT,k+'.txt'),'w').write(k)
+    except Exception as e: print('IndexNow key file skipped:',e)
     open(os.path.join(OUT,'404.html'),'w').write(homecrumb('404',re.sub(r'<a (?![^>]*target=)([^>]*href="https?://(?!dailywordptl\.com)[^"]*"[^>]*)>',r'<a \1 target="_blank" rel="noopener noreferrer">',page('Not found','<h1>Page not found</h1><p><a href="/">Home</a></p>'))))
     write_sitemap()
     import cy.gen as G; print('listen: specific',len(G.STATS['specific']),'search',len(G.STATS['search']),sorted(G.STATS['search']))

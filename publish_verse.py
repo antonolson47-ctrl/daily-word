@@ -66,4 +66,8 @@ def main():
         g=lambda *c: subprocess.run(['git','-C',ROOT,*c],check=True)
         g('add','-A'); g('commit','-q','-m',f'Verse {date}: {d["ref"]}'); g('push','-q','origin','main')
     print('PUBLISHED' if push else 'BUILT', url)
+    if push:  # IndexNow ping (SEO step 3), non-fatal
+        try:
+            sys.path.insert(0,ROOT); import indexnow_ping; indexnow_ping.ping([url,'https://dailywordptl.com/'])
+        except Exception as e: print('IndexNow: skipped',e)
 if __name__=='__main__': main()
