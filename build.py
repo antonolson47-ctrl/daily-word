@@ -56,6 +56,38 @@ def homecrumb(r,h):
     for k in range(len(segs)):
         parts.append(f'<a href="/{"/".join(segs[:k+1])}/">{LBL.get(segs[k],segs[k].replace("-"," ").title())}</a>')
     return h[:m.end()]+'<div class=crumb>'+' › '.join(parts)+'</div>'+h[m.end():]
+# ---- schema.org JSON-LD structured data (SEO step 1): Article on verse and saint pages, WebSite + Organization on the home page.
+ORG={'@type':'Organization','name':'The Daily Word','url':SITE+'/'}
+_FIRST=None
+def first_added(path):
+    """Date (YYYY-MM-DD) of the first commit that added a repo file; today if new/uncommitted."""
+    global _FIRST
+    if _FIRST is None:
+        import subprocess
+        _FIRST={}; cur=None
+        try:
+            for l in subprocess.run(['git','-C',ROOT,'log','--diff-filter=A','--name-only','--format=@@%cs'],capture_output=True,text=True,check=True).stdout.splitlines():
+                if l.startswith('@@'): cur=l[2:]
+                elif l: _FIRST.setdefault(l,cur)
+        except Exception: pass
+    return _FIRST.get(path) or datetime.date.today().isoformat()
+def ldjson(r,h,url,title,desc):
+    head=title.replace(' · The Daily Word','')
+    if r=='':
+        data={'@context':'https://schema.org','@graph':[{'@type':'WebSite',**{k:v for k,v in ORG.items() if k!='@type'},'description':desc},{k:v for k,v in ORG.items()}]}
+    else:
+        v=re.match(r'verses/(\d{4}-\d{2}-\d{2})-',r); s=re.match(r'saints/([^/]+)$',r)
+        if not (v or s): return h
+        if v:
+            date=v.group(1); im=re.search(r'<img class=v[^>]*\ssrc="([^"]+)"',h)
+        else:
+            date=first_added(f'content/saints/{s.group(1)}.md'); im=re.search(r"background-image:[^;]*?url\((/static/art/[^)'\"]+\.jpg)\)",h)
+        data={'@context':'https://schema.org','@type':'Article','headline':head,'datePublished':date,'author':ORG,'publisher':ORG}
+        if im: data['image']=SITE+im.group(1) if im.group(1).startswith('/') else im.group(1)
+        data['mainEntityOfPage']={'@type':'WebPage','@id':url}
+        if desc and desc!=head: data['description']=desc
+    j=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+    return h.replace('</head>','<script type="application/ld+json">'+j+'</script></head>',1)
 def write(rel,h):
     r=rel.strip('/')
     if r: h=homecrumb(r,h)
@@ -68,6 +100,7 @@ def write(rel,h):
         f'<meta name=twitter:card content=summary_large_image><meta name=twitter:title content="{e(title)}"><meta name=twitter:description content="{e(desc)}"><meta name=twitter:image content="{img}"><link rel=canonical href="{url}">')
     if not d or not d.group(1): h=h.replace('<meta name=description content="">',f'<meta name=description content="{e(desc)}">',1)
     h=h.replace('</head>',og+'</head>',1)
+    h=ldjson(r,h,url,title,desc)
     if r and r!='search':
         m=re.search(r'<main>(.*?)</main>',h,re.S); body=m.group(1) if m else ''
         body=re.sub(r'<(script|style|figure|iframe)[^>]*>.*?</\1>',' ',body,flags=re.S)
