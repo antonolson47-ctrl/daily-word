@@ -3,7 +3,7 @@
   "approach": "light-touch",
   "model_page": "kevin",
   "model_commit": "ad103ec5631f44b2a06d18f990e1acb8cafba3a1",
-  "updated": "2026-11-06",
+  "updated": "2026-12-13",
   "collection_pages": 157,
   "rule": "Light touch only. Do not rewrite pages that already tell the story. Keep inline links, sources, and useful context; do not move them all into a bibliography. Remove skeptical boxes and harsh asides, and keep the facts those boxes carried. Add a picture only where the page already points to a place or a work and a verified reusable image exists. meets_goal means leave the writing alone. Kevin is the voice model and is not to be churned. The Longinus photograph stays.",
   "pages": {
@@ -588,10 +588,10 @@
       "note": "Light touch. The Depositio, Ambrose, the Passio, the encyclopedia's judgment, and the Vatican links stay. The two paintings stay. Photo: San Sebastiano fuori le mura."
     },
     "agatha": {
-      "status": "meets_goal",
+      "status": "enhanced",
       "url": "/saints/agatha/",
       "title": "St Agatha",
-      "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
+      "note": "Full Saint Story treatment (December 13, 2026): reverent narrative life in chapters, Lucy at her tomb, two maps, 35 credited photographs and works of art, places and churches of Catania, Rabat and Rome, art gallery, trivia and sources."
     },
     "ambrose": {
       "status": "meets_goal",
@@ -1034,9 +1034,9 @@
   },
   "counts": {
     "model": 1,
-    "enhanced": 82,
+    "enhanced": 83,
     "deferred": 0,
-    "meets_goal": 74,
+    "meets_goal": 73,
     "collection": 157
   },
   "next_batch_slugs": [],
