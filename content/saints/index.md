@@ -53,7 +53,7 @@ Where the saints lived, died and are honoured, and where to go to visit them. Pi
 | [St Augustine of Hippo](/saints/augustine/) | Pavia / Rome | San Pietro in Ciel d'Oro, Pavia (his tomb); Sant'Agostino, Rome (tomb of St Monica) |
 | [St Mark the Evangelist](/saints/mark/), patron of Venice — see Angels & Apostles | Venice | St Mark's Basilica, Venice (his tomb under the high altar) |
 | [St Rosalia](/saints/rosalia/) | Palermo | Sanctuary of Santa Rosalia in her cave on Monte Pellegrino; Palermo Cathedral (her silver urn) |
-| [St Agatha](/saints/agatha/) | Catania | Catania Cathedral (Badia di Sant'Agata and her relics); the Festa di Sant'Agata, 3–5 February |
+| [St Agatha](/saints/agatha/) | Catania | Catania Cathedral and her relics; the Badia, Sant'Agata al Carcere and Sant'Agata alla Fornace; the Festa di Sant'Agata, 3–5 February |
 | [St Gemma Galgani](/saints/gemma-galgani/) | Lucca | Santuario di Santa Gemma (Passionist monastery), Lucca, where her body rests; Casa Giannini, where she lived |
 | [St Peter](/saints/peter/) | Rome | St Peter's Basilica and the Scavi (excavations) |
 | [St Paul](/saints/paul/) | Rome | Basilica of St Paul Outside the Walls |
