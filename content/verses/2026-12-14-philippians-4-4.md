@@ -1,0 +1,39 @@
+---
+date: 2026-12-14
+number: 64
+ref: Philippians 4:4
+book: Philippians
+title: Philippians 4:4
+greek: Χαίρετε ἐν κυρίῳ πάντοτε· πάλιν ἐρῶ, χαίρετε.
+translit: Chairete en kyriō pantote; palin erō, chairete.
+latin: Gaudete in Domino semper: iterum dico gaudete.
+kjv: Rejoice in the Lord alway: and again I say, Rejoice.
+esv: Rejoice in the Lord always; again I will say, rejoice.
+alignment: Excellent; all the Greek editions agree on every word: Chairete en kyriō pantote; palin erō, chairete
+image: 2026-12-14.png
+verse_count: 1
+---
+## Setting the scene
+
+Picture a prisoner chained to a Roman guard, writing a letter that sparkles with joy. That is the Apostle Paul, under arrest (by long tradition in Rome, around AD 60-62), writing to his beloved church at Philippi in Macedonia. He does not know whether he will live or die (Philippians 1:20-21). Yet the word "joy" and "rejoice" ring out again and again through these four short chapters. The Philippians knew he meant it. Their church had been born in a jail cell: years before, Paul and Silas were beaten and locked in the stocks in Philippi, and at midnight they "prayed, and sang praises unto God" until an earthquake shook the prison open (Acts 16:25-26). Now Paul writes from chains again and says the same thing he sang that night: "Rejoice in the Lord alway: and again I say, Rejoice." He even says it twice, so no one misses it. The very next line gives the reason: "The Lord is at hand" (4:5). For centuries the Church has opened the Third Sunday of Advent with these words, and that is why it is called Gaudete Sunday, from the Latin of this very verse. We heard them yesterday; today we open them up.
+
+<!--texts-->
+## Key words
+
+- **Chairete → Gaudete → Rejoice.** Chairō (Strong's G5463) means "to be glad, to rejoice." It is a command in the present tense, so it carries the sense "keep on rejoicing." It belongs to the same word family as chara, "joy," and charis, "grace": in Greek, joy and grace grow from one root, because joy is what grace feels like when it reaches the heart. Chairete was also an everyday Greek greeting, so Paul's readers heard both "Rejoice!" and "Joy to you!"
+- **en kyriō → in Domino → in the Lord.** Kyrios (G2962) is "Lord," the title Greek-speaking Jews used for God's holy name, and the title the first Christians gave to Jesus. The joy is not "in your circumstances" but "in the Lord," so no prison can lock it away.
+- **pantote → semper → alway / always.** Pantote (G3842) means "at all times." Not only on good days. Always.
+- **palin → iterum → again.** Palin (G3825) means "once more." Paul doubles the command on purpose.
+- **erō → dico → I say / I will say.** Erō (G2046) is a future form of "to say": literally "I will say." Paul anticipates the objection ("Rejoice? In chains?") and answers it before it comes: yes, I will say it again!
+
+## Alignment
+
+Excellent; all the Greek editions agree on every word: Chairete en kyriō pantote; palin erō, chairete. The only differences are capitals and punctuation (some editions capitalize Kyriō, and the Stephanus Textus Receptus prints no comma). The Latin follows word for word, Gaudete in Domino semper: iterum dico gaudete, though dico is present ("I say") where the Greek is future ("I will say"). The KJV follows the Latin's "I say" and uses the old form "alway"; the ESV's "again I will say" keeps the Greek future tense exactly. Both carry the same ringing command.
+
+## The story
+
+Paul knew firsthand that joy in the Lord can shake prison walls. In Philippi, after he freed a slave girl from a spirit of divination, her owners had him and Silas beaten with rods and fastened in the stocks of the inner prison. At midnight, bruised and bleeding, they were singing hymns, "and the prisoners heard them." Suddenly a great earthquake shook the foundations, every door flew open, and every chain fell loose. The jailer, about to take his own life, fell trembling before them and asked, "Sirs, what must I do to be saved?" Before dawn he and his whole household were baptized, and he "rejoiced, believing in God with all his house" (Acts 16:16-34). The Philippian church began with a song in a dungeon and a jailer's rejoicing, so when Paul writes "Rejoice in the Lord alway" from chains, they knew exactly what he meant. The ruins of ancient Philippi in northern Greece are a UNESCO World Heritage Site today, and pilgrims still pray beside the Gangites river, where tradition remembers the baptism of Lydia, the first believer in Europe (Acts 16:13-15). And across the centuries the Church has sung this verse as the Gaudete introit, with a rose candle lit on the Advent wreath, because "the Lord is at hand."
+
+## Sources
+
+SBL Greek New Testament 2010, Nestle 1904, Westcott–Hort (with NA27 variants), RP Byzantine Majority Text 2005, Greek Orthodox Church text, Tischendorf 8th Edition, Scrivener's and Stephanus Textus Receptus via Bible Hub (biblehub.com/texts/philippians/4-4.htm). Greek interlinear via Bible Hub (biblehub.com/interlinear/philippians/4-4.htm). Clementine Vulgate via Bible Hub (biblehub.com/vul/philippians/4.htm). KJV (public domain) and ESV via Bible Hub. Strong's G5463 (chairō), G1722 (en), G2962 (kyrios), G3842 (pantote), G3825 (palin), G2046 (ereō) via Bible Hub and Blue Letter Bible. Psalm 32:11, Habakkuk 3:17-18 and Nehemiah 8:10 via Sefaria. Roman Missal, Third Sunday of Advent (Gaudete) entrance antiphon. Philippians 1:20-21, 3:1, 3:5, 4:5; Acts 16:13-34.
