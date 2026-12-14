@@ -37,3 +37,25 @@ Paul knew firsthand that joy in the Lord can shake prison walls. In Philippi, af
 ## Sources
 
 SBL Greek New Testament 2010, Nestle 1904, Westcott–Hort (with NA27 variants), RP Byzantine Majority Text 2005, Greek Orthodox Church text, Tischendorf 8th Edition, Scrivener's and Stephanus Textus Receptus via Bible Hub (biblehub.com/texts/philippians/4-4.htm). Greek interlinear via Bible Hub (biblehub.com/interlinear/philippians/4-4.htm). Clementine Vulgate via Bible Hub (biblehub.com/vul/philippians/4.htm). KJV (public domain) and ESV via Bible Hub. Strong's G5463 (chairō), G1722 (en), G2962 (kyrios), G3842 (pantote), G3825 (palin), G2046 (ereō) via Bible Hub and Blue Letter Bible. Psalm 32:11, Habakkuk 3:17-18 and Nehemiah 8:10 via Sefaria. Roman Missal, Third Sunday of Advent (Gaudete) entrance antiphon. Philippians 1:20-21, 3:1, 3:5, 4:5; Acts 16:13-34.
+
+## Dig Deeper: Roots in Hebrew & Jewish Sources
+
+"Rejoice in the Lord" was not a new phrase when Paul wrote it. Paul was "an Hebrew of the Hebrews" (Philippians 3:5), and his command echoes the songs of Israel he had prayed since childhood: "Be glad in the LORD, and rejoice, ye righteous" (Psalm 32:11), and "the joy of the LORD is your strength" (Nehemiah 8:10). Most striking is the prophet Habakkuk, who looked at empty fig trees, failed harvests and empty stalls and still sang, "Yet I will rejoice in the LORD, I will joy in the God of my salvation" (Habakkuk 3:17-18). That is exactly Paul's joy in chains: gladness rooted not in circumstances but in the Lord Himself. In Hebrew, "my salvation" in Habakkuk's song is built on the same root as the name Yeshua, Jesus. The links below are study tools for exploring those roots in the Hebrew Scriptures; any commentary you meet there is background study, not Scripture, and not an endorsement of any later theology.
+
+**Where to dig**
+
+1. [Habakkuk 3:18 in Hebrew and English, on Sefaria](https://www.sefaria.org/Habakkuk.3.18?lang=bi). The prophet's song of joy in the LORD when everything else has failed, the closest Old Testament echo of Paul's joy in prison.
+2. [Psalm 32:11 in Hebrew and English, on Sefaria](https://www.sefaria.org/Psalms.32.11?lang=bi). David's call, "Be glad in the LORD, and rejoice, ye righteous," one of the Psalms behind Paul's "Rejoice in the Lord."
+3. [Nehemiah 8:10 in Hebrew and English, on Sefaria](https://www.sefaria.org/Nehemiah.8.10?lang=bi). Ezra and Nehemiah tell the weeping people that "the joy of the LORD is your strength."
+4. [Chairō (G5463), on Blue Letter Bible](https://www.blueletterbible.org/lexicon/g5463/kjv/tr/0-1/). The Greek verb "rejoice" in our verse, with its definitions and every New Testament use.
+
+**A quick timeline, so the sources don't blur together**
+
+| Source | Date | What it is |
+|---|---|---|
+| Psalm 32:11 (Tanakh / Old Testament) | Hebrew Scriptures, a psalm of David | "Be glad in the LORD, and rejoice, ye righteous" |
+| Habakkuk 3:17-18 (Tanakh / Old Testament) | Hebrew Scriptures, a prophet before the Babylonian exile | "Yet I will rejoice in the LORD" even when the harvest fails |
+| Nehemiah 8:10 (Tanakh / Old Testament) | Hebrew Scriptures, after the return from exile | "The joy of the LORD is your strength" |
+| Philippians 4:4 | written by Paul in the first century AD, from prison | "Rejoice in the Lord alway: and again I say, Rejoice" |
+
+*The Daily Word's focus stays on Christ and the Gospel. Dig Deeper is an open door for readers who want to follow the roots themselves, in trustworthy sources.*
