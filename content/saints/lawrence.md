@@ -566,7 +566,7 @@ St Lawrence is the patron of deacons, of the poor, and of cooks, chefs and other
 - [Vatican News: St Lawrence, deacon and martyr](https://www.vaticannews.va/en/saints/08/10/st--lawrence-deacon--and-martyr.html)
 - [Golden Legend: The Life of St Laurence (Caxton's translation), Fordham Internet Medieval Sourcebook](https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume4.asp#Laurence)
 - [St Ambrose, On the Duties of the Clergy, Book I, New Advent](https://www.newadvent.org/fathers/34011.htm)
-- [Prudentius, Peristephanon, The Latin Library](https://www.thelatinlibrary.com/prudentius/prud.peri.shtml)
+- [Prudentius, Peristephanon, The Latin Library](https://www.thelatinlibrary.com/prudentius/prud2.shtml)
 - [Wikipedia: Saint Lawrence](https://en.wikipedia.org/wiki/Saint_Lawrence)
 - [Wikipedia: San Lorenzo fuori le mura](https://en.wikipedia.org/wiki/San_Lorenzo_fuori_le_mura)
 - [Wikipedia: San Lorenzo in Panisperna](https://en.wikipedia.org/wiki/San_Lorenzo_in_Panisperna)
