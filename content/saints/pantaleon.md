@@ -589,7 +589,7 @@ St Pantaleon is the patron of **physicians**, **surgeons** and **midwives**, and
 - [Wikipedia: San Pantalon](https://en.wikipedia.org/wiki/San_Pantalon)
 - [Wikipedia: Saint Panteleimon Monastery, Mount Athos](https://en.wikipedia.org/wiki/Saint_Panteleimon_Monastery)
 - [Wikipedia: Plaošnik](https://en.wikipedia.org/wiki/Plao%C5%A1nik)
-- [Wikipedia: Church of St. Panteleimon, Gorno Nerezi](https://en.wikipedia.org/wiki/Church_of_St._Panteleimon_(Gorno_Nerezi))
+- [Wikipedia: Church of St. Panteleimon, Gorno Nerezi](https://en.wikipedia.org/wiki/Church_of_St._Panteleimon,_Gorno_Nerezi)
 - [Wikipedia: Vierzehnheiligen](https://en.wikipedia.org/wiki/Vierzehnheiligen)
 - [Wikipedia: Fourteen Holy Helpers](https://en.wikipedia.org/wiki/Fourteen_Holy_Helpers)
 - [Wikimedia Commons: Saint Pantaleon](https://commons.wikimedia.org/wiki/Category:Saint_Pantaleon), the source of the pictures on this page; each caption links to its own file page
