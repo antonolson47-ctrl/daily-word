@@ -971,10 +971,10 @@
       "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
     },
     "rosalia": {
-      "status": "meets_goal",
+      "status": "enhanced",
       "url": "/saints/rosalia/",
       "title": "St Rosalia",
-      "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
+      "note": "Full Saint Story treatment on December 17, 2026, at Anton's request (OUTLINE.md standard): 14 narrative/places/art chapters, 49 credited body pictures (21 art + 28 places) plus upgraded Van Dyck Met portrait hero, 2 custom maps (Sicily & Europe), 19 verified sources with caveats only in Sources."
     },
     "scholastica": {
       "status": "meets_goal",
@@ -1032,11 +1032,8 @@
     }
   },
   "counts": {
-    "model": 0,
-    "enhanced": 85,
-    "deferred": 0,
-    "meets_goal": 72,
-    "collection": 157
+    "enhanced": 86,
+    "meets_goal": 71
   },
   "next_batch_slugs": [],
   "batch_2_slugs": [
