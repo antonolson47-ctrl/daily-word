@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" role="img" aria-label="Map of St John Bosco's European journeys and the Salesian transatlantic mission, numbered: 1, Turin (Valdocco), motherhouse of the Salesians and Basilica of Mary Help of Christians; 2, Rome, where Pius IX approved the Salesians in 1874 and Don Bosco built the Basilica of the Sacred Heart; 3, Paris, visited during his 1883 journey through France; 4, Barcelona (Tibidabo), visited in 1886; 5, Buenos Aires, destination of the first Salesian missionary expedition in 1875; 6, Patagonia, the frontier missions of his dreams; 7, Brasília, where he is co-patron after his 1883 prophetic dream." font-family="Georgia,serif">
+<title>Map of St John Bosco's European journeys and the Salesian transatlantic mission, numbered: 1, Turin (Valdocco), motherhouse of the Salesians and Basilica of Mary Help of Christians; 2, Rome, where Pius IX approved the Salesians in 1874 and Don Bosco built the Basilica of the Sacred Heart; 3, Paris, visited during his 1883 journey through France; 4, Barcelona (Tibidabo), visited in 1886; 5, Buenos Aires, destination of the first Salesian missionary expedition in 1875; 6, Patagonia, the frontier missions of his dreams; 7, Brasília, where he is co-patron after his 1883 prophetic dream.</title>
+<defs><clipPath id="cp2"><rect x="24" y="68" width="1052" height="490" rx="8"/></clipPath></defs>
+<rect width="1100" height="760" fill="#fffdf8"/>
+<text x="550" y="34" text-anchor="middle" font-size="24" font-weight="bold" fill="#2c241b">From Turin to the Ends of the Earth</text>
+<text x="550" y="55" text-anchor="middle" font-size="13.5" font-style="italic" fill="#6b5d4d">Don Bosco’s European journeys and the great 1875 Salesian mission across the Atlantic</text>
+<rect x="24" y="68" width="1052" height="490" rx="8" fill="#bcd5e5" stroke="#9eb8c9" stroke-width="1.5"/>
+<g clip-path="url(#cp2)">
+<line x1="24" y1="321.2" x2="1076" y2="321.2" stroke="#89aec4" stroke-width="1" stroke-dasharray="4,5"/>
+<text x="42" y="316.2" font-size="10.5" font-style="italic" fill="#52778e">Equator</text>
+<path d="M729.9,170.1L732.7,145.6L799.2,143.9L776.1,123.5L836.1,112.9L896.1,100.7L946.8,99.8L1039.1,84.3L1076.0,84.3L1076.0,153.8L1034.5,168.0L997.6,155.8L942.2,135.0L933.0,141.5L965.3,152.9L988.3,157.8L963.4,166.0L933.0,150.5L900.7,139.9L863.8,144.4L847.1,148.0L813.0,166.0L766.9,174.2L729.9,170.1Z" fill="#efe6d3" stroke="#bda98b" stroke-width="1.3"/>
+<path d="M932.0,166.8L961.6,165.2L957.0,171.3L933.9,168.0Z" fill="#efe6d3" stroke="#bda98b" stroke-width="1.3"/>
+<path d="M766.9,116.6L776.1,96.6L799.2,84.3L833.3,106.8L828.7,112.9L766.9,116.6Z" fill="#efe6d3" stroke="#bda98b" stroke-width="1.3"/>
+<path d="M656.1,259.9L670.0,231.3L697.6,206.8L762.2,175.0L845.3,170.9L914.5,170.1L923.7,186.4L1002.2,188.5L1076.0,193.8L1076.0,464.1L956.0,423.2L928.4,341.6L900.7,304.8L836.1,295.9L743.8,302.8L679.2,276.2Z" fill="#efe6d3" stroke="#bda98b" stroke-width="1.3"/>
+<path d="M79.4,284.4L120.9,278.3L162.4,274.2L245.5,278.3L337.8,302.8L370.1,325.2L494.6,345.7L462.3,374.2L439.3,413.0L370.1,429.4L323.9,459.2L282.4,464.1L231.6,486.5L213.2,498.8L194.7,513.1L185.5,535.5L203.9,545.8L157.8,543.7L125.5,513.1L139.4,476.3L157.8,443.7L167.0,396.7L102.4,370.2L68.3,341.6L81.2,315.0L97.8,288.5Z" fill="#efe6d3" stroke="#bda98b" stroke-width="1.3"/>
+<path d="M24.0,255.8L47.1,259.9L51.7,280.3L93.2,286.5L79.4,290.5L28.6,278.3L24.0,268.1Z" fill="#efe6d3" stroke="#bda98b" stroke-width="1.3"/>
+<text x="522.3" y="247.7" text-anchor="middle" font-size="15" font-style="italic" fill="#5a829b" letter-spacing="3">ATLANTIC OCEAN</text>
+<path d="M888.5,137.1 Q629.2,385.1 278.9,462.4" fill="none" stroke="#8f2d1e" stroke-width="2.6" stroke-dasharray="8,6"/>
+<path d="M278.9,462.4 Q231.0,476.6 194.7,511.0" fill="none" stroke="#8f2d1e" stroke-width="2.2" stroke-dasharray="5,5"/>
+<path d="M888.5,137.1 Q912.0,139.2 933.0,150.1" fill="none" stroke="#a64b2a" stroke-width="2" stroke-dasharray="5,4"/>
+<path d="M888.5,137.1 Q865.4,124.5 839.3,121.7" fill="none" stroke="#a64b2a" stroke-width="2" stroke-dasharray="5,4"/>
+<path d="M888.5,137.1 Q864.3,149.7 837.2,152.0" fill="none" stroke="#a64b2a" stroke-width="2" stroke-dasharray="5,4"/>
+<path d="M278.9,462.4 Q338.9,438.5 375.8,385.6" fill="none" stroke="#b5762c" stroke-width="1.8" stroke-dasharray="4,5"/>
+<rect x="508.4" y="323.5" width="212.4" height="21" rx="4" fill="#fffdf8" fill-opacity="0.92" stroke="#cbbca2" stroke-width="0.9"/><text x="614.6" y="337.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#2c241b">First Salesian Mission · 1875</text>
+<line x1="888.5" y1="137.1" x2="912.5" y2="107.1" stroke="#5c4e3e" stroke-width="1.1" opacity="0.75"/>
+<line x1="933.0" y1="150.1" x2="955.0" y2="164.1" stroke="#5c4e3e" stroke-width="1.1" opacity="0.75"/>
+<line x1="839.3" y1="121.7" x2="817.3" y2="101.7" stroke="#5c4e3e" stroke-width="1.1" opacity="0.75"/>
+<line x1="837.2" y1="152.0" x2="813.2" y2="164.0" stroke="#5c4e3e" stroke-width="1.1" opacity="0.75"/>
+<line x1="278.9" y1="462.4" x2="300.9" y2="464.4" stroke="#5c4e3e" stroke-width="1.1" opacity="0.75"/>
+<line x1="194.7" y1="511.0" x2="216.7" y2="517.0" stroke="#5c4e3e" stroke-width="1.1" opacity="0.75"/>
+<line x1="375.8" y1="385.6" x2="397.8" y2="383.6" stroke="#5c4e3e" stroke-width="1.1" opacity="0.75"/>
+<rect x="906.5" y="96.6" width="128.0" height="21.5" rx="4" fill="#fffdf8" fill-opacity="0.92" stroke="#cbbca2" stroke-width="0.9"/><text x="912.5" y="111.1" text-anchor="start" font-size="12.5" font-weight="bold" fill="#2c241b">Turin (Valdocco)</text>
+<rect x="949.0" y="153.6" width="46" height="21.5" rx="4" fill="#fffdf8" fill-opacity="0.92" stroke="#cbbca2" stroke-width="0.9"/><text x="955.0" y="168.1" text-anchor="start" font-size="12.5" font-weight="bold" fill="#2c241b">Rome</text>
+<rect x="773.7" y="91.2" width="49.6" height="21.5" rx="4" fill="#fffdf8" fill-opacity="0.92" stroke="#cbbca2" stroke-width="0.9"/><text x="817.3" y="105.7" text-anchor="end" font-size="12.5" font-weight="bold" fill="#2c241b">Paris</text>
+<rect x="662.7" y="153.5" width="156.5" height="21.5" rx="4" fill="#fffdf8" fill-opacity="0.92" stroke="#cbbca2" stroke-width="0.9"/><text x="813.2" y="168.0" text-anchor="end" font-size="12.5" font-weight="bold" fill="#2c241b">Barcelona (Tibidabo)</text>
+<rect x="294.9" y="453.9" width="99.5" height="21.5" rx="4" fill="#fffdf8" fill-opacity="0.92" stroke="#cbbca2" stroke-width="0.9"/><text x="300.9" y="468.4" text-anchor="start" font-size="12.5" font-weight="bold" fill="#2c241b">Buenos Aires</text>
+<rect x="210.7" y="506.5" width="78.1" height="21.5" rx="4" fill="#fffdf8" fill-opacity="0.92" stroke="#cbbca2" stroke-width="0.9"/><text x="216.7" y="521.0" text-anchor="start" font-size="12.5" font-weight="bold" fill="#2c241b">Patagonia</text>
+<rect x="391.8" y="373.1" width="71.0" height="21.5" rx="4" fill="#fffdf8" fill-opacity="0.92" stroke="#cbbca2" stroke-width="0.9"/><text x="397.8" y="387.6" text-anchor="start" font-size="12.5" font-weight="bold" fill="#2c241b">Brasília</text>
+<circle cx="888.5" cy="137.1" r="11" fill="#8f2d1e" stroke="#fffdf8" stroke-width="2"/>
+<text x="888.5" y="141.1" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#fffdf8" font-family="sans-serif">1</text>
+<circle cx="933.0" cy="150.1" r="11" fill="#8f2d1e" stroke="#fffdf8" stroke-width="2"/>
+<text x="933.0" y="154.1" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#fffdf8" font-family="sans-serif">2</text>
+<circle cx="839.3" cy="121.7" r="11" fill="#8f2d1e" stroke="#fffdf8" stroke-width="2"/>
+<text x="839.3" y="125.7" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#fffdf8" font-family="sans-serif">3</text>
+<circle cx="837.2" cy="152.0" r="11" fill="#8f2d1e" stroke="#fffdf8" stroke-width="2"/>
+<text x="837.2" y="156.0" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#fffdf8" font-family="sans-serif">4</text>
+<circle cx="278.9" cy="462.4" r="11" fill="#8f2d1e" stroke="#fffdf8" stroke-width="2"/>
+<text x="278.9" y="466.4" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#fffdf8" font-family="sans-serif">5</text>
+<circle cx="194.7" cy="511.0" r="11" fill="#8f2d1e" stroke="#fffdf8" stroke-width="2"/>
+<text x="194.7" y="515.0" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#fffdf8" font-family="sans-serif">6</text>
+<circle cx="375.8" cy="385.6" r="11" fill="#8f2d1e" stroke="#fffdf8" stroke-width="2"/>
+<text x="375.8" y="389.6" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#fffdf8" font-family="sans-serif">7</text>
+</g>
+<circle cx="44" cy="586" r="9.5" fill="#8f2d1e"/>
+<text x="44" y="590" text-anchor="middle" font-size="11" font-weight="bold" fill="#fffdf8" font-family="sans-serif">1</text>
+<text x="60" y="590" font-size="13" font-weight="bold" fill="#2c241b">Turin (Valdocco) — <tspan font-weight="normal" fill="#5c4e3e">Motherhouse &amp; Basilica of Mary Help of Christians</tspan></text>
+<circle cx="44" cy="630" r="9.5" fill="#8f2d1e"/>
+<text x="44" y="634" text-anchor="middle" font-size="11" font-weight="bold" fill="#fffdf8" font-family="sans-serif">2</text>
+<text x="60" y="634" font-size="13" font-weight="bold" fill="#2c241b">Rome — <tspan font-weight="normal" fill="#5c4e3e">Papal approval (1874) &amp; Basilica of the Sacred Heart</tspan></text>
+<circle cx="44" cy="674" r="9.5" fill="#8f2d1e"/>
+<text x="44" y="678" text-anchor="middle" font-size="11" font-weight="bold" fill="#fffdf8" font-family="sans-serif">3</text>
+<text x="60" y="678" font-size="13" font-weight="bold" fill="#2c241b">Paris — <tspan font-weight="normal" fill="#5c4e3e">1883 journey across France; crowds hailed him</tspan></text>
+<circle cx="44" cy="718" r="9.5" fill="#8f2d1e"/>
+<text x="44" y="722" text-anchor="middle" font-size="11" font-weight="bold" fill="#fffdf8" font-family="sans-serif">4</text>
+<text x="60" y="722" font-size="13" font-weight="bold" fill="#2c241b">Barcelona (Tibidabo) — <tspan font-weight="normal" fill="#5c4e3e">1886 visit; blessed the hill of the Sacred Heart</tspan></text>
+<circle cx="569" cy="586" r="9.5" fill="#8f2d1e"/>
+<text x="569" y="590" text-anchor="middle" font-size="11" font-weight="bold" fill="#fffdf8" font-family="sans-serif">5</text>
+<text x="585" y="590" font-size="13" font-weight="bold" fill="#2c241b">Buenos Aires — <tspan font-weight="normal" fill="#5c4e3e">First Salesian mission (1875), Basílica María Auxiliadora</tspan></text>
+<circle cx="569" cy="630" r="9.5" fill="#8f2d1e"/>
+<text x="569" y="634" text-anchor="middle" font-size="11" font-weight="bold" fill="#fffdf8" font-family="sans-serif">6</text>
+<text x="585" y="634" font-size="13" font-weight="bold" fill="#2c241b">Patagonia — <tspan font-weight="normal" fill="#5c4e3e">Frontier missions of Don Bosco's prophetic dreams</tspan></text>
+<circle cx="569" cy="674" r="9.5" fill="#8f2d1e"/>
+<text x="569" y="678" text-anchor="middle" font-size="11" font-weight="bold" fill="#fffdf8" font-family="sans-serif">7</text>
+<text x="585" y="678" font-size="13" font-weight="bold" fill="#2c241b">Brasília — <tspan font-weight="normal" fill="#5c4e3e">Co-patron after his 1883 dream; Santuário Dom Bosco</tspan></text>
+<text x="585" y="722" font-size="12.5" font-style="italic" fill="#5c4e3e">Today the Salesian Family serves young people in more than 130 nations worldwide.</text>
+</svg>
