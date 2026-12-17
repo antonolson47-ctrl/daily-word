@@ -3,15 +3,15 @@
   "approach": "light-touch",
   "model_page": "kevin",
   "model_commit": "ad103ec5631f44b2a06d18f990e1acb8cafba3a1",
-  "updated": "2026-12-13",
+  "updated": "2026-12-17",
   "collection_pages": 157,
-  "rule": "Light touch only. Do not rewrite pages that already tell the story. Keep inline links, sources, and useful context; do not move them all into a bibliography. Remove skeptical boxes and harsh asides, and keep the facts those boxes carried. Add a picture only where the page already points to a place or a work and a verified reusable image exists. meets_goal means leave the writing alone. Kevin is the voice model and is not to be churned. The Longinus photograph stays.",
+  "rule": "Light touch only. Do not rewrite pages that already tell the story. Keep inline links, sources, and useful context; do not move them all into a bibliography. Remove skeptical boxes and harsh asides, and keep the facts those boxes carried. Add a picture only where the page already points to a place or a work and a verified reusable image exists. meets_goal means leave the writing alone. The Longinus photograph stays.",
   "pages": {
     "kevin": {
-      "status": "model",
+      "status": "enhanced",
       "url": "/saints/kevin/",
       "title": "St Kevin of Glendalough",
-      "note": "Merged PR 5. Safety warning on the cliff stays. Do not churn."
+      "note": "Full Saint Story treatment on December 17, 2026, at Anton's request (OUTLINE.md standard): 15 chapters, 51 credited pictures plus the Pro-Cathedral window hero, 2 maps, Sources with caveats. The cliff safety note stays, in the places section and Sources."
     },
     "barbara": {
       "status": "enhanced",
@@ -1033,8 +1033,8 @@
     }
   },
   "counts": {
-    "model": 1,
-    "enhanced": 83,
+    "model": 0,
+    "enhanced": 84,
     "deferred": 0,
     "meets_goal": 73,
     "collection": 157
