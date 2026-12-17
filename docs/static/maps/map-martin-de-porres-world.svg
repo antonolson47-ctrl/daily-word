@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" role="img" aria-label="World map of St Martin de Porres's global reach: golden dashed arcs radiate from Lima, Peru (1) to Mexico, North Africa, China, and Japan, the distant lands of his miraculous bilocations attested in the 1660–1678 beatification process. Numbered markers show his shrines, churches, and art across five continents: 1. Lima (Peru), 2. Panama City, 3. Cataño (Puerto Rico), 4. Mexico City and Dolores Hidalgo, 5. Toledo, Chicago, Gary and Plymouth (US Midwest), 6. Norfolk and Columbia (US East/South), 7. Seattle (US Northwest), 8. Toronto and Montréal (Canada), 9. Paris, Marseille and London, 10. Seville and Burgos (Spain), 11. Livorno and Rome (1962 canonization), 12. Cherthala, Kerala (India)." font-family="Georgia, 'Times New Roman', serif">
+  <title>Martin of Charity Across the World</title>
+  <defs>
+    <filter id="sh2" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="1.2" stdDeviation="1.5" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Ocean -->
+  <rect width="920" height="560" fill="#d4e5ee"/>
+
+  <!-- Subtle graticule -->
+  <g stroke="#bdd4e0" stroke-width="0.8">
+    <line x1="0" y1="140" x2="920" y2="140"/>
+    <line x1="0" y1="280" x2="920" y2="280" stroke-dasharray="4,4"/>
+    <line x1="0" y1="420" x2="920" y2="420"/>
+    <line x1="230" y1="0" x2="230" y2="560"/>
+    <line x1="460" y1="0" x2="460" y2="560"/>
+    <line x1="690" y1="0" x2="690" y2="560"/>
+  </g>
+
+  <!-- Stylized Continents (clean equirectangular projection x=(lon+180)/360*920, y=(90-lat)/180*560) -->
+  <g fill="#f3ede0" stroke="#bfb29a" stroke-width="1.2">
+    <!-- North America -->
+    <path d="M 55,95 L 110,75 L 185,78 L 245,95 L 285,125 L 265,155 L 235,175 L 210,195 L 195,222 L 185,235 L 208,248 L 232,256 L 236,262 L 222,262 L 198,248 L 175,232 L 152,205 L 132,175 L 115,148 L 88,125 Z"/>
+    <!-- Caribbean -->
+    <ellipse cx="268" cy="222" rx="14" ry="4"/>
+    <circle cx="294" cy="225" r="3.5"/>
+    <!-- South America -->
+    <path d="M 238,262 L 268,258 L 308,272 L 348,302 L 368,332 L 352,378 L 318,432 L 292,475 L 278,472 L 268,425 L 258,365 L 240,322 L 235,288 Z"/>
+    <!-- Europe -->
+    <path d="M 432,115 L 468,95 L 515,92 L 548,108 L 545,148 L 518,165 L 495,168 L 482,155 L 465,165 L 442,162 L 434,145 Z"/>
+    <!-- UK & Ireland -->
+    <path d="M 442,112 L 452,112 L 454,128 L 444,130 Z"/>
+    <!-- Africa -->
+    <path d="M 432,175 L 478,170 L 525,182 L 555,212 L 575,252 L 552,302 L 538,362 L 508,402 L 486,396 L 472,345 L 468,295 L 438,272 L 418,238 L 422,202 Z"/>
+    <!-- Asia -->
+    <path d="M 548,98 L 655,88 L 768,98 L 835,125 L 818,165 L 788,195 L 758,238 L 725,255 L 692,232 L 668,262 L 648,255 L 635,215 L 598,218 L 568,205 L 545,168 Z"/>
+    <!-- Japan -->
+    <path d="M 812,165 L 826,158 L 830,178 L 818,190 L 808,185 Z"/>
+    <!-- Philippines & SE Asia islands -->
+    <ellipse cx="775" cy="242" rx="6" ry="12"/>
+    <ellipse cx="760" cy="295" rx="26" ry="8"/>
+    <!-- Australia -->
+    <path d="M 762,338 L 828,332 L 858,365 L 848,405 L 795,410 L 758,382 Z"/>
+  </g>
+
+  <!-- Bilocation miracle arcs (golden dashed) from Lima (263, 317) -->
+  <g fill="none" stroke="#c88a28" stroke-width="2" stroke-dasharray="6,4" opacity="0.88">
+    <!-- Lima to Mexico -->
+    <path d="M 263,317 Q 210,275 204,218"/>
+    <!-- Lima to North Africa -->
+    <path d="M 263,317 Q 375,215 478,186"/>
+    <!-- Lima to China -->
+    <path d="M 263,317 Q 520,115 745,182"/>
+    <!-- Lima to Japan -->
+    <path d="M 263,317 Q 555,95 818,174"/>
+  </g>
+  <!-- Bilocation destination diamonds -->
+  <g fill="#c88a28" stroke="#fff" stroke-width="1.2">
+    <polygon points="478,179 484,186 478,193 472,186"/>
+    <polygon points="745,175 751,182 745,189 739,182"/>
+    <polygon points="818,167 824,174 818,181 812,174"/>
+  </g>
+  <text x="488" y="191" font-size="10.5" font-weight="700" fill="#8f5d10" font-family="system-ui,sans-serif">North Africa</text>
+  <text x="745" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8f5d10" font-family="system-ui,sans-serif">China</text>
+  <text x="832" y="178" font-size="10.5" font-weight="700" fill="#8f5d10" font-family="system-ui,sans-serif">Japan</text>
+
+  <!-- Title Banner -->
+  <rect x="18" y="14" width="445" height="58" rx="8" fill="#ffffff" fill-opacity="0.94" stroke="#cbbca4" stroke-width="1.2" filter="url(#sh2)"/>
+  <text x="32" y="39" font-size="19" font-weight="700" fill="#2c241b">Martin of Charity Across the World</text>
+  <text x="32" y="59" font-size="12" fill="#6b5c49" font-family="system-ui,sans-serif">Shrines, parishes, art &amp; traditional bilocations (gold arcs)</text>
+
+  <!-- Numbered Markers -->
+  <!-- 1 Lima (primary) -->
+  <g filter="url(#sh2)">
+    <circle cx="263" cy="317" r="14" fill="#7a1c1c" stroke="#f0c869" stroke-width="2.8"/>
+    <text x="263" y="322" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">1</text>
+  </g>
+  <text x="242" y="323" text-anchor="end" font-size="12.5" font-weight="700" fill="#7a1c1c" font-family="system-ui,sans-serif">Lima, Peru</text>
+
+  <!-- 2 Panama -->
+  <g filter="url(#sh2)">
+    <circle cx="255" cy="252" r="10.5" fill="#9c2f2f" stroke="#fff" stroke-width="1.8"/>
+    <text x="255" y="256" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">2</text>
+  </g>
+
+  <!-- 3 Catano PR -->
+  <g filter="url(#sh2)">
+    <circle cx="292" cy="224" r="10.5" fill="#9c2f2f" stroke="#fff" stroke-width="1.8"/>
+    <text x="292" y="228" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">3</text>
+  </g>
+
+  <!-- 4 Mexico -->
+  <g filter="url(#sh2)">
+    <circle cx="204" cy="218" r="10.5" fill="#9c2f2f" stroke="#fff" stroke-width="1.8"/>
+    <text x="204" y="222" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">4</text>
+  </g>
+
+  <!-- 5 US Midwest -->
+  <g filter="url(#sh2)">
+    <circle cx="238" cy="152" r="10.5" fill="#9c2f2f" stroke="#fff" stroke-width="1.8"/>
+    <text x="238" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">5</text>
+  </g>
+
+  <!-- 6 Norfolk VA & Columbia SC -->
+  <g filter="url(#sh2)">
+    <circle cx="264" cy="168" r="10.5" fill="#9c2f2f" stroke="#fff" stroke-width="1.8"/>
+    <text x="264" y="172" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">6</text>
+  </g>
+
+  <!-- 7 Seattle -->
+  <g filter="url(#sh2)">
+    <circle cx="147" cy="134" r="10.5" fill="#9c2f2f" stroke="#fff" stroke-width="1.8"/>
+    <text x="147" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">7</text>
+  </g>
+
+  <!-- 8 Toronto & Montreal -->
+  <g filter="url(#sh2)">
+    <circle cx="266" cy="136" r="10.5" fill="#9c2f2f" stroke="#fff" stroke-width="1.8"/>
+    <text x="266" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">8</text>
+  </g>
+
+  <!-- 9 Paris, Marseille & London -->
+  <g filter="url(#sh2)">
+    <circle cx="465" cy="130" r="10.5" fill="#9c2f2f" stroke="#fff" stroke-width="1.8"/>
+    <text x="465" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">9</text>
+  </g>
+
+  <!-- 10 Spain -->
+  <g filter="url(#sh2)">
+    <circle cx="445" cy="156" r="10.5" fill="#9c2f2f" stroke="#fff" stroke-width="1.8"/>
+    <text x="445" y="160" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">10</text>
+  </g>
+
+  <!-- 11 Livorno & Rome -->
+  <g filter="url(#sh2)">
+    <circle cx="493" cy="148" r="10.5" fill="#7a1c1c" stroke="#f0c869" stroke-width="2"/>
+    <text x="493" y="152" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">11</text>
+  </g>
+
+  <!-- 12 Cherthala, Kerala, India -->
+  <g filter="url(#sh2)">
+    <circle cx="655" cy="248" r="10.5" fill="#9c2f2f" stroke="#fff" stroke-width="1.8"/>
+    <text x="655" y="252" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">12</text>
+  </g>
+
+  <!-- Bottom Legend Bar -->
+  <g transform="translate(18, 434)" filter="url(#sh2)">
+    <rect width="884" height="112" rx="8" fill="#ffffff" fill-opacity="0.95" stroke="#cbbca4" stroke-width="1.3"/>
+    <g font-size="10.7" fill="#332b22" font-family="system-ui,sans-serif">
+      <text x="16" y="24"><tspan font-weight="700" fill="#7a1c1c">1.</tspan> Lima, Peru (Santo Domingo, Casa Natal)</text>
+      <text x="16" y="46"><tspan font-weight="700" fill="#9c2f2f">2.</tspan> Panama City (Mother's homeland &amp; Cathedral)</text>
+      <text x="16" y="68"><tspan font-weight="700" fill="#9c2f2f">3.</tspan> Cataño, Puerto Rico (National Sanctuary)</text>
+      <text x="16" y="90"><tspan font-weight="700" fill="#9c2f2f">4.</tspan> Mexico City &amp; Dolores Hidalgo (Bilocation &amp; shrines)</text>
+
+      <text x="315" y="24"><tspan font-weight="700" fill="#9c2f2f">5.</tspan> Toledo, Chicago, Gary &amp; Plymouth (US Midwest)</text>
+      <text x="315" y="46"><tspan font-weight="700" fill="#9c2f2f">6.</tspan> Norfolk, VA &amp; Columbia, SC (US East &amp; South)</text>
+      <text x="315" y="68"><tspan font-weight="700" fill="#9c2f2f">7.</tspan> Seattle, WA (Blessed Sacrament Dominican parish)</text>
+      <text x="315" y="90"><tspan font-weight="700" fill="#9c2f2f">8.</tspan> Toronto &amp; Montréal, Canada (Parish &amp; glass)</text>
+
+      <text x="604" y="24"><tspan font-weight="700" fill="#9c2f2f">9.</tspan> Paris, Marseille &amp; London (Chapel, art &amp; glass)</text>
+      <text x="604" y="46"><tspan font-weight="700" fill="#9c2f2f">10.</tspan> Seville &amp; Burgos, Spain (Spanish devotion)</text>
+      <text x="604" y="68"><tspan font-weight="700" fill="#7a1c1c">11.</tspan> Livorno &amp; Rome (18th-c. art &amp; 1962 canonisation)</text>
+      <text x="604" y="90"><tspan font-weight="700" fill="#9c2f2f">12.</tspan> Cherthala, Kerala, India (South Indian parish)</text>
+    </g>
+  </g>
+</svg>

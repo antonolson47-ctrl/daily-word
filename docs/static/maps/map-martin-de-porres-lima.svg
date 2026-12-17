@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 660" role="img" aria-label="Map of St Martin de Porres's Lima (1579–1639): 1. Casa Natal (Birthplace, Calle del Espíritu Santo), 2. Iglesia de San Sebastián (Baptism, Dec 9, 1579), 3. Basilica and Convent of Santo Domingo (his home for 45 years, cell, infirmary, and Altar of the Peruvian Saints), 4. Puente de Piedra across the Rímac River (1610), 5. Plaza Mayor and Cathedral of Lima, 6. Sanctuary of St Rose of Lima, 7. Convent of Santa María Magdalena (St John Macías), 8. Limatambo and El Olivar de San Isidro (olive groves he planted). An inset shows his wider South American roots: Panama (his mother Ana Velázquez's homeland), Guayaquil (his childhood stay), Lima, Ayacucho, and Iquitos." font-family="Georgia, 'Times New Roman', serif">
+  <title>St Martin de Porres's Lima (1579–1639)</title>
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.8" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c9dfe9"/>
+      <stop offset="100%" stop-color="#ddebf1"/>
+    </linearGradient>
+    <linearGradient id="land" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7f2e7"/>
+      <stop offset="100%" stop-color="#efe6d5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Ocean & Coast -->
+  <rect width="920" height="660" fill="url(#ocean)"/>
+  <!-- Lima coastal landmass -->
+  <path d="M 165,0 L 920,0 L 920,660 L 285,660 C 265,610 245,560 225,505 C 200,445 182,390 165,335 C 148,275 130,220 135,160 C 140,105 152,55 165,0 Z" fill="url(#land)" stroke="#bcae96" stroke-width="2"/>
+
+  <!-- Subtle colonial street grid in historic center -->
+  <g stroke="#e0d5c1" stroke-width="1" opacity="0.75">
+    <line x1="340" y1="130" x2="710" y2="130"/>
+    <line x1="340" y1="170" x2="710" y2="170"/>
+    <line x1="340" y1="210" x2="710" y2="210"/>
+    <line x1="340" y1="250" x2="710" y2="250"/>
+    <line x1="340" y1="290" x2="710" y2="290"/>
+    <line x1="340" y1="330" x2="710" y2="330"/>
+    <line x1="380" y1="110" x2="380" y2="360"/>
+    <line x1="430" y1="110" x2="430" y2="360"/>
+    <line x1="480" y1="110" x2="480" y2="360"/>
+    <line x1="530" y1="110" x2="530" y2="360"/>
+    <line x1="580" y1="110" x2="580" y2="360"/>
+    <line x1="630" y1="110" x2="630" y2="360"/>
+    <line x1="680" y1="110" x2="680" y2="360"/>
+  </g>
+
+  <!-- Rimac River -->
+  <path d="M 142,148 C 215,152 285,142 355,134 C 425,126 490,115 565,112 C 640,109 730,104 820,92 L 920,82" fill="none" stroke="#85b7d0" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 142,148 C 215,152 285,142 355,134 C 425,126 490,115 565,112 C 640,109 730,104 820,92 L 920,82" fill="none" stroke="#a6cde0" stroke-width="6" stroke-linecap="round"/>
+  <text x="745" y="96" font-size="13" font-style="italic" fill="#356880" font-family="system-ui,sans-serif">Rímac River</text>
+  <text x="58" y="340" font-size="15" font-style="italic" fill="#3a6b82" letter-spacing="2">PACIFIC</text>
+  <text x="64" y="360" font-size="15" font-style="italic" fill="#3a6b82" letter-spacing="2">OCEAN</text>
+
+  <!-- Road south to Limatambo / El Olivar & west to Callao -->
+  <path d="M 505,195 C 485,295 455,395 415,492" fill="none" stroke="#c09b6c" stroke-width="2.5" stroke-dasharray="6,5"/>
+  <path d="M 415,220 C 315,222 235,215 162,202" fill="none" stroke="#c09b6c" stroke-width="2" stroke-dasharray="5,5"/>
+
+  <!-- Green patch for El Olivar -->
+  <ellipse cx="410" cy="498" rx="46" ry="26" fill="#cdddb8" stroke="#8ea96d" stroke-width="1.5"/>
+  <text x="410" y="540" text-anchor="middle" font-size="12" fill="#4f6b33" font-family="system-ui,sans-serif" font-weight="600">Limatambo &amp; El Olivar</text>
+
+  <!-- Callao port dot -->
+  <circle cx="158" cy="202" r="5.5" fill="#6b5c49" stroke="#fff" stroke-width="1.5"/>
+  <text x="148" y="222" text-anchor="end" font-size="12" fill="#4a4033" font-family="system-ui,sans-serif" font-weight="600">Callao (Port)</text>
+
+  <!-- Header banner -->
+  <rect x="20" y="16" width="430" height="62" rx="8" fill="#ffffff" fill-opacity="0.93" stroke="#cbbca4" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="36" y="42" font-size="20" font-weight="700" fill="#2c241b">St Martin de Porres's Lima</text>
+  <text x="36" y="64" font-size="12.5" fill="#6b5c49" font-family="system-ui,sans-serif">Historic heart of the City of Kings · 1579–1639</text>
+
+  <!-- Markers -->
+  <!-- 1 Casa Natal -->
+  <g filter="url(#shadow)">
+    <circle cx="408" cy="236" r="13" fill="#9c2f2f" stroke="#fff" stroke-width="2.2"/>
+    <text x="408" y="241" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">1</text>
+  </g>
+  <text x="390" y="255" text-anchor="end" font-size="12.5" font-weight="700" fill="#2c241b" font-family="system-ui,sans-serif">Casa Natal (Birthplace)</text>
+
+  <!-- 2 Iglesia de San Sebastian -->
+  <g filter="url(#shadow)">
+    <circle cx="385" cy="282" r="13" fill="#9c2f2f" stroke="#fff" stroke-width="2.2"/>
+    <text x="385" y="287" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">2</text>
+  </g>
+  <text x="366" y="290" text-anchor="end" font-size="12.5" font-weight="700" fill="#2c241b" font-family="system-ui,sans-serif">Iglesia de San Sebastián</text>
+  <text x="366" y="305" text-anchor="end" font-size="11" fill="#6b5c49" font-family="system-ui,sans-serif">(Baptised Dec 9, 1579)</text>
+
+  <!-- 3 Santo Domingo (PRIMARY - larger gold-ringed marker) -->
+  <g filter="url(#shadow)">
+    <circle cx="506" cy="186" r="16" fill="#7a1c1c" stroke="#f0c869" stroke-width="3"/>
+    <text x="506" y="191" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">3</text>
+  </g>
+  <rect x="528" y="158" width="215" height="44" rx="5" fill="#fffdf8" fill-opacity="0.94" stroke="#d4b46a" stroke-width="1.2"/>
+  <text x="537" y="176" font-size="13" font-weight="700" fill="#7a1c1c" font-family="system-ui,sans-serif">Basilica &amp; Convent of</text>
+  <text x="537" y="193" font-size="13" font-weight="700" fill="#7a1c1c" font-family="system-ui,sans-serif">Santo Domingo (1594–1639)</text>
+
+  <!-- 4 Puente de Piedra -->
+  <g filter="url(#shadow)">
+    <circle cx="566" cy="113" r="13" fill="#9c2f2f" stroke="#fff" stroke-width="2.2"/>
+    <text x="566" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">4</text>
+  </g>
+  <text x="566" y="92" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2c241b" font-family="system-ui,sans-serif">Puente de Piedra (1610)</text>
+
+  <!-- 5 Plaza Mayor & Cathedral -->
+  <g filter="url(#shadow)">
+    <circle cx="606" cy="230" r="13" fill="#9c2f2f" stroke="#fff" stroke-width="2.2"/>
+    <text x="606" y="235" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">5</text>
+  </g>
+  <text x="625" y="234" font-size="12.5" font-weight="700" fill="#2c241b" font-family="system-ui,sans-serif">Plaza Mayor &amp; Cathedral</text>
+
+  <!-- 6 Sanctuary of St Rose of Lima -->
+  <g filter="url(#shadow)">
+    <circle cx="456" cy="158" r="13" fill="#2e5f4f" stroke="#fff" stroke-width="2.2"/>
+    <text x="456" y="163" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">6</text>
+  </g>
+  <text x="438" y="156" text-anchor="end" font-size="12" font-weight="700" fill="#244a3d" font-family="system-ui,sans-serif">Sanctuary of St Rose</text>
+
+  <!-- 7 Santa Maria Magdalena (St John Macias) -->
+  <g filter="url(#shadow)">
+    <circle cx="556" cy="318" r="13" fill="#2e5f4f" stroke="#fff" stroke-width="2.2"/>
+    <text x="556" y="323" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">7</text>
+  </g>
+  <text x="575" y="318" font-size="12" font-weight="700" fill="#244a3d" font-family="system-ui,sans-serif">Santa María Magdalena</text>
+  <text x="575" y="333" font-size="11" fill="#526b61" font-family="system-ui,sans-serif">(St John Macías, OP)</text>
+
+  <!-- 8 El Olivar / Limatambo -->
+  <g filter="url(#shadow)">
+    <circle cx="410" cy="495" r="13" fill="#4f6b33" stroke="#fff" stroke-width="2.2"/>
+    <text x="410" y="500" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">8</text>
+  </g>
+
+  <!-- Inset: South American Roots -->
+  <g transform="translate(20, 415)" filter="url(#shadow)">
+    <rect width="230" height="225" rx="8" fill="#ffffff" stroke="#bcae96" stroke-width="1.5"/>
+    <rect x="0" y="0" width="230" height="28" rx="8" fill="#f3ece0"/>
+    <text x="115" y="19" text-anchor="middle" font-size="12" font-weight="700" fill="#2c241b" font-family="system-ui,sans-serif">Martin's American Roots</text>
+    <!-- Stylized Panama + NW South America -->
+    <rect x="10" y="34" width="210" height="180" rx="4" fill="#d5e6ee"/>
+    <path d="M 30,52 C 55,48 75,54 92,66 C 110,60 135,62 158,72 L 210,108 L 210,210 L 145,210 C 120,192 98,176 80,155 C 68,136 62,118 68,104 C 74,92 84,82 88,72 C 72,62 52,58 30,58 Z" fill="#efe6d5" stroke="#b5a58b" stroke-width="1.3"/>
+    <!-- Panama -->
+    <circle cx="66" cy="57" r="4.5" fill="#9c2f2f" stroke="#fff" stroke-width="1.2"/>
+    <text x="76" y="54" font-size="10.5" font-weight="700" fill="#2c241b" font-family="system-ui,sans-serif">Panama</text>
+    <text x="76" y="65" font-size="9" fill="#6b5c49" font-family="system-ui,sans-serif">(Mother's homeland)</text>
+    <!-- Guayaquil -->
+    <circle cx="68" cy="112" r="4.5" fill="#9c2f2f" stroke="#fff" stroke-width="1.2"/>
+    <text x="78" y="115" font-size="10.5" font-weight="700" fill="#2c241b" font-family="system-ui,sans-serif">Guayaquil</text>
+    <text x="78" y="126" font-size="9" fill="#6b5c49" font-family="system-ui,sans-serif">(Boyhood stay)</text>
+    <!-- Iquitos -->
+    <circle cx="152" cy="118" r="3.5" fill="#5e5243"/>
+    <text x="160" y="121" font-size="9.5" fill="#4a4033" font-family="system-ui,sans-serif">Iquitos</text>
+    <!-- Lima -->
+    <circle cx="88" cy="162" r="6" fill="#7a1c1c" stroke="#f0c869" stroke-width="2"/>
+    <text x="100" y="166" font-size="11.5" font-weight="700" fill="#7a1c1c" font-family="system-ui,sans-serif">LIMA</text>
+    <!-- Ayacucho -->
+    <circle cx="122" cy="176" r="3.5" fill="#5e5243"/>
+    <text x="130" y="180" font-size="9.5" fill="#4a4033" font-family="system-ui,sans-serif">Ayacucho</text>
+  </g>
+
+  <!-- Legend Box bottom-right -->
+  <g transform="translate(615, 430)" filter="url(#shadow)">
+    <rect width="285" height="210" rx="8" fill="#ffffff" fill-opacity="0.94" stroke="#cbbca4" stroke-width="1.3"/>
+    <text x="14" y="24" font-size="13" font-weight="700" fill="#2c241b" font-family="system-ui,sans-serif">Key Sites in Lima</text>
+    <g font-size="11.5" fill="#3a3126" font-family="system-ui,sans-serif">
+      <text x="14" y="46"><tspan font-weight="700" fill="#9c2f2f">1.</tspan> Casa Natal (Jirón Callao 535)</text>
+      <text x="14" y="66"><tspan font-weight="700" fill="#9c2f2f">2.</tspan> Iglesia de San Sebastián (Baptism)</text>
+      <text x="14" y="86"><tspan font-weight="700" fill="#7a1c1c">3.</tspan> Basilica &amp; Convent of Santo Domingo</text>
+      <text x="14" y="106"><tspan font-weight="700" fill="#9c2f2f">4.</tspan> Puente de Piedra over the Rímac</text>
+      <text x="14" y="126"><tspan font-weight="700" fill="#9c2f2f">5.</tspan> Plaza Mayor &amp; Cathedral of Lima</text>
+      <text x="14" y="146"><tspan font-weight="700" fill="#2e5f4f">6.</tspan> Sanctuary of St Rose of Lima</text>
+      <text x="14" y="166"><tspan font-weight="700" fill="#2e5f4f">7.</tspan> Santa María Magdalena (St John Macías)</text>
+      <text x="14" y="186"><tspan font-weight="700" fill="#4f6b33">8.</tspan> Limatambo &amp; El Olivar olive grove</text>
+    </g>
+  </g>
+</svg>
