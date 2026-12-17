@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" role="img" aria-label="Map of major shrines and churches of St John the Baptist across the Mediterranean and Europe: 1 Damascus, 2 Valletta, 3 Rome, 4 Florence, 5 Genoa, 6 Colmar, 7 Amiens, and 8 Bruges">
+  <defs>
+    <linearGradient id="sea2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9dde9"/>
+      <stop offset="100%" stop-color="#b1cde0"/>
+    </linearGradient>
+    <filter id="sh2" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#2b1e12" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <!-- Sea background -->
+  <rect width="920" height="560" fill="url(#sea2)"/>
+  <!-- Stylized Europe + Mediterranean landmass -->
+  <!-- Western/Central Europe -->
+  <path d="M0,0 L650,0 L650,245 C610,245 580,260 555,280 C525,300 495,305 468,315 L440,350 L415,342 L392,378 L368,370 L356,408 L340,425 L322,415 L312,378 L272,330 L248,290 L228,285 L198,298 L165,300 L120,335 L78,332 L38,318 L0,300 Z" fill="#f3ead8" stroke="#bfa988" stroke-width="1.5"/>
+  <!-- Sicily -->
+  <path d="M318,430 L352,428 L346,454 L314,444 Z" fill="#f3ead8" stroke="#bfa988" stroke-width="1.3"/>
+  <!-- Sardinia & Corsica -->
+  <path d="M242,368 L258,366 L256,405 L240,404 Z" fill="#f3ead8" stroke="#bfa988" stroke-width="1.2"/>
+  <path d="M247,334 L256,334 L254,358 L245,356 Z" fill="#f3ead8" stroke="#bfa988" stroke-width="1.2"/>
+  <!-- Malta -->
+  <circle cx="344" cy="472" r="5" fill="#f3ead8" stroke="#bfa988" stroke-width="1.2"/>
+  <!-- Anatolia & Levant -->
+  <path d="M510,330 L660,330 L660,560 L578,560 L585,480 L575,445 L515,435 L495,392 Z" fill="#f3ead8" stroke="#bfa988" stroke-width="1.5"/>
+  <!-- North Africa -->
+  <path d="M0,492 L120,486 L255,498 L330,518 L435,532 L545,530 L585,560 L0,560 Z" fill="#ebdfc9" stroke="#bfa988" stroke-width="1.3"/>
+  <!-- Sea labels -->
+  <text x="152" y="425" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#3a6078" letter-spacing="2">MEDITERRANEAN SEA</text>
+  <text x="372" y="346" font-family="Georgia, serif" font-size="11" font-style="italic" fill="#3a6078">Adriatic</text>
+  <text x="58" y="138" font-family="Georgia, serif" font-size="11" font-style="italic" fill="#3a6078">English Channel</text>
+  <!-- Title -->
+  <rect x="18" y="16" width="445" height="62" rx="8" fill="#fffaf0" fill-opacity="0.92" stroke="#cbb899" stroke-width="1.2"/>
+  <text x="32" y="43" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c1d10">Great Shrines of St John the Baptist</text>
+  <text x="32" y="64" font-family="Georgia, serif" font-size="12.5" fill="#6b5138">From Damascus to Rome, Florence, Valletta, Amiens, and Genoa</text>
+  <!-- Connecting arcs -->
+  <path d="M604,458 Q480,495 344,472" fill="none" stroke="#9e3b2e" stroke-width="1.5" stroke-dasharray="4,4" opacity="0.55"/>
+  <path d="M604,458 Q465,390 306,368" fill="none" stroke="#9e3b2e" stroke-width="1.5" stroke-dasharray="4,4" opacity="0.55"/>
+  <path d="M306,368 L280,318 L244,300 L236,204 L162,158 L178,124" fill="none" stroke="#9e3b2e" stroke-width="1.5" stroke-dasharray="4,4" opacity="0.55"/>
+  <!-- Markers -->
+  <!-- 1. Damascus -->
+  <g filter="url(#sh2)"><circle cx="604" cy="458" r="12" fill="#8f2d24" stroke="#fffdf8" stroke-width="2"/><text x="604" y="462.5" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">1</text></g>
+  <text x="588" y="462" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#2c1d10" text-anchor="end">Damascus</text>
+  <!-- 2. Valletta -->
+  <g filter="url(#sh2)"><circle cx="344" cy="472" r="12" fill="#8f2d24" stroke="#fffdf8" stroke-width="2"/><text x="344" y="476.5" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">2</text></g>
+  <text x="362" y="476" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#2c1d10">Valletta (Malta)</text>
+  <!-- 3. Rome -->
+  <g filter="url(#sh2)"><circle cx="306" cy="368" r="12" fill="#8f2d24" stroke="#fffdf8" stroke-width="2"/><text x="306" y="372.5" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">3</text></g>
+  <text x="323" y="372" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#2c1d10">Rome</text>
+  <!-- 4. Florence -->
+  <g filter="url(#sh2)"><circle cx="282" cy="318" r="12" fill="#8f2d24" stroke="#fffdf8" stroke-width="2"/><text x="282" y="322.5" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">4</text></g>
+  <text x="299" y="322" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#2c1d10">Florence</text>
+  <!-- 5. Genoa -->
+  <g filter="url(#sh2)"><circle cx="244" cy="300" r="12" fill="#8f2d24" stroke="#fffdf8" stroke-width="2"/><text x="244" y="304.5" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">5</text></g>
+  <text x="228" y="304" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#2c1d10" text-anchor="end">Genoa</text>
+  <!-- 6. Colmar -->
+  <g filter="url(#sh2)"><circle cx="236" cy="204" r="12" fill="#8f2d24" stroke="#fffdf8" stroke-width="2"/><text x="236" y="208.5" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">6</text></g>
+  <text x="253" y="208" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#2c1d10">Colmar</text>
+  <!-- 7. Amiens -->
+  <g filter="url(#sh2)"><circle cx="162" cy="158" r="12" fill="#8f2d24" stroke="#fffdf8" stroke-width="2"/><text x="162" y="162.5" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">7</text></g>
+  <text x="145" y="162" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#2c1d10" text-anchor="end">Amiens</text>
+  <!-- 8. Bruges -->
+  <g filter="url(#sh2)"><circle cx="182" cy="120" r="12" fill="#8f2d24" stroke="#fffdf8" stroke-width="2"/><text x="182" y="124.5" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">8</text></g>
+  <text x="199" y="124" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#2c1d10">Bruges</text>
+  <!-- Legend Box -->
+  <rect x="650" y="16" width="254" height="528" rx="10" fill="#fffaf0" stroke="#cbb899" stroke-width="1.5"/>
+  <text x="668" y="45" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#2c1d10">Shrines &amp; Treasures</text>
+  <line x1="668" y1="56" x2="886" y2="56" stroke="#d8c7aa" stroke-width="1"/>
+  <g font-family="Georgia, serif" font-size="11.5" fill="#3b2b1a">
+    <text x="668" y="80" font-weight="bold" fill="#8f2d24">1. Damascus</text>
+    <text x="668" y="96">Umayyad Mosque shrine of</text>
+    <text x="668" y="111">St John (Prophet Yahya).</text>
+
+    <text x="668" y="138" font-weight="bold" fill="#8f2d24">2. Valletta, Malta</text>
+    <text x="668" y="154">St John's Co-Cathedral &amp;</text>
+    <text x="668" y="169">Caravaggio's Beheading.</text>
+
+    <text x="668" y="196" font-weight="bold" fill="#8f2d24">3. Rome</text>
+    <text x="668" y="212">Archbasilica of St John Lateran</text>
+    <text x="668" y="227">&amp; San Silvestro in Capite.</text>
+
+    <text x="668" y="254" font-weight="bold" fill="#8f2d24">4. Florence</text>
+    <text x="668" y="270">Baptistery of San Giovanni,</text>
+    <text x="668" y="285">golden dome &amp; silver altar.</text>
+
+    <text x="668" y="312" font-weight="bold" fill="#8f2d24">5. Genoa</text>
+    <text x="668" y="328">Cathedral of San Lorenzo,</text>
+    <text x="668" y="343">Chapel of St John &amp; ashes.</text>
+
+    <text x="668" y="370" font-weight="bold" fill="#8f2d24">6. Colmar</text>
+    <text x="668" y="386">Unterlinden Museum:</text>
+    <text x="668" y="401">Grünewald's Isenheim Altar.</text>
+
+    <text x="668" y="428" font-weight="bold" fill="#8f2d24">7. Amiens</text>
+    <text x="668" y="444">Gothic cathedral built for</text>
+    <text x="668" y="459">his revered face relic.</text>
+
+    <text x="668" y="486" font-weight="bold" fill="#8f2d24">8. Bruges</text>
+    <text x="668" y="502">Old St John's Hospital &amp;</text>
+    <text x="668" y="517">Memling's St John Altarpiece.</text>
+  </g>
+</svg>
