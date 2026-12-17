@@ -628,10 +628,11 @@
       "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
     },
     "benedict": {
-      "status": "meets_goal",
+      "status": "enhanced",
+      "batch": 5,
       "url": "/saints/benedict/",
       "title": "St Benedict",
-      "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
+      "note": "Full Saint Story treatment on December 17, 2026, at Anton's request (OUTLINE.md standard): 14 narrative chapters plus places and art, 55 credited pictures (26 art, illuminations, manuscripts, and the St Benedict Medal; 29 places, shrines, and great Benedictine abbeys) plus upgraded Fra Angelico San Marco hero, 2 custom SVG maps (Central Italy; Benedictine Europe), joyful narrative of Norcia and St Scholastica, the broken sieve at Enfide, three years in the Sacro Speco at Subiaco, the thornbush and poisoned cup at Vicovaro, St Maurus walking on water to rescue St Placidus, the raven and poisoned loaf, overturning Apollo at Monte Cassino, the Rule of St Benedict (Ora et Labora), King Totila, St Scholastica's thunderstorm, the vision of the whole world in a ray of sunlight, his standing death at the altar, and the St Benedict Medal; 18 verified Sources with historical notes."
     },
     "carlo-acutis": {
       "status": "meets_goal",
