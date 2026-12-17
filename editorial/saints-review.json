@@ -930,10 +930,10 @@
       "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
     },
     "pantaleon": {
-      "status": "meets_goal",
+      "status": "enhanced",
       "url": "/saints/pantaleon/",
       "title": "St Pantaleon",
-      "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
+      "note": "Full Saint Story treatment on December 17, 2026, at Anton's request (OUTLINE.md standard): 15 narrative chapters plus places and art, 55 credited pictures plus the Pushkin icon hero, 2 maps, Sources with caveats."
     },
     "patrick": {
       "status": "meets_goal",
@@ -1034,9 +1034,9 @@
   },
   "counts": {
     "model": 0,
-    "enhanced": 84,
+    "enhanced": 85,
     "deferred": 0,
-    "meets_goal": 73,
+    "meets_goal": 72,
     "collection": 157
   },
   "next_batch_slugs": [],
