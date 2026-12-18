@@ -252,10 +252,10 @@
     },
     "john-the-baptist": {
       "status": "enhanced",
+      "batch": 3,
       "url": "/saints/john-the-baptist/",
       "title": "St John the Baptist",
-      "batch": 3,
-      "note": "Light touch. Luke, Josephus, the feasts, and the places to visit stay. The story is no longer inside a colored box. Photo: the Jordan at Qasr al-Yahud."
+      "note": "Full Saint Story treatment on December 17, 2026, at Anton's request (OUTLINE.md standard): 14 narrative chapters plus places and art, 54 credited body pictures (27 artworks, mosaics, icons, and manuscripts; 27 real-world Holy Land, Mediterranean, and European shrines and celebrations) plus upgraded Titian Gallerie dell'Accademia hero, 2 custom SVG maps (Holy Land; Mediterranean & Europe shrines), joyful Christ-centered narrative of Gabriel in the Temple, the Visitation at Ein Karem, the Benedictus, the Judean wilderness, the Baptism in the Jordan, Ecce Agnus Dei, Machaerus, August 29 martyrdom, Midsummer fires, Ut queant laxis, and great shrines; 16 verified Sources with historical caveats."
     },
     "juliana-of-nicomedia": {
       "status": "enhanced",
@@ -882,10 +882,11 @@
       "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
     },
     "mary-magdalene": {
-      "status": "meets_goal",
+      "status": "enhanced",
+      "batch": 7,
       "url": "/saints/mary-magdalene/",
       "title": "St Mary Magdalene",
-      "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
+      "note": "Full Saint Story treatment on December 17, 2026, at Anton's request (OUTLINE.md standard): 14 narrative/places/art chapters, 54 credited body pictures (27 art + 27 places) plus Pietro Perugino Palazzo Pitti hero, 2 custom SVG maps (Holy Land; Mediterranean, East & Provence), joyful faith-based narrative of Magdala and its 1st-century synagogue and Magdala Stone, healing from seven demons, standing at Calvary, Easter dawn and Noli me tangere (Apostolorum Apostola), the Eastern red-egg tradition before Tiberius, Ephesus/Constantinople/Mount Athos, the Provencal voyage to Saintes-Maries-de-la-Mer, Marseille, and thirty years at La Sainte-Baume, Saint-Maximin and Vezelay relics, Pope Francis's 2016 Feast elevation, and 16 verified sources with caveats only in Sources."
     },
     "maximilian-kolbe": {
       "status": "meets_goal",
