@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 820" width="1100" height="820" role="img" aria-label="Map of St Mary Magdalene across the Mediterranean, East, and Provence">
+  <defs>
+    <linearGradient id="sea2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cfe2ec"/>
+      <stop offset="100%" stop-color="#ddebf2"/>
+    </linearGradient>
+    <linearGradient id="land2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3ead8"/>
+      <stop offset="100%" stop-color="#e7dac1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1100" height="820" fill="url(#sea2)"/>
+
+  <!-- Simplified Stylized Europe, Anatolia & Levant Coastlines -->
+  <!-- Britain -->
+  <path d="M120,38 L188,28 L215,96 L192,155 L112,162 L92,118 Z" fill="url(#land2)" stroke="#bfa98a" stroke-width="1.8"/>
+  <!-- France, Iberia, Italy, Balkans, Greece, Anatolia, Levant -->
+  <path d="M0,210 L118,195 L188,185 L278,160 L372,178 L422,250 L452,315 L510,335 L558,415 L608,490 L578,512 L532,455 L485,392 L462,360 L432,338 L395,382 L338,402 L268,408 L225,445 L178,515 L85,530 L0,505 Z" fill="url(#land2)" stroke="#bfa98a" stroke-width="1.8"/>
+  <!-- Balkans & Greece -->
+  <path d="M510,335 L560,295 L665,280 L768,318 L792,368 L742,415 L712,482 L675,512 L640,468 L628,410 L575,365 Z" fill="url(#land2)" stroke="#bfa98a" stroke-width="1.8"/>
+  <!-- Anatolia & Levant -->
+  <path d="M792,368 L855,342 L1065,340 L1100,365 L1100,720 L955,720 L962,620 L965,525 L928,492 L855,498 L792,462 L784,412 Z" fill="url(#land2)" stroke="#bfa98a" stroke-width="1.8"/>
+  <!-- North Africa subtle bottom strip -->
+  <path d="M0,695 L235,665 L455,672 L675,715 L895,705 L955,720 L955,820 L0,820 Z" fill="#ece2ce" stroke="#c7b598" stroke-width="1.5"/>
+
+  <!-- Sea routes (dashed) -->
+  <!-- Jerusalem -> Ephesus -> Rome -->
+  <path d="M982,638 C915,595 855,525 815,455 C740,435 610,415 516,408" fill="none" stroke="#8b2635" stroke-width="2.2" stroke-dasharray="6,6" opacity="0.72"/>
+  <!-- Jerusalem -> Saintes-Maries-de-la-Mer (Provencal voyage) -->
+  <path d="M982,638 C815,632 585,565 432,485 C375,452 335,418 308,395" fill="none" stroke="#2c5e7a" stroke-width="2.4" stroke-dasharray="7,5" opacity="0.8"/>
+
+  <!-- Region labels -->
+  <text x="530" y="568" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#466c80" letter-spacing="3">MEDITERRANEAN SEA</text>
+  <text x="196" y="290" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#7d6447" letter-spacing="2">FRANCE</text>
+  <text x="458" y="348" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#7d6447" letter-spacing="2">ITALY</text>
+  <text x="890" y="420" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#7d6447" letter-spacing="2">ANATOLIA</text>
+
+  <!-- Title Banner -->
+  <rect x="28" y="22" width="465" height="70" rx="8" fill="#fffaf0" stroke="#c8b698" stroke-width="1.5"/>
+  <text x="46" y="52" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#2a1f16">From Jerusalem to Ephesus, Rome &amp; Provence</text>
+  <text x="46" y="75" font-family="Georgia, serif" font-size="13" fill="#6b5640">Eastern &amp; Western traditions, relics, and great shrines of St Mary Magdalene</text>
+
+  <!-- Pins 1-11 -->
+  <!-- 1 Jerusalem -->
+  <circle cx="982" cy="638" r="12" fill="#8b2635" stroke="#fffaf0" stroke-width="2"/>
+  <text x="982" y="642" font-size="12" font-weight="bold" fill="#fffaf0" text-anchor="middle">1</text>
+  <text x="1000" y="643" font-family="Georgia, serif" font-size="13.5" font-weight="bold" fill="#2a1f16">Jerusalem</text>
+
+  <!-- 2 Ephesus -->
+  <circle cx="815" cy="455" r="12" fill="#8b2635" stroke="#fffaf0" stroke-width="2"/>
+  <text x="815" y="459" font-size="12" font-weight="bold" fill="#fffaf0" text-anchor="middle">2</text>
+  <text x="832" y="460" font-family="Georgia, serif" font-size="13.5" font-weight="bold" fill="#2a1f16">Ephesus</text>
+
+  <!-- 3 Mount Athos -->
+  <circle cx="722" cy="395" r="12" fill="#8b2635" stroke="#fffaf0" stroke-width="2"/>
+  <text x="722" y="399" font-size="12" font-weight="bold" fill="#fffaf0" text-anchor="middle">3</text>
+  <text x="630" y="390" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#2a1f16">Mount Athos</text>
+
+  <!-- 4 Constantinople -->
+  <circle cx="808" cy="358" r="12" fill="#8b2635" stroke="#fffaf0" stroke-width="2"/>
+  <text x="808" y="362" font-size="12" font-weight="bold" fill="#fffaf0" text-anchor="middle">4</text>
+  <text x="825" y="360" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#2a1f16">Constantinople</text>
+
+  <!-- 5 Rome -->
+  <circle cx="516" cy="408" r="12" fill="#8b2635" stroke="#fffaf0" stroke-width="2"/>
+  <text x="516" y="412" font-size="12" font-weight="bold" fill="#fffaf0" text-anchor="middle">5</text>
+  <text x="534" y="413" font-family="Georgia, serif" font-size="13.5" font-weight="bold" fill="#2a1f16">Rome</text>
+
+  <!-- 6 Saintes-Maries-de-la-Mer -->
+  <circle cx="304" cy="394" r="12" fill="#2c5e7a" stroke="#fffaf0" stroke-width="2"/>
+  <text x="304" y="398" font-size="12" font-weight="bold" fill="#fffaf0" text-anchor="middle">6</text>
+  <text x="150" y="422" font-family="Georgia, serif" font-size="12.5" font-weight="bold" fill="#2a1f16">Saintes-Maries-de-la-Mer</text>
+
+  <!-- 7 Marseille -->
+  <circle cx="336" cy="402" r="12" fill="#2c5e7a" stroke="#fffaf0" stroke-width="2"/>
+  <text x="336" y="406" font-size="12" font-weight="bold" fill="#fffaf0" text-anchor="middle">7</text>
+  <text x="328" y="432" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#2a1f16">Marseille</text>
+
+  <!-- 8 La Sainte-Baume -->
+  <circle cx="358" cy="382" r="12" fill="#2c5e7a" stroke="#fffaf0" stroke-width="2"/>
+  <text x="358" y="386" font-size="12" font-weight="bold" fill="#fffaf0" text-anchor="middle">8</text>
+  <text x="374" y="385" font-family="Georgia, serif" font-size="12.5" font-weight="bold" fill="#2a1f16">La Sainte-Baume</text>
+
+  <!-- 9 Saint-Maximin -->
+  <circle cx="364" cy="355" r="12" fill="#2c5e7a" stroke="#fffaf0" stroke-width="2"/>
+  <text x="364" y="359" font-size="12" font-weight="bold" fill="#fffaf0" text-anchor="middle">9</text>
+  <text x="380" y="355" font-family="Georgia, serif" font-size="12.5" font-weight="bold" fill="#2a1f16">Saint-Maximin</text>
+
+  <!-- 10 Vezelay -->
+  <circle cx="305" cy="272" r="12" fill="#8b2635" stroke="#fffaf0" stroke-width="2"/>
+  <text x="305" y="276" font-size="11.5" font-weight="bold" fill="#fffaf0" text-anchor="middle">10</text>
+  <text x="323" y="276" font-family="Georgia, serif" font-size="13.5" font-weight="bold" fill="#2a1f16">Vézelay</text>
+
+  <!-- 11 Paris & Oxford -->
+  <circle cx="256" cy="212" r="12" fill="#8b2635" stroke="#fffaf0" stroke-width="2"/>
+  <text x="256" y="216" font-size="11.5" font-weight="bold" fill="#fffaf0" text-anchor="middle">11</text>
+  <text x="274" y="216" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#2a1f16">Paris (La Madeleine)</text>
+
+  <circle cx="156" cy="126" r="12" fill="#8b2635" stroke="#fffaf0" stroke-width="2"/>
+  <text x="156" y="130" font-size="11.5" font-weight="bold" fill="#fffaf0" text-anchor="middle">12</text>
+  <text x="174" y="130" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#2a1f16">Oxford</text>
+
+  <!-- Legend Box -->
+  <rect x="24" y="548" width="486" height="252" rx="8" fill="#fffaf0" stroke="#c8b698" stroke-width="1.5"/>
+  <text x="42" y="574" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#8b2635" letter-spacing="1">EASTERN &amp; WESTERN SHRINES</text>
+  <line x1="42" y1="583" x2="492" y2="583" stroke="#dfd2bc" stroke-width="1.2"/>
+
+  <!-- Left column 1-6 -->
+  <text x="42" y="606" font-family="Georgia, serif" font-size="12" fill="#2a1f16"><tspan font-weight="bold" fill="#8b2635">1. Jerusalem:</tspan> Empty Tomb &amp; Mount of Olives</text>
+  <text x="42" y="634" font-family="Georgia, serif" font-size="12" fill="#2a1f16"><tspan font-weight="bold" fill="#8b2635">2. Ephesus:</tspan> Eastern tradition &amp; tomb</text>
+  <text x="42" y="662" font-family="Georgia, serif" font-size="12" fill="#2a1f16"><tspan font-weight="bold" fill="#8b2635">3. Mount Athos:</tspan> Simonopetra hand relic</text>
+  <text x="42" y="690" font-family="Georgia, serif" font-size="12" fill="#2a1f16"><tspan font-weight="bold" fill="#8b2635">4. Constantinople:</tspan> Leo VI translation (899)</text>
+  <text x="42" y="718" font-family="Georgia, serif" font-size="12" fill="#2a1f16"><tspan font-weight="bold" fill="#8b2635">5. Rome:</tspan> Red egg &amp; S. Maria Maddalena</text>
+  <text x="42" y="746" font-family="Georgia, serif" font-size="12" fill="#2a1f16"><tspan font-weight="bold" fill="#2c5e7a">6. Saintes-Maries:</tspan> Camargue landing</text>
+
+  <!-- Right column 7-12 -->
+  <text x="276" y="606" font-family="Georgia, serif" font-size="12" fill="#2a1f16"><tspan font-weight="bold" fill="#2c5e7a">7. Marseille:</tspan> Preaching &amp; St Victor</text>
+  <text x="276" y="634" font-family="Georgia, serif" font-size="12" fill="#2a1f16"><tspan font-weight="bold" fill="#2c5e7a">8. Sainte-Baume:</tspan> 30-year cliff cave</text>
+  <text x="276" y="662" font-family="Georgia, serif" font-size="12" fill="#2a1f16"><tspan font-weight="bold" fill="#2c5e7a">9. Saint-Maximin:</tspan> Basilica &amp; skull</text>
+  <text x="276" y="690" font-family="Georgia, serif" font-size="12" fill="#2a1f16"><tspan font-weight="bold" fill="#8b2635">10. Vézelay:</tspan> Abbey &amp; Camino</text>
+  <text x="276" y="718" font-family="Georgia, serif" font-size="12" fill="#2a1f16"><tspan font-weight="bold" fill="#8b2635">11. Paris:</tspan> Église de la Madeleine</text>
+  <text x="276" y="746" font-family="Georgia, serif" font-size="12" fill="#2a1f16"><tspan font-weight="bold" fill="#8b2635">12. Oxford:</tspan> Magdalen College</text>
+
+  <text x="42" y="782" font-family="Georgia, serif" font-size="11.2" font-style="italic" fill="#6b5640">Crimson dashes: Eastern &amp; Roman tradition · Blue dashes: Provençal voyage</text>
+</svg>

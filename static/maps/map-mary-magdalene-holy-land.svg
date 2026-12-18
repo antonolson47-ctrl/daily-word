@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 820" width="1100" height="820" role="img" aria-label="Map of St Mary Magdalene in the Holy Land">
+  <defs>
+    <linearGradient id="sea1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cfe2ec"/>
+      <stop offset="100%" stop-color="#ddebf2"/>
+    </linearGradient>
+    <linearGradient id="land1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3ead8"/>
+      <stop offset="100%" stop-color="#e8dcc4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1100" height="820" fill="#f7f1e5"/>
+  <!-- Mediterranean Sea -->
+  <path d="M0,0 L460,0 C435,95 405,165 390,225 C375,270 365,315 340,385 C315,455 290,535 255,635 C235,695 205,760 175,820 L0,820 Z" fill="url(#sea1)"/>
+  <!-- Land -->
+  <path d="M460,0 L1100,0 L1100,820 L175,820 C205,760 235,695 255,635 C290,535 315,455 340,385 C365,315 375,270 390,225 C405,165 435,95 460,0 Z" fill="url(#land1)" stroke="#bfa98a" stroke-width="2"/>
+  <!-- Sea of Galilee -->
+  <path d="M655,148 C678,136 708,148 712,178 C715,205 702,238 682,248 C662,256 646,232 644,202 C642,175 642,156 655,148 Z" fill="#8fbdd4" stroke="#5b8ca6" stroke-width="2"/>
+  <!-- Jordan River -->
+  <path d="M680,248 C676,305 688,360 676,425 C666,480 682,535 674,585" fill="none" stroke="#6d9db5" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Dead Sea -->
+  <path d="M650,582 C676,574 708,582 714,615 C720,665 712,735 696,785 C678,805 654,798 646,765 C638,718 638,635 650,582 Z" fill="#8fbdd4" stroke="#5b8ca6" stroke-width="2"/>
+
+  <!-- Pilgrim/Ministry Path -->
+  <path d="M648,195 C610,205 568,228 552,252 C535,280 560,348 585,405 C605,455 596,522 578,568" fill="none" stroke="#8b2635" stroke-width="2.5" stroke-dasharray="7,6" opacity="0.7"/>
+
+  <!-- Region Labels -->
+  <text x="155" y="210" font-family="Georgia, serif" font-size="20" font-style="italic" fill="#466c80" letter-spacing="2">MEDITERRANEAN</text>
+  <text x="200" y="236" font-family="Georgia, serif" font-size="20" font-style="italic" fill="#466c80" letter-spacing="2">SEA</text>
+  <text x="728" y="198" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#3a6073">Sea of Galilee</text>
+  <text x="726" y="695" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#3a6073">Dead Sea</text>
+  <text x="692" y="418" font-family="Georgia, serif" font-size="13.5" font-style="italic" fill="#4b7387" transform="rotate(-84 692 418)">Jordan River</text>
+  <text x="505" y="142" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#7d6447" letter-spacing="3">GALILEE</text>
+  <text x="488" y="395" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#7d6447" letter-spacing="3">SAMARIA</text>
+  <text x="470" y="685" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#7d6447" letter-spacing="3">JUDEA</text>
+
+  <!-- Title Banner -->
+  <rect x="28" y="24" width="388" height="74" rx="8" fill="#fffaf0" stroke="#c8b698" stroke-width="1.5"/>
+  <text x="48" y="56" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#2a1f16">St Mary Magdalene in the Holy Land</text>
+  <text x="48" y="80" font-family="Georgia, serif" font-size="13.5" fill="#6b5640">From Magdala on the Sea of Galilee to Calvary &amp; the Empty Tomb</text>
+
+  <!-- Numbered Pins -->
+  <!-- 1 Magdala -->
+  <circle cx="646" cy="196" r="13" fill="#8b2635" stroke="#fffaf0" stroke-width="2.5"/>
+  <text x="646" y="201" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#fffaf0" text-anchor="middle">1</text>
+  <text x="570" y="191" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#2a1f16">Magdala</text>
+
+  <!-- 2 Capernaum -->
+  <circle cx="678" cy="146" r="13" fill="#8b2635" stroke="#fffaf0" stroke-width="2.5"/>
+  <text x="678" y="151" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#fffaf0" text-anchor="middle">2</text>
+  <text x="698" y="142" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#2a1f16">Capernaum</text>
+
+  <!-- 3 Nazareth -->
+  <circle cx="552" cy="248" r="13" fill="#8b2635" stroke="#fffaf0" stroke-width="2.5"/>
+  <text x="552" y="253" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#fffaf0" text-anchor="middle">3</text>
+  <text x="470" y="253" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#2a1f16">Nazareth</text>
+
+  <!-- 4 Road through Samaria -->
+  <circle cx="585" cy="405" r="13" fill="#8b2635" stroke="#fffaf0" stroke-width="2.5"/>
+  <text x="585" y="410" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#fffaf0" text-anchor="middle">4</text>
+  <text x="605" y="410" font-family="Georgia, serif" font-size="13.5" font-weight="bold" fill="#2a1f16">Judean Road</text>
+
+  <!-- 5 Bethany -->
+  <circle cx="622" cy="588" r="13" fill="#8b2635" stroke="#fffaf0" stroke-width="2.5"/>
+  <text x="622" y="593" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#fffaf0" text-anchor="middle">5</text>
+  <text x="641" y="594" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#2a1f16">Bethany</text>
+
+  <!-- 6 Jerusalem Holy Sepulchre -->
+  <circle cx="566" cy="570" r="14" fill="#8b2635" stroke="#fffaf0" stroke-width="2.5"/>
+  <text x="566" y="575" font-family="Georgia, serif" font-size="13.5" font-weight="bold" fill="#fffaf0" text-anchor="middle">6</text>
+  <text x="466" y="575" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#2a1f16">Jerusalem</text>
+
+  <!-- 7 Mount of Olives -->
+  <circle cx="604" cy="542" r="13" fill="#8b2635" stroke="#fffaf0" stroke-width="2.5"/>
+  <text x="604" y="547" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#fffaf0" text-anchor="middle">7</text>
+  <text x="623" y="546" font-family="Georgia, serif" font-size="13.5" font-weight="bold" fill="#2a1f16">Mount of Olives</text>
+
+  <!-- Legend Box -->
+  <rect x="28" y="458" width="388" height="332" rx="8" fill="#fffaf0" stroke="#c8b698" stroke-width="1.5"/>
+  <text x="48" y="488" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#8b2635" letter-spacing="1">KEY PLACES IN THE GOSPELS</text>
+  <line x1="48" y1="498" x2="396" y2="498" stroke="#dfd2bc" stroke-width="1.2"/>
+
+  <circle cx="58" cy="524" r="10" fill="#8b2635"/><text x="58" y="528" font-size="11.5" font-weight="bold" fill="#fffaf0" text-anchor="middle">1</text>
+  <text x="76" y="528" font-family="Georgia, serif" font-size="12.5" fill="#2a1f16"><tspan font-weight="bold">Magdala:</tspan> Hometown &amp; 1st-c. synagogue</text>
+
+  <circle cx="58" cy="560" r="10" fill="#8b2635"/><text x="58" y="564" font-size="11.5" font-weight="bold" fill="#fffaf0" text-anchor="middle">2</text>
+  <text x="76" y="564" font-family="Georgia, serif" font-size="12.5" fill="#2a1f16"><tspan font-weight="bold">Capernaum:</tspan> Galilean ministry by the lake</text>
+
+  <circle cx="58" cy="596" r="10" fill="#8b2635"/><text x="58" y="600" font-size="11.5" font-weight="bold" fill="#fffaf0" text-anchor="middle">3</text>
+  <text x="76" y="600" font-family="Georgia, serif" font-size="12.5" fill="#2a1f16"><tspan font-weight="bold">Nazareth:</tspan> Hills of Galilee (Luke 8:1–3)</text>
+
+  <circle cx="58" cy="632" r="10" fill="#8b2635"/><text x="58" y="636" font-size="11.5" font-weight="bold" fill="#fffaf0" text-anchor="middle">4</text>
+  <text x="76" y="636" font-family="Georgia, serif" font-size="12.5" fill="#2a1f16"><tspan font-weight="bold">Judean Road:</tspan> Following Jesus to Jerusalem</text>
+
+  <circle cx="58" cy="668" r="10" fill="#8b2635"/><text x="58" y="672" font-size="11.5" font-weight="bold" fill="#fffaf0" text-anchor="middle">5</text>
+  <text x="76" y="672" font-family="Georgia, serif" font-size="12.5" fill="#2a1f16"><tspan font-weight="bold">Bethany:</tspan> Home of Martha, Mary &amp; Lazarus</text>
+
+  <circle cx="58" cy="704" r="10" fill="#8b2635"/><text x="58" y="708" font-size="11.5" font-weight="bold" fill="#fffaf0" text-anchor="middle">6</text>
+  <text x="76" y="708" font-family="Georgia, serif" font-size="12.5" fill="#2a1f16"><tspan font-weight="bold">Jerusalem:</tspan> Calvary, Empty Tomb &amp; Easter dawn</text>
+
+  <circle cx="58" cy="740" r="10" fill="#8b2635"/><text x="58" y="744" font-size="11.5" font-weight="bold" fill="#fffaf0" text-anchor="middle">7</text>
+  <text x="76" y="744" font-family="Georgia, serif" font-size="12.5" fill="#2a1f16"><tspan font-weight="bold">Mount of Olives:</tspan> Church of St Mary Magdalene</text>
+
+  <text x="48" y="776" font-family="Georgia, serif" font-size="11.5" font-style="italic" fill="#7d6447">Dashed line shows the journey from Galilee to Jerusalem.</text>
+</svg>
