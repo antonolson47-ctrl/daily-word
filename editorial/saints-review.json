@@ -839,10 +839,11 @@
       "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
     },
     "joseph": {
-      "status": "meets_goal",
+      "status": "enhanced",
+      "batch": 6,
       "url": "/saints/joseph/",
       "title": "St Joseph",
-      "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
+      "note": "Full Saint Story treatment on December 17, 2026, at Anton's request (OUTLINE.md standard): 14 narrative chapters plus places and art, 54 credited pictures (26 artworks; 28 real-world shrines, places, and feast celebrations) plus Guido Reni Hermitage hero, 2 custom SVG maps (Holy Family journey in the Holy Land & Egypt; Great St Joseph shrines worldwide), joyful Christ-centered narrative of Joseph son of David, the four angelic dreams, Bethlehem, the Presentation, the Flight into Egypt and Coptic shrines, Finding in the Temple, the Nazareth workshop, Patron of a Happy Death, St Teresa of Ávila, the 1660 Cotignac apparition, Loretto Chapel's miraculous spiral staircase in Santa Fe, St André Bessette and Montreal's Oratory, Kalisz's Dachau deliverance, Bl. Pius IX's Universal Church declaration, St Joseph the Worker, Patris Corde, and St Joseph's Table; 18 verified Sources with historical note."
     },
     "josephine-bakhita": {
       "status": "meets_goal",
