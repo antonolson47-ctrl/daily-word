@@ -37,6 +37,42 @@ def page(title,body,desc='',hero=None):
 <nav><a href="{BASE}/verses/">Verses</a><a href="{BASE}/pilgrimage/">Pilgrimage</a><a href="{BASE}/pilgrimage/st-michael/">St Michael</a><a href="{BASE}/saints/">Saints</a><a href="{BASE}/church-year/">Church Year</a><a href="{BASE}/music/">Music</a><a href="{BASE}/timeline/">Timeline</a><a href="{BASE}/gallery/">Gallery</a><a href="{BASE}/intelligent-design/">Intelligent Design</a><a href="{BASE}/search/" aria-label="Search">🔍 Search</a><a href="{BASE}/about/">About</a><a class=subnav href="https://dailywordptl.substack.com/subscribe">Subscribe</a></nav></div>
 <main>{body}</main><script src="{BASE}/static/rotate.js"></script><script src="{BASE}/static/churchyear.js"></script><footer>The Daily Word · Scripture quotations marked ESV are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved.<br>Greek: SBL Greek New Testament (SBLGNT), © 2010 Society of Biblical Literature and Logos Bible Software. KJV and Vulgate: public domain.<br>Travel facts change. Always confirm before you go.</footer></body></html>'''
 SITE='https://dailywordptl.com'
+# ---- media on Cloudflare R2 (Dec 2026): art/ and maps/ are served from MEDIA_BASE_URL instead of docs/static/.
+# Set DAILYWORD_MEDIA_BASE_URL="" to build the old way (art/maps copied into docs/static, local /static paths).
+MEDIA_BASE_URL=os.environ.get("DAILYWORD_MEDIA_BASE_URL","https://media.dailywordptl.com").rstrip("/")
+MEDIA_DIRS=('art','maps')
+def copy_static():
+    """Copy static/ into docs/static/; when MEDIA_BASE_URL is set, skip art/ and maps/ (they live on R2)."""
+    src=os.path.join(ROOT,'static'); dst=os.path.join(OUT,'static')
+    if not MEDIA_BASE_URL:
+        shutil.copytree(src,dst); return
+    os.makedirs(dst)
+    for name in sorted(os.listdir(src)):
+        if name in MEDIA_DIRS: continue
+        a=os.path.join(src,name); b=os.path.join(dst,name)
+        if os.path.isdir(a): shutil.copytree(a,b)
+        else: shutil.copy2(a,b)
+def rewrite_media_urls():
+    """Point every /static/art/ and /static/maps/ reference in docs/ at MEDIA_BASE_URL, and drop any leftover copies."""
+    if not MEDIA_BASE_URL: return
+    for d in MEDIA_DIRS:
+        p=os.path.join(OUT,'static',d)
+        if os.path.isdir(p): shutil.rmtree(p)
+    exts=('.html','.js','.css','.json','.xml','.txt','.svg','.webmanifest','.ics')
+    changed=0
+    for dp,dn,fn in os.walk(OUT):
+        for f in fn:
+            if not f.lower().endswith(exts): continue
+            p=os.path.join(dp,f)
+            try: t=open(p,encoding='utf-8').read()
+            except (UnicodeDecodeError,OSError): continue
+            n=t
+            for d in MEDIA_DIRS:
+                n=n.replace(f'{SITE}/static/{d}/',f'{MEDIA_BASE_URL}/{d}/')
+                n=n.replace(f'/static/{d}/',f'{MEDIA_BASE_URL}/{d}/')
+            if n!=t:
+                open(p,'w',encoding='utf-8').write(n); changed+=1
+    print(f'media: art/maps served from {MEDIA_BASE_URL}; rewrote references in {changed} files')
 INDEX=[]
 OGMAP=[('pilgrimage/st-michael','og-stmichael'),('pilgrimage/camino','og-camino'),('pilgrimage','og-pilgrimage'),('saints','og-saints'),('verses','og-verses'),('timeline','og-timeline'),('gallery','og-gallery')]
 def ogimg(rel):
@@ -249,7 +285,7 @@ def write_sitemap():
     print(f'sitemap: {len(urls)} urls')
 def build():
     if os.path.exists(OUT): shutil.rmtree(OUT)
-    os.makedirs(OUT); shutil.copytree(os.path.join(ROOT,'static'),os.path.join(OUT,'static'))
+    os.makedirs(OUT); copy_static()
     open(os.path.join(OUT,'.nojekyll'),'w').close()
     # ---- verses
     vs=[]
@@ -346,6 +382,7 @@ def build():
     except Exception as e: print('IndexNow key file skipped:',e)
     open(os.path.join(OUT,'404.html'),'w').write(homecrumb('404',re.sub(r'<a (?![^>]*target=)([^>]*href="https?://(?!dailywordptl\.com)[^"]*"[^>]*)>',r'<a \1 target="_blank" rel="noopener noreferrer">',page('Not found','<h1>Page not found</h1><p><a href="/">Home</a></p>'))))
     write_sitemap()
+    rewrite_media_urls()
     import cy.gen as G; print('listen: specific',len(G.STATS['specific']),'search',len(G.STATS['search']),sorted(G.STATS['search']))
     print(f'built {len(vs)} verses; ESV verses quoted: {esv}/500')
     if esv>=450: print('WARNING: approaching Crossway 500-verse limit; plan the switch to NRSV/BSB/WEB')
