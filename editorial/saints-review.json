@@ -665,10 +665,11 @@
       "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
     },
     "dominic": {
-      "status": "meets_goal",
+      "status": "enhanced",
+      "batch": 6,
       "url": "/saints/dominic/",
       "title": "St Dominic",
-      "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
+      "note": "Full Saint Story treatment on December 21, 2026, at Anton's request (OUTLINE.md standard): 14 narrative chapters plus places and art, 55 credited pictures (29 artworks; 26 places, shrines, and churches) plus El Greco Museum of Fine Arts Boston hero, 2 custom SVG maps (journeys across Spain, France, and Italy; the preaching mission in Languedoc), joyful Christ-centered narrative from Caleruega and the dream of the hound with the torch through Palencia, Osma, Toulouse, Fanjeaux, Prouille, Rome, and Bologna."
     },
     "edith-stein": {
       "status": "meets_goal",
