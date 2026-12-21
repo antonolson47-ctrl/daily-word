@@ -485,7 +485,7 @@ St Ignatius is the patron of the Society of Jesus, of soldiers, of spiritual ret
 - [Pope Benedict XVI, Address to the members of the Society of Jesus (22 April 2006), vatican.va](https://www.vatican.va/content/benedict-xvi/en/speeches/2006/april/documents/hf_ben-xvi_spe_20060422_gesuiti.html) — On Ignatius as a man of God and the Eucharist as the heart of his day.
 - [Pope Francis, Homily at the Gesù on the Feast of St Ignatius (31 July 2013), vatican.va](https://www.vatican.va/content/francesco/en/homilies/2013/documents/papa-francesco_20130731_omelia-sant-ignazio.html) — On putting Christ at the centre and letting ourselves be won over by him.
 - [Gospel of Matthew, Chapter 16 (USCCB)](https://bible.usccb.org/bible/matthew/16) — "What doth it profit a man, if he gain the whole world?"
-- [Sanctuary of Loyola](https://www.loyola.global/) — The Holy House, basilica, and Ignatian spirituality.
+- [Sanctuary of Loyola](https://loyola.global/es/) — The Holy House, basilica, and Ignatian spirituality.
 - [Wikimedia Commons: Rubens, *The Miracles of Saint Ignatius of Loyola* (Dulwich Picture Gallery)](https://commons.wikimedia.org/wiki/File:Rubens,_Sir_Peter_Paul_-_The_Miracles_of_Saint_Ignatius_of_Loyola_-_Google_Art_Project.jpg) — Rubens's great altarpiece of the saint.
 - [Wikimedia Commons: Rubens, *St Ignatius of Loyola* (Norton Simon Museum)](https://commons.wikimedia.org/wiki/File:St_Ignatius_of_Loyola_(1491-1556)_Founder_of_the_Jesuits.jpg) — The hero portrait.
 - [Los Angeles County Museum of Art: Domenichino, *Saint Ignatius of Loyola's Vision at La Storta*](https://collections.lacma.org/node/224587) — Museum catalogue entry.
