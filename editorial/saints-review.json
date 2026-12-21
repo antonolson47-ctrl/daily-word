@@ -653,10 +653,10 @@
       "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
     },
     "clare": {
-      "status": "meets_goal",
+      "status": "enhanced",
       "url": "/saints/clare/",
       "title": "St Clare of Assisi",
-      "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
+      "note": "Full Saint Story treatment on December 20, 2026, at Anton's request (OUTLINE.md standard): 14 narrative chapters plus places and art, 55 credited body pictures (32 artworks; 23 places and shrines) plus the Simone Martini hero, 2 custom SVG maps (St Clare's Assisi and the Umbrian valley; St Clare, her sisters and St Agnes of Prague), joyful Christ-centered narrative of Clare's birth beside San Rufino, the Palm Sunday flight to the Portiuncula, San Damiano, the Privilege of Poverty, the multiplied bread and the oil, the Blessed Sacrament and the soldiers, the letters to Agnes of Prague, Francis and Clare, the Christmas vision and television, her Rule and holy death, and her canonisation; 13 verified Sources with historical note."
     },
     "cristobal-magallanes": {
       "status": "meets_goal",
