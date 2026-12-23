@@ -200,6 +200,23 @@ def ldjson(r,h,url,title,desc):
         if desc and desc!=head: data['description']=desc
     j=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     return h.replace('</head>','<script type="application/ld+json">'+j+'</script></head>',1)
+# ---- BreadcrumbList JSON-LD (Dec 2026): mirrors the visible breadcrumb trail (<div class=crumb>) and ends with the page itself.
+def breadcrumb_ld(r,h,url,title):
+    if not r: return h  # home page: no trail needed
+    m=re.search(r'<div class=crumb>(.*?)</div>',h,re.S)
+    trail=[]
+    if m:
+        for href,label in re.findall(r'<a href="([^"]*)"[^>]*>(.*?)</a>',m.group(1),re.S):
+            name=html.unescape(re.sub(r'<[^>]+>','',label)).strip()
+            trail.append((name,SITE+href if href.startswith('/') else href))
+    if not trail or trail[0][1]!=SITE+'/': trail.insert(0,('Home',SITE+'/'))
+    head=title.replace(' · The Daily Word','')
+    head=re.sub(r' · Church Year$','',head).strip() or r.rsplit('/',1)[-1].replace('-',' ').title()
+    if trail[-1][1]!=url: trail.append((head,url))
+    data={'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[
+        {'@type':'ListItem','position':i,'name':n,'item':u} for i,(n,u) in enumerate(trail,1)]}
+    j=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\/')
+    return h.replace('</head>','<script type="application/ld+json">'+j+'</script></head>',1)
 def write(rel,h):
     r=rel.strip('/')
     if r: h=homecrumb(r,h)
@@ -219,6 +236,7 @@ def write(rel,h):
     else: h=h.replace('</title>','</title><meta name=description content="'+e(desc)+'">',1)
     h=h.replace('</head>',og+'</head>',1)
     h=ldjson(r,h,url,title,desc)
+    h=breadcrumb_ld(r,h,url,title)
     if r and r!='search':
         m=re.search(r'<main>(.*?)</main>',h,re.S); body=m.group(1) if m else ''
         body=re.sub(r'<(script|style|figure|iframe)[^>]*>.*?</\1>',' ',body,flags=re.S)
@@ -383,6 +401,7 @@ def build():
     open(os.path.join(OUT,'404.html'),'w').write(homecrumb('404',re.sub(r'<a (?![^>]*target=)([^>]*href="https?://(?!dailywordptl\.com)[^"]*"[^>]*)>',r'<a \1 target="_blank" rel="noopener noreferrer">',page('Not found','<h1>Page not found</h1><p><a href="/">Home</a></p>'))))
     write_sitemap()
     rewrite_media_urls()
+    if os.path.exists(os.path.join(ROOT,'_headers')): shutil.copy2(os.path.join(ROOT,'_headers'),os.path.join(OUT,'_headers'))  # Cloudflare Pages security headers
     import cy.gen as G; print('listen: specific',len(G.STATS['specific']),'search',len(G.STATS['search']),sorted(G.STATS['search']))
     print(f'built {len(vs)} verses; ESV verses quoted: {esv}/500')
     if esv>=450: print('WARNING: approaching Crossway 500-verse limit; plan the switch to NRSV/BSB/WEB')
