@@ -696,10 +696,10 @@
       "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
     },
     "faustina": {
-      "status": "meets_goal",
+      "status": "enhanced",
       "url": "/saints/faustina/",
       "title": "St Faustina",
-      "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
+      "note": "Full Saint Story treatment on December 22, 2026, at Anton's request (OUTLINE.md standard): 14 narrative chapters including places and art, 55 credited body pictures (20 artworks, photographs and stained glass; 35 places and shrines) plus the 1931 portrait hero, 2 custom SVG maps (St Faustina's Poland and Vilnius; From Łagiewniki to the World), joyful Christ-centered narrative of Głogowiec and Świnice Warckie, the dance in Łódź, knocking on convent doors in Warsaw, the February 22, 1931 vision in Płock, Blessed Michał Sopoćko and Kazimirowski's image in Vilnius, the Gate of Dawn, the Chaplet of Divine Mercy, her hidden work and Diary, her holy death at Kraków-Łagiewniki in 1938, and her canonisation and Divine Mercy Sunday under St John Paul II. Images and maps served from Cloudflare R2. Previous status: meets_goal."
     },
     "felipe-de-jesus": {
       "status": "meets_goal",
