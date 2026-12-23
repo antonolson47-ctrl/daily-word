@@ -41,6 +41,37 @@ SITE='https://dailywordptl.com'
 # Set DAILYWORD_MEDIA_BASE_URL="" to build the old way (art/maps copied into docs/static, local /static paths).
 MEDIA_BASE_URL=os.environ.get("DAILYWORD_MEDIA_BASE_URL","https://media.dailywordptl.com").rstrip("/")
 MEDIA_DIRS=('art','maps')
+# static/art and static/maps are kept on R2 and are not tracked in git (Dec 23 2026). When a local folder is
+# missing, fall back to data/media-manifest.json (refresh it with scripts/update_media_manifest.py after adding media).
+MEDIA_MANIFEST=os.path.join(ROOT,'data','media-manifest.json')
+_MEDIA_INDEX={}
+def media_index(d):
+    """{relative name: None if the file is local, else manifest entry [bytes, width, height]} for static/<d>."""
+    if d in _MEDIA_INDEX: return _MEDIA_INDEX[d]
+    base=os.path.join(ROOT,'static',d)
+    try: man=json.load(open(MEDIA_MANIFEST,encoding='utf-8')).get(d,{})
+    except Exception: man={}
+    if not os.path.isdir(base):
+        idx=dict(man)
+        if not man: print(f'WARNING: static/{d} is absent and data/media-manifest.json has no {d} entries')
+    else:
+        idx={}
+        for dp,dn,fn in os.walk(base):
+            for f in fn:
+                p=os.path.join(dp,f); idx[os.path.relpath(p,base).replace(os.sep,'/')]=None  # None = read from disk
+    _MEDIA_INDEX[d]=idx
+    return idx
+def media_exists(d,name):
+    return bool(name) and name in media_index(d)
+def media_info(d,name):
+    """(size_bytes, (width,height) or None) for static/<d>/<name>, or None if it does not exist."""
+    idx=media_index(d)
+    if name not in idx: return None
+    ent=idx[name]
+    if ent is None:
+        p=os.path.join(ROOT,'static',d,name)
+        return os.path.getsize(p),(img_size(p) if d=='art' else None)
+    return ent[0],(tuple(ent[1:3]) if len(ent)>=3 else None)
 def copy_static():
     """Copy static/ into docs/static/; when MEDIA_BASE_URL is set, skip art/ and maps/ (they live on R2)."""
     src=os.path.join(ROOT,'static'); dst=os.path.join(OUT,'static')
@@ -165,8 +196,12 @@ def social_image(r,h,default):
     elif re.match(r'saints/[^/]+$',r):
         m=re.search(r"background-image:[^;]*?url\((/static/art/[^)'\"]+\.jpg)\)",h); cand=m.group(1) if m else None
     if not cand: return default,None
-    p=os.path.join(ROOT,cand.lstrip('/')); size=img_size(p)
-    if not size or size[0]<600 or size[1]>size[0]*1.05 or os.path.getsize(p)>5*1024*1024: return default,None
+    rel=cand.lstrip('/')
+    if rel.startswith('static/art/'):
+        info=media_info('art',rel[len('static/art/'):]); nbytes,size=(info if info else (0,None))
+    else:
+        p=os.path.join(ROOT,rel); size=img_size(p); nbytes=os.path.getsize(p) if size else 0
+    if not size or size[0]<600 or size[1]>size[0]*1.05 or nbytes>5*1024*1024: return default,None
     return SITE+cand,size
 # ---- schema.org JSON-LD structured data (SEO step 1): Article on verse and saint pages, WebSite + Organization on the home page.
 ORG={'@type':'Organization','name':'The Daily Word','url':SITE+'/'}
@@ -248,7 +283,7 @@ def write(rel,h):
     p=os.path.join(OUT,r,'index.html'); os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w',encoding='utf-8').write(h)
 def art(name):
     n=name.rsplit('.',1)[0] if name else None
-    return n if n and os.path.exists(os.path.join(ROOT,'static/art',n+'.jpg')) else None
+    return n if n and media_exists('art',n+'.jpg') else None
 def bg(n,shade='linear-gradient(#0000 40%,#000a)'):
     j=f'{BASE}/static/art/{n}.jpg'; w=f'{BASE}/static/art/{n}.webp'
     return f'background-image:{shade},url({j});background-image:{shade},image-set(url({w}) type("image/webp"),url({j}) type("image/jpeg"))'

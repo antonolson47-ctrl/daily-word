@@ -1,0 +1,4 @@
+# static/art and static/maps are served from Cloudflare R2 (media.dailywordptl.com) and kept locally only.
+# build.py falls back to data/media-manifest.json when they are absent. See scripts/update_media_manifest.py and scripts/sync_media_r2.sh.
+static/art/
+static/maps/
