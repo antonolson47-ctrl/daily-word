@@ -980,10 +980,10 @@
       "note": "Full Saint Story treatment on December 17, 2026, at Anton's request (OUTLINE.md standard): 14 narrative/places/art chapters, 49 credited body pictures (21 art + 28 places) plus upgraded Van Dyck Met portrait hero, 2 custom maps (Sicily & Europe), 19 verified sources with caveats only in Sources."
     },
     "scholastica": {
-      "status": "meets_goal",
+      "status": "enhanced",
       "url": "/saints/scholastica/",
       "title": "St Scholastica",
-      "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
+      "note": "Full Saint Story treatment on December 23, 2026, at Anton's request (OUTLINE.md standard): 15 narrative chapters plus places and churches and art, 53 credited body pictures (artworks, stained glass and sculpture; places, shrines and Benedictine abbeys) plus the Bernardo Parentino hero, 2 custom SVG maps (St Scholastica's Italy; St Scholastica across Europe), joyful Christ-centered narrative of Norcia, her consecration from infancy, Piumarola, the yearly meeting with her brother St Benedict, the last meeting and the storm prayer, 'she did more which loved more', the white dove, the shared tomb at Monte Cassino, St Gregory's Dialogues, Benedictine nuns, her relics in France, and her patronage against storms. Historical caveats in Sources. Images and maps served from Cloudflare R2. Previous status: meets_goal."
     },
     "stephen": {
       "status": "meets_goal",
@@ -1035,8 +1035,8 @@
     }
   },
   "counts": {
-    "enhanced": 86,
-    "meets_goal": 71
+    "enhanced": 87,
+    "meets_goal": 70
   },
   "next_batch_slugs": [],
   "batch_2_slugs": [
