@@ -592,10 +592,10 @@
       "note": "Full Saint Story treatment (December 13, 2026): reverent narrative life in chapters, Lucy at her tomb, two maps, 35 credited photographs and works of art, places and churches of Catania, Rabat and Rome, art gallery, trivia and sources."
     },
     "ambrose": {
-      "status": "meets_goal",
+      "status": "enhanced",
       "url": "/saints/ambrose/",
       "title": "St Ambrose",
-      "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
+      "note": "Full Saint Story treatment on December 23, 2026, at Anton's request (OUTLINE.md standard): 15 narrative chapters plus places and churches and art, 54 credited body pictures plus the Giovanni di Paolo hero, 2 custom SVG maps (The world of St Ambrose; St Ambrose in northern Italy), joyful Christ-centered narrative of Trier and the bees, Rome and Marcellina, \"conduct yourself not as a judge, but as a bishop\", \"Ambrose, bishop!\", the hymns of Milan, the basilicas and \"What belongs to God is outside the emperor's power\", Gervasius and Protasius, the baptism of St Augustine, the penance of Theodosius, \"Omnia Christus est nobis\", and \"we have a good Lord\". Historical caveats in Sources. New images and maps served from Cloudflare R2."
     },
     "andrew": {
       "status": "meets_goal",
