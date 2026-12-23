@@ -8,6 +8,8 @@
 #   images  : 'self' (/static/img, /static/og) + https://media.dailywordptl.com (R2 art/maps) + GTM/GA4 pixels
 #   connect : 'self' (/search-index.json) + GTM/GA4 collection endpoints
 #   frames  : https://dailywordptl.substack.com (subscribe embed iframe)
+#   scripts : + https://static.cloudflareinsights.com (Cloudflare Web Analytics beacon, injected at the edge for browsers;
+#              it reports to https://cloudflareinsights.com, allowed in connect-src). Found by the live browser check.
 #   'unsafe-inline' in script-src is required by the inline GTM dataLayer snippet on every page and the inline
 #   handlers (menu button onclick, verse-archive oninput, calendar onclick). In style-src it is required by the
 #   many style="..." attributes (hero backgrounds, colours). Removing it would need nonces/hashes, which a static
@@ -19,7 +21,7 @@
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://media.dailywordptl.com https://www.googletagmanager.com https://*.google-analytics.com https://*.googletagmanager.com https://*.google.com https://*.g.doubleclick.net; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com https://*.g.doubleclick.net; frame-src https://dailywordptl.substack.com; media-src 'self'; worker-src 'self'; manifest-src 'self'; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://media.dailywordptl.com https://www.googletagmanager.com https://*.google-analytics.com https://*.googletagmanager.com https://*.google.com https://*.g.doubleclick.net; connect-src 'self' https://cloudflareinsights.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com https://*.g.doubleclick.net; frame-src https://dailywordptl.substack.com; media-src 'self'; worker-src 'self'; manifest-src 'self'; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; upgrade-insecure-requests
 
 # CSS/JS/images under /static/ are not content-hashed, so keep the current Cloudflare Pages default for assets (4 hours, then revalidate by ETag)
 # explicit here so the rule is visible and not lost if defaults change.
