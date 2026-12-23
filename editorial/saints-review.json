@@ -792,10 +792,10 @@
       "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
     },
     "john-chrysostom": {
-      "status": "meets_goal",
+      "status": "enhanced",
       "url": "/saints/john-chrysostom/",
       "title": "St John Chrysostom",
-      "reason": "Reviewed against the light-touch rule. No history-versus-legend box. Existing story, links, and sources left unchanged."
+      "note": "Full Saint Story treatment on December 23, 2026, at Anton's request (OUTLINE.md standard): 17 narrative chapters plus places and art, 53 credited body pictures (29 artworks; 24 places and shrines) plus the Menologion of Basil II hero, 2 custom SVG maps (The Journeys of St John Chrysostom; St John Chrysostom's Constantinople). Historical caveats in Sources. New images and maps served from Cloudflare R2."
     },
     "john-of-god": {
       "status": "meets_goal",
