@@ -7,7 +7,7 @@ group_notes: {"Saints of Italy": "[St Mark the Evangelist](/saints/mark/), patro
 ---
 Short, sourced portraits of the saints: when they lived, their story, how the Church came to recognise them, and some trivia. Saints from the first thousand years were recognised by popular devotion and local bishops long before the formal process existed (they're called **pre-Congregation** saints). Modern saints go through the Dicastery for the Causes of Saints: *Servant of God* → *Venerable* → *Blessed* (usually after one approved miracle) → *Saint* (usually after a second).
 
-There are now 161 entries here, and more are added in batches. The Holy Innocents are one feast, not a list of named children. Where a saint's story is mostly legend rather than history (St Christopher, St George's dragon, St Valentine), the page says so.
+There are now 162 entries here, and more are added in batches. The Holy Innocents are one feast, not a list of named children. Where a saint's story is mostly legend rather than history (St Christopher, St George's dragon, St Valentine), the page says so.
 
 **[St Michael the Archangel](/saints/michael-the-archangel/)**, prince of the heavenly host, is told at length: what Scripture names, what the Church has loved to add, the art made for him, and every sanctuary on [St Michael's Line](/pilgrimage/st-michael/).
 <!--list-->
@@ -117,6 +117,7 @@ Where the saints lived, died and are honoured, and where to go to visit them. Pi
 | [St John Vianney](/saints/john-vianney/) | Ars-sur-Formans | Basilica of Ars (his body); the presbytery and the old parish church |
 | [St Martin of Tours](/saints/martin-of-tours/) | Tours / Szombathely | Basilica of St Martin, Tours; Ligugé and Marmoutier; his birthplace at Szombathely, Hungary |
 | [St Elzéar of Sabran](/saints/elzear/) | Ansouis / Apt | Church of Saint-Martin, Ansouis (reliquary busts of Elzéar and Delphine) and the castle of the Sabrans; Cathedral of Sainte-Anne, Apt, where he was buried |
+| [St Veranus of Cavaillon (St. Vrain)](/saints/veranus/) | Cavaillon / Fontaine-de-Vaucluse | Former cathedral of Notre-Dame-et-Saint-Véran, Cavaillon; church and tomb of St Véran, Fontaine-de-Vaucluse; Jargeau on the Loire, where he is St. Vrain; Albenga Cathedral, Italy |
 | [St Kateri Tekakwitha](/saints/kateri-tekakwitha/) | Kahnawake, Quebec (Canada) / Auriesville, New York (USA) | St Francis Xavier Mission, Kahnawake (her tomb); Our Lady of Martyrs Shrine, Auriesville (her birthplace); National Kateri Shrine and Caughnawaga dig, Fonda; Sainte-Catherine, Quebec |
 
 ### Ireland & Britain
