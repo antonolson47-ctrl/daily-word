@@ -15,6 +15,88 @@ def analytics_head():
     if GTM_ID: out+=f'<script async src="https://www.googletagmanager.com/gtm.js?id={GTM_ID}"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){{dataLayer.push(arguments);}}\n  gtag(\'js\', new Date());\n</script>'
     return out
 def md(t): return markdown.markdown(t,extensions=['tables','md_in_html'])
+# Render plain URLs in verse Sources and Dig Deeper as links, preserving existing links.
+_VERSE_URL=re.compile(
+ r'https?://[^\s<>"“”]+'
+ r'|(?<![\w./@-])(?:www\.)?(?:[a-zA-Z0-9-]+\.)+(?:com|org|net|edu|gov|de|uk|il|va|info|io)(?![\w-])(?:/[^\s<>"“”]*)?'
+ r'|(?<![\w./-])\d+-\d+\.htm\b',re.I)
+
+def url_spans(text,previous=None):
+ """Yield text and optional destinations for plain URLs."""
+ pos=0
+ for m in _VERSE_URL.finditer(text):
+  u=m.group()
+  while u:
+   end=u[-1]
+   if end in ".,;:!?\"'”’":
+    u=u[:-1]; continue
+   if end in ')]}':
+    opening={')':'(',']':'[','}':'{'}[end]
+    if u.count(end)>u.count(opening):
+     u=u[:-1]; continue
+   break
+  target=None
+  if re.fullmatch(r'\d+-\d+\.htm',u,re.I):
+   if previous and previous.startswith('https://biblehub.com/text/') and text[:m.start()].endswith(' and '):
+    target=previous.rsplit('/',1)[0]+'/'+u
+  else:
+   target=u if re.match(r'^https?://',u,re.I) else 'https://'+u
+   previous=target
+  if target:
+   yield text[pos:m.start()],None
+   yield u,target
+   pos=m.start()+len(u)
+ yield text[pos:],None
+
+def link_verse_sources(rendered):
+ def section(m):
+  protected=[]; previous=None; out=[m.group(1)]
+  for part in re.split(r'(<[^>]+>)',m.group(2)):
+   if part.startswith('<') and part.endswith('>'):
+    t=re.match(r'<\s*(/)?\s*([a-zA-Z0-9]+)',part)
+    if t:
+     close,name=t.group(1),t.group(2).lower()
+     if name in ('a','code','pre','script','style'):
+      if close:
+       if name in protected:
+        del protected[len(protected)-1-protected[::-1].index(name):]
+      else: protected.append(name)
+     if name=='a' and not close:
+      href=re.search(r"""\bhref=["']([^"']+)["']""",part)
+      if href: previous=html.unescape(href.group(1))
+    out.append(part)
+   elif protected or not part:
+    out.append(part)
+   else:
+    spans=list(url_spans(html.unescape(part),previous))
+    if not any(target for _,target in spans):
+     out.append(part); continue
+    for text,target in spans:
+     if target:
+      attrs='' if re.match(r'^https?://(?:www\.)?dailywordptl\.com(?:[/:?#]|$)',target,re.I) else ' target="_blank" rel="noopener noreferrer"'
+      out.append(f'<a href="{html.escape(target,quote=True)}"{attrs}>{html.escape(text,quote=False)}</a>')
+      previous=target
+     else: out.append(html.escape(text,quote=False))
+  return ''.join(out)
+ return re.sub(r'(<h2[^>]*>(?:Sources|References|Dig Deeper\b.*?)</h2>)(.*?)(?=<h[12]\b|<figure class=band|<div class=sub|\Z)',section,rendered,flags=re.S|re.I)
+
+def link_source_markdown(text):
+ tick=chr(96)
+ protected=re.compile(r'(!?\[[^\]]*\]\([^\s)]+\)|<https?://[^>]+>|<a\b[^>]*>.*?</a>|'+tick+'[^'+tick+']*'+tick+r')')
+ bits=protected.split(text)
+ previous=None
+ for i in range(0,len(bits),2):
+  out=[]
+  for u,target in url_spans(bits[i],previous):
+   if target:
+    out.append(f'[{u}]({target})'); previous=target
+   else: out.append(u)
+  bits[i]=''.join(out)
+  if i+1<len(bits):
+   m=re.search(r'\]\(([^\s)]+)\)',bits[i+1])
+   if m: previous=m.group(1)
+ return ''.join(bits)
+
 def more(label):
     return f'<span class=more>{html.escape(label)} <span aria-hidden=true>→</span></span>'
 def load(p):
@@ -363,7 +445,7 @@ def build():
         d=datetime.date.fromisoformat(m['date'])
         body=(hero(m,m['ref'],m.get('title','')) if m.get('hero') else '')+f'''<div class=k>Verse a Day #{m['number']} · {d:%B} {d.day}, {d.year}</div><h1>{m['ref']}</h1><span class=badge>Alignment: {html.escape(m.get('alignment','—'))}</span>
 <img class=v style="margin-top:12px" src="{BASE}/static/img/verses/{m['image']}" alt="{m['ref']} in {'Hebrew' if m.get('lang')=='he' else 'Greek'}, Latin and English">
-{md(m['body'].split('<!--texts-->')[0])}{band('calling-fishermen','The Calling of the Fishermen')}<h2>Four witnesses</h2>{rows}{md(m['body'].split('<!--texts-->')[1]) if '<!--texts-->' in m['body'] else ''}{band('pieta','Pietà, after Michelangelo')}<p class=src>{' &nbsp;·&nbsp; '.join(nav)}</p>'''+SUB
+{md(m['body'].split('<!--texts-->')[0])}{band('calling-fishermen','The Calling of the Fishermen')}<h2>Four witnesses</h2>{rows}{link_verse_sources(md(m['body'].split('<!--texts-->')[1])) if '<!--texts-->' in m['body'] else ''}{band('pieta','Pietà, after Michelangelo')}<p class=src>{' &nbsp;·&nbsp; '.join(nav)}</p>'''+SUB
         write(f'verses/{m["slug"]}',page(m['ref'],body,verse_desc(m)))
     def vcard(m): return f'<a class=card href="{BASE}/verses/{m["slug"]}/" data-s="{html.escape((m["ref"]+" "+m.get("title","")+" "+m["book"]).lower())}">{m["date"][5:].replace("-","/")} · <b>{m["ref"]}</b> — {html.escape(m.get("title",""))} <span class=badge>{html.escape(m.get("alignment","").split(".")[0].split(",")[0][:18])}</span>{more("Read the verse")}</a>'
     books=sorted({m['book'] for m in vs})
