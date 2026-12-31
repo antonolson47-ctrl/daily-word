@@ -88,9 +88,17 @@ def parse(note):
     d['dig_deeper']=deeper_md(L)
     al=' '.join(S['align']); d['alignment']=re.split(r'[.!]',al)[0].strip()
     return d,S,al
+def close_esv_quotes(text):
+    sys.path.insert(0,ROOT)
+    try:
+        from esv_quotes import close_esv_quotes as close
+        return close(text)
+    finally:
+        sys.path.pop(0)
+
 def to_md(d,S,al,date,image,title):
     book=re.match(r'((?:\d )?[A-Za-z ]+?) \d',d['ref']).group(1)
-    fm={'date':date,'number':d['number'],'ref':d['ref'],'book':book,'title':title,'greek':d['greek'],'translit':d.get('translit',''),'latin':d['latin'],'kjv':d['kjv'],'esv':d['esv'],'alignment':d['alignment'],'image':image,'verse_count':'1'}
+    fm={'date':date,'number':d['number'],'ref':d['ref'],'book':book,'title':title,'greek':d['greek'],'translit':d.get('translit',''),'latin':d['latin'],'kjv':d['kjv'],'esv':close_esv_quotes(d['esv']),'alignment':d['alignment'],'image':image,'verse_count':'1'}
     if d.get('lang'): fm['orig_label']=d['orig_label']; fm['lang']=d['lang']
     out='---\n'+''.join(f'{k}: {v}\n' for k,v in fm.items())+'---\n'
     if S['scene']: out+='## Setting the scene\n\n'+'\n\n'.join(S['scene'])+'\n\n'
