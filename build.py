@@ -82,7 +82,7 @@ def link_verse_sources(rendered):
 
 def link_source_markdown(text):
  tick=chr(96)
- protected=re.compile(r'(!?\[[^\]]*\]\([^\s)]+\)|<https?://[^>]+>|<a\b[^>]*>.*?</a>|'+tick+'[^'+tick+']*'+tick+r')')
+ protected=re.compile(r'(!?\[[^\]]*\]\((?:[^\s()]|\((?:[^\s()]|\([^\s()]*\))*\))+\)|<https?://[^>]+>|<a\b[^>]*>.*?</a>|'+tick+'[^'+tick+']*'+tick+r')')
  bits=protected.split(text)
  previous=None
  for i in range(0,len(bits),2):
@@ -93,7 +93,7 @@ def link_source_markdown(text):
    else: out.append(u)
   bits[i]=''.join(out)
   if i+1<len(bits):
-   m=re.search(r'\]\(([^\s)]+)\)',bits[i+1])
+   m=re.search(r'\]\(((?:[^\s()]|\((?:[^\s()]|\([^\s()]*\))*\))+)\)',bits[i+1])
    if m: previous=m.group(1)
  return ''.join(bits)
 
